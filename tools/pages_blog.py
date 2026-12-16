@@ -126,20 +126,21 @@ def lien_he():
 <section class="sec"><div class="wrap grid2"><div><h2>Thông tin liên hệ</h2><div class="contact">
 <a href="tel:{TEL}">{ic("phone",24)}<span><b>Điện thoại, Zalo: {PHONE}</b>Tư vấn và đặt lịch đo</span></a>
 <a href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",24)}<span><b>Nhắn Zalo</b>Gửi ảnh hiện trạng, bản vẽ mặt bằng</span></a>
+<div>{ic("clock",24)}<span><b>Giờ mở cửa</b>{HOURS} hằng ngày</span></div>
 <a href="mailto:{EMAIL}">{ic("mail",24)}<span><b>Email</b>{EMAIL}</span></a>
-{f'<a href="{MAPS}" rel="noopener" target="_blank">{ic("pin",24)}<span><b>Địa chỉ – bấm để chỉ đường</b>{ADDR}, Việt Nam</span></a>' if MAPS else f'<div>{ic("pin",24)}<span><b>Địa chỉ</b>{ADDR}, Việt Nam</span></div>'}
+{f'<a href="{MAPS}" rel="noopener" target="_blank">{ic("pin",24)}<span><b>Xưởng – bấm để chỉ đường</b>{ADDR}</span></a>' if MAPS else f'<div>{ic("pin",24)}<span><b>Xưởng</b>{ADDR}</span></div>'}
 <a href="{FB}" rel="noopener me" target="_blank">{ic("fb",24)}<span><b>Facebook</b>facebook.com/vndnoithat</span></a>
 <a href="{TIKTOK}" rel="noopener me" target="_blank">{ic("tt",24)}<span><b>TikTok</b>@vndnoithat – video xưởng và công trình</span></a>
 <div>{ic("truck",24)}<span><b>Khu vực phục vụ</b>Bán kính khoảng 300 km quanh Hải Phòng. <a href="/khu-vuc-phuc-vu/" style="display:inline;padding:0;border:0">Xem danh sách</a></span></div>
-</div><p class="small mut" style="margin-top:18px">VND Home là thương hiệu của {LEGAL}, mã số doanh nghiệp {MST}.</p></div>
+</div><p class="small mut" style="margin-top:18px">VND Home là thương hiệu của {LEGAL}, mã số doanh nghiệp {MST}, trụ sở đăng ký: {LEGAL_ADDR}.</p></div>
 <div><h2>Gửi yêu cầu tư vấn</h2><form id="f" class="form"><label>Họ tên<input name="ten" required autocomplete="name"></label><label>Số điện thoại<input name="sdt" type="tel" required pattern="0[0-9 ]{{9,12}}" autocomplete="tel" inputmode="tel"></label>
 <label>Khu vực công trình<input name="kv" placeholder="Ví dụ: chung cư ở Hạ Long, nhà phố ở Thái Bình"></label>
 <label>Hạng mục<select name="hm"><option>Trọn gói căn hộ</option><option>Tủ bếp</option><option>Tủ quần áo</option><option>Giường</option><option>Kệ tivi, vách ốp</option><option>Tủ giày</option><option>Khác</option></select></label>
 <label>Ghi chú<textarea name="gc" placeholder="Diện tích, phong cách, ngân sách, thời gian muốn vào ở"></textarea></label>
 <div class="btns" style="margin-top:4px"><button class="btn b-or" type="submit" value="zalo">{ic("chat",18)}Gửi qua Zalo</button><button class="btn b-ln" type="submit" value="mail">{ic("mail",18)}Gửi qua email</button></div>
 <p id="ok" class="note" hidden>Đã chép nội dung. Trong cửa sổ Zalo vừa mở, bấm giữ ô nhắn tin và chọn Dán để gửi.</p></form></div></div></section>{cta()}'''
-    return {"path": "/lien-he/", "title": "Liên hệ VND Home – Xưởng nội thất Hải Phòng | 078 555 2222",
-            "desc": f"Liên hệ xưởng nội thất VND Home: điện thoại, Zalo 078 555 2222, email {EMAIL}, địa chỉ {ADDR}. Hẹn lịch đo, nhận 3D miễn phí.",
+    return {"path": "/lien-he/", "title": "Liên hệ VND Home – Xưởng nội thất Hải Phòng | 0785 552 222",
+            "desc": f"Liên hệ xưởng nội thất VND Home: điện thoại, Zalo 0785 552 222, email {EMAIL}, địa chỉ {ADDR}. Hẹn lịch đo, nhận 3D miễn phí.",
             "body": body, "img": "khach-4", "crumbs": [("Liên hệ", "/lien-he/")], "ptype": "ContactPage", "js": form_js}
 
 def p404():
@@ -234,10 +235,10 @@ def chon_xuong():
 <h2 id="dau-hieu">Dấu hiệu nên cẩn thận</h2>
 <ul><li>Báo giá trọn gói một con số, không tách hạng mục, không ghi vật liệu.</li><li>Đòi đặt cọc lớn trước khi có bản 3D.</li><li>Không cho xem xưởng, không có địa chỉ rõ ràng.</li><li>Giá rẻ bất thường so với mặt bằng.</li></ul>
 <h2 id="vnd-home">Thông tin để anh chị kiểm tra VND Home</h2>
-<p>VND Home thuộc <strong>Công ty TNHH VND Capital</strong>, mã số doanh nghiệp <strong>0202358493</strong>, địa chỉ Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng. Xưởng dùng máy CNC router 4 đầu; đo tận nơi, 3D miễn phí, báo giá bóc tách từng tấm ván. Anh chị có thể gọi 078 555 2222 để hẹn đến xem xưởng. Xem <a href="/xuong-noi-that-hai-phong/">xưởng sản xuất</a> và <a href="/quy-trinh/">quy trình 8 bước</a>.</p>"""
+<p>VND Home thuộc <strong>Công ty TNHH VND Capital</strong>, mã số doanh nghiệp <strong>0202358493</strong>, trụ sở đăng ký tại Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng; xưởng sản xuất tại Kiến Hưng, Kiến Thụy, Hải Phòng. Xưởng dùng máy CNC router 4 đầu; đo tận nơi, 3D miễn phí, báo giá bóc tách từng tấm ván. Anh chị có thể gọi 0785 552 222 để hẹn đến xem xưởng. Xem <a href="/xuong-noi-that-hai-phong/">xưởng sản xuất</a> và <a href="/quy-trinh/">quy trình 8 bước</a>.</p>"""
     faq = [("Làm sao biết xưởng nội thất có uy tín?", "Kiểm tra địa chỉ xưởng thật, mã số doanh nghiệp, báo giá ghi rõ vật liệu từng hạng mục, hợp đồng có lịch thanh toán và bảo hành, cùng đánh giá của khách thật."),
            ("Nên đặt cọc bao nhiêu?", "Chỉ đặt cọc sau khi đã chốt 3D và báo giá chi tiết; tại VND Home đợt cọc là 50% khi ký hợp đồng."),
-           ("Xưởng nội thất VND Home ở đâu?", "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng. Gọi 078 555 2222 để hẹn.")]
+           ("Xưởng nội thất VND Home ở đâu?", "Xưởng ở Kiến Hưng, Kiến Thụy, Hải Phòng, mở cửa 8:00 – 17:30. Gọi 0785 552 222 để hẹn.")]
     return art("kinh-nghiem-chon-xuong-noi-that", "Kinh nghiệm chọn xưởng nội thất uy tín: 8 điều cần kiểm tra | VND Home", "Kinh nghiệm chọn xưởng nội thất uy tín ở Hải Phòng",
                "8 điều cần kiểm tra trước khi đặt cọc làm nội thất: xưởng thật, pháp nhân, 3D theo số đo, báo giá chi tiết, hợp đồng, bảo hành và dấu hiệu cần cẩn thận.",
                "thiet-ke", "Bản vẽ kỹ thuật trên bàn làm việc", "Tám điều nên kiểm tra trước khi đặt cọc, và các dấu hiệu nên cẩn thận.", body, faq)

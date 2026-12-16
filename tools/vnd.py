@@ -4,12 +4,16 @@ import json, os, html, re
 
 DOMAIN = "https://vndhome.622.vn"
 BRAND = "VND Home"
-PHONE = "078 555 2222"
+PHONE = "0785 552 222"
 TEL = "0785552222"
 TEL_INTL = "+84785552222"
 ZALO = "https://zalo.me/0785552222"
 EMAIL = "vungocdauofficial@gmail.com"
-ADDR = "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng"
+ADDR = "Kiến Hưng, Kiến Thụy, Hải Phòng"  # địa chỉ xưởng, khớp Google Maps
+POSTAL = "180000"
+HOURS = "8:00 – 17:30"
+LEGAL_ADDR = "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng"  # trụ sở đăng ký kinh doanh
+BIZ_NAME = "VND Home - Xưởng Nội Thất Gỗ MDF"
 LEGAL = "Công ty TNHH VND Capital"
 MST = "0202358493"
 TODAY = "2026-12-16"
@@ -17,7 +21,7 @@ FB = "https://www.facebook.com/vndnoithat"
 TIKTOK = "https://www.tiktok.com/@vndnoithat"
 # Dán link Google Maps của xưởng vào đây khi có (ví dụ https://maps.app.goo.gl/...), web sẽ tự hiện nút "Chỉ đường"
 MAPS = ""
-GEO = (20.7236, 106.5536)  # Tiên Lãng, Hải Phòng (gần đúng)
+GEO = (20.7560, 106.6560)  # Kiến Thụy, Hải Phòng (gần đúng)
 
 META = json.load(open(os.path.join(os.path.dirname(__file__), "imgmeta.json")))
 
@@ -233,11 +237,11 @@ def footer():
     return f'''<footer class="ft"><div class="wrap"><div class="cols">
 <div class="nap"><a class="logo" href="/" aria-label="VND Home"><img src="/img/logo-272.webp" width="136" height="44" alt="VND Home" loading="lazy"></a>
 <p style="margin-top:18px">Xưởng nội thất gỗ công nghiệp MDF tại Hải Phòng. Đo tận nơi, dựng 3D, cắt CNC tại xưởng, lắp đặt trong bán kính 300 km.</p>
-<p><b>VND Home</b><br>{ADDR}<br><a href="tel:{TEL}" style="display:inline">{PHONE}</a> · <a href="mailto:{EMAIL}" style="display:inline">{EMAIL}</a></p>
+<p><b>{BIZ_NAME}</b><br>Xưởng: {ADDR}<br>Mở cửa: {HOURS} hằng ngày<br><a href="tel:{TEL}" style="display:inline">{PHONE}</a> · <a href="mailto:{EMAIL}" style="display:inline">{EMAIL}</a></p>
 <div class="soc"><a href="{FB}" rel="noopener me" target="_blank" aria-label="Facebook VND Home">{ic("fb",20)}</a><a href="{TIKTOK}" rel="noopener me" target="_blank" aria-label="TikTok VND Home">{ic("tt",20)}</a><a href="{ZALO}" rel="nofollow noopener" target="_blank" aria-label="Zalo VND Home">{ic("chat",20)}</a>{f'<a href="{MAPS}" rel="noopener" target="_blank" aria-label="VND Home trên Google Maps">{ic("map",20)}</a>' if MAPS else ""}</div></div>
 {col("Dịch vụ", FOOT_SVC)}{col("Khu vực", FOOT_AREA)}{col("Công ty", FOOT_CO)}
 </div>
-<div class="legal">VND Home là thương hiệu của <b>{LEGAL.upper()}</b> (tên viết tắt: VND CAPITAL). Mã số doanh nghiệp: {MST}. Địa chỉ: {ADDR}, Việt Nam. Điện thoại: {PHONE}. Email: {EMAIL}.<br>Một số ảnh trên website là ảnh minh họa phong cách; ảnh công trình thật của VND Home được cập nhật dần. © 2026 VND Home.</div>
+<div class="legal">VND Home là thương hiệu của <b>{LEGAL.upper()}</b> (tên viết tắt: VND CAPITAL). Mã số doanh nghiệp: {MST}. Trụ sở đăng ký: {LEGAL_ADDR}, Việt Nam. Xưởng sản xuất: {ADDR}. Điện thoại: {PHONE}. Email: {EMAIL}.<br>Một số ảnh trên website là ảnh minh họa phong cách; ảnh công trình thật của VND Home được cập nhật dần. © 2026 VND Home.</div>
 </div></footer>
 <nav class="bar" aria-label="Liên hệ nhanh"><a href="tel:{TEL}">{ic("phone",20)}Gọi {PHONE}</a><a href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",20)}Nhắn Zalo</a></nav>'''
 
@@ -247,12 +251,13 @@ AREAS = ["Hải Phòng", "Hải Dương", "Quảng Ninh", "Hà Nội", "Hưng Y�
 
 def biz():
     return {
-        "@type": "HomeAndConstructionBusiness", "@id": ORG_ID, "name": "VND Home – Xưởng nội thất Hải Phòng",
-        "alternateName": ["VND Home", "Nội thất VND Home", "Xưởng nội thất VND Home"],
+        "@type": "HomeAndConstructionBusiness", "@id": ORG_ID, "name": BIZ_NAME,
+        "alternateName": ["VND Home", "Nội thất VND Home", "Xưởng nội thất VND Home", "VND Home – Xưởng nội thất Hải Phòng"],
         "legalName": LEGAL, "taxID": MST, "url": DOMAIN + "/", "telephone": TEL_INTL, "email": EMAIL,
         "logo": DOMAIN + "/img/icon-512.png", "image": [DOMAIN + "/img/og.jpg", DOMAIN + "/img/hero-1200.webp"],
         "description": "Xưởng sản xuất và thi công nội thất gỗ công nghiệp MDF tại Hải Phòng: tủ bếp, tủ quần áo, giường, kệ tivi, vách ốp, nội thất chung cư và nhà phố trọn gói. Đo tận nơi, thiết kế 3D miễn phí, cắt CNC tại xưởng, phục vụ bán kính 300 km.",
-        "address": {"@type": "PostalAddress", "streetAddress": "Thôn Đồng Cống, xã Tiên Lãng", "addressLocality": "Hải Phòng", "addressRegion": "Hải Phòng", "addressCountry": "VN"},
+        "address": {"@type": "PostalAddress", "streetAddress": "Kiến Hưng, Kiến Thụy", "addressLocality": "Hải Phòng", "addressRegion": "Hải Phòng", "postalCode": POSTAL, "addressCountry": "VN"},
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:00", "closes": "17:30"}],
         "geo": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]},
         "areaServed": [{"@type": "GeoCircle", "geoMidpoint": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}, "geoRadius": "300000"}]
                       + [{"@type": "AdministrativeArea", "name": a} for a in AREAS],
@@ -261,7 +266,7 @@ def biz():
         "contactPoint": {"@type": "ContactPoint", "telephone": TEL_INTL, "contactType": "customer service", "areaServed": "VN", "availableLanguage": "vi"},
         "sameAs": [FB, TIKTOK] + ([MAPS] if MAPS else []),
         **({"hasMap": MAPS} if MAPS else {}),
-        "parentOrganization": {"@type": "Organization", "name": LEGAL, "legalName": LEGAL, "taxID": MST, "address": ADDR + ", Việt Nam"},
+        "parentOrganization": {"@type": "Organization", "name": LEGAL, "legalName": LEGAL, "taxID": MST, "address": LEGAL_ADDR + ", Việt Nam"},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Dịch vụ nội thất", "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": DOMAIN + u}} for u, n in FOOT_SVC[:6]]},
     }

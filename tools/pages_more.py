@@ -16,7 +16,7 @@ def xuong():
 <section class="sec"><div class="wrap"><div class="note"><b>Ảnh xưởng thật đang được cập nhật.</b> Ảnh máy CNC, khu dán cạnh và đội thợ của VND Home sẽ thay cho ảnh minh họa ở trang này. Anh chị muốn xem tận nơi, gọi {PHONE} để hẹn giờ.</div></div></section>
 {faq_html(faq)}{cta("Đến xem xưởng hoặc hẹn lịch đo", "Gọi trước để xưởng sắp người đón. Hoặc nhắn Zalo để đặt lịch đo tận nhà.")}'''
     return {"path": "/xuong-noi-that-hai-phong/", "title": "Xưởng nội thất Hải Phòng – Xưởng gỗ công nghiệp MDF cắt CNC | VND Home",
-            "desc": "Xưởng sản xuất nội thất gỗ công nghiệp MDF tại Hải Phòng: máy CNC 4 đầu, bóc tách phần mềm, dán cạnh kín mép. Làm thẳng tại xưởng, giá sát chi phí. Gọi 078 555 2222.",
+            "desc": "Xưởng sản xuất nội thất gỗ công nghiệp MDF tại Hải Phòng: máy CNC 4 đầu, bóc tách phần mềm, dán cạnh kín mép. Làm thẳng tại xưởng, giá sát chi phí. Gọi 0785 552 222.",
             "body": body, "faq": faq, "img": "thiet-ke", "crumbs": [("Xưởng sản xuất", "/xuong-noi-that-hai-phong/")]}
 
 def quy_trinh():
@@ -58,7 +58,7 @@ def khu_vuc():
            ("Ở tỉnh xa có được đo tận nơi không?", "Có. Lịch đo được ghép theo tuyến để giảm chi phí đi lại; ngày đo được hẹn trước với chủ nhà."),
            ("Chi phí vận chuyển đến tỉnh khác tính thế nào?", "Ghi thành dòng riêng trong báo giá trước khi ký hợp đồng, tùy quãng đường và khối lượng hàng."),
            ("Bảo hành ở tỉnh xa thế nào?", "Vẫn bảo hành 24 tháng như ở Hải Phòng. Lỗi phụ kiện thường được xử lý trong chuyến kỹ thuật gần nhất theo tuyến.")]
-    body = f'''{page_hero([("Khu vực phục vụ", "/khu-vuc-phuc-vu/")], "Khu vực phục vụ", "Làm nội thất trong bán kính 300 km quanh Hải Phòng", "Xưởng đặt tại Tiên Lãng, Hải Phòng. Đội đo, đội lắp và xe chở hàng đi theo tuyến tới Hải Dương, Quảng Ninh, Thái Bình, Hưng Yên, Hà Nội và các tỉnh lân cận.", "khach-3", "Phòng khách rộng với sofa xám và ô kính dài")}
+    body = f'''{page_hero([("Khu vực phục vụ", "/khu-vuc-phuc-vu/")], "Khu vực phục vụ", "Làm nội thất trong bán kính 300 km quanh Hải Phòng", "Xưởng đặt tại Kiến Thụy, Hải Phòng. Đội đo, đội lắp và xe chở hàng đi theo tuyến tới Hải Dương, Quảng Ninh, Thái Bình, Hưng Yên, Hà Nội và các tỉnh lân cận.", "khach-3", "Phòng khách rộng với sofa xám và ô kính dài")}
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Danh sách khu vực</p><h2>Tỉnh, thành VND Home nhận làm</h2><p class="lead">Tên tỉnh ghi theo địa giới hành chính mới từ năm 2025, kèm tên cũ để anh chị dễ tìm.</p></div><div class="areas">{blocks}</div></div></section>
 <section class="sec paper"><div class="wrap grid2"><div><p class="kick">Làm việc ở tỉnh xa</p><h2>Ở xa vẫn đo tận nơi, lắp đặt tận nhà</h2></div><div><ul class="checks"><li>Gửi ảnh hiện trạng hoặc bản vẽ qua Zalo để báo giá sơ bộ trước</li><li>Hẹn ngày đo theo tuyến, đo một lần đủ dữ liệu</li><li>Duyệt 3D và báo giá online qua Zalo, không cần lên xưởng</li><li>Sản xuất tại xưởng Hải Phòng, chở và lắp trong một chuyến</li><li>Chi phí vận chuyển ghi rõ trong báo giá</li></ul></div></div></section>
 {faq_html(faq)}{cta()}'''
@@ -86,7 +86,7 @@ def hai_duong():
     return area_page("noi-that-hai-duong", "Hải Dương", "Nội thất Hải Dương: đóng tủ bếp, tủ áo, nội thất chung cư từ xưởng Hải Phòng",
       "Hải Dương cũ nay thuộc TP Hải Phòng. VND Home đo tận nơi, dựng 3D miễn phí và lắp đặt nội thất MDF tại Hải Dương, Chí Linh, Kinh Môn và các khu vực lân cận.",
       "khach-2", "Phòng khách sáng với sofa da và tủ thấp",
-      "Từ xưởng ở Tiên Lãng đến trung tâm Hải Dương cũ khoảng 70 – 80 km, đi khoảng 1 giờ 30 phút. Lịch đo và lắp đặt được xếp theo tuyến trong tuần.",
+      "Từ xưởng ở Kiến Thụy đến trung tâm Hải Dương cũ khoảng 60 – 70 km, đi khoảng 1 giờ 15 phút. Lịch đo và lắp đặt được xếp theo tuyến trong tuần.",
       """<p>Từ năm 2025, tỉnh Hải Dương được hợp nhất vào thành phố Hải Phòng. Với VND Home, Hải Dương là khu vực phục vụ thường xuyên như nội thành: cùng quy trình, cùng bảng giá, cùng chế độ bảo hành.</p>
 <p>Anh chị ở các khu đô thị, chung cư mới hay nhà phố tại Hải Dương có thể gửi ảnh hiện trạng qua Zalo để được tư vấn sơ bộ, rồi hẹn ngày thợ đến đo.</p>
 <ul class="checks"><li>Hải Dương, Chí Linh, Kinh Môn</li><li>Cẩm Giàng, Gia Lộc, Bình Giang, Thanh Miện, Ninh Giang, Tứ Kỳ</li></ul>""",
@@ -95,13 +95,13 @@ def hai_duong():
        ("Giá ở Hải Dương có khác Hải Phòng không?", "Đơn giá sản phẩm như nhau. Chi phí vận chuyển, nếu có, ghi riêng trong báo giá trước khi ký."),
        ("Bao lâu thì lắp xong?", "Tùy khối lượng; căn hộ 2 phòng ngủ dự kiến 7 – 15 ngày làm việc từ khi chốt thiết kế và đặt cọc.")],
       "Nội thất Hải Dương – Đóng tủ bếp, tủ áo MDF từ xưởng Hải Phòng | VND Home",
-      "Làm nội thất tại Hải Dương (nay thuộc TP Hải Phòng): tủ bếp, tủ quần áo, nội thất chung cư MDF. Đo tận nơi, 3D miễn phí, sản xuất tại xưởng Hải Phòng. Gọi 078 555 2222.")
+      "Làm nội thất tại Hải Dương (nay thuộc TP Hải Phòng): tủ bếp, tủ quần áo, nội thất chung cư MDF. Đo tận nơi, 3D miễn phí, sản xuất tại xưởng Hải Phòng. Gọi 0785 552 222.")
 
 def quang_ninh():
     return area_page("noi-that-quang-ninh", "Quảng Ninh", "Nội thất Quảng Ninh: tủ bếp, tủ áo, chung cư Hạ Long từ xưởng Hải Phòng",
       "VND Home nhận làm nội thất gỗ MDF tại Hạ Long, Uông Bí, Quảng Yên, Đông Triều, Cẩm Phả. Khí hậu ven biển ẩm, nên chú trọng MDF chống ẩm và dán cạnh kín.",
       "khach-1", "Phòng khách mở ra hiên với vách gỗ",
-      "Từ xưởng ở Tiên Lãng đến Hạ Long khoảng 90 km, đi khoảng 1 giờ 30 phút qua cao tốc; Uông Bí, Quảng Yên gần hơn. Vân Đồn, Móng Cái đi theo lịch tuyến.",
+      "Từ xưởng ở Kiến Thụy đến Hạ Long khoảng 75 – 85 km, đi khoảng 1 giờ 15 phút qua cao tốc; Uông Bí, Quảng Yên gần hơn. Vân Đồn, Móng Cái đi theo lịch tuyến.",
       """<p>Quảng Ninh có nhiều chung cư, căn hộ ven biển và nhà phố ở Hạ Long, Cẩm Phả. Không khí mặn và ẩm làm ván, phụ kiện kém chất lượng nhanh xuống cấp, nên khi làm nội thất ở đây VND Home ưu tiên:</p>
 <ul class="checks"><li>MDF chống ẩm lõi xanh cho tủ bếp, tủ lavabo và cả tủ áo sát tường ngoài</li><li>Dán cạnh kín bốn mặt, chân nhựa cách sàn</li><li>Bản lề, ray mạ chống gỉ</li></ul>
 <p>Căn hộ cho thuê, homestay ở Hạ Long cũng là loại công trình phù hợp: cần đồ bền, dễ lau chùi, làm đồng loạt nhiều phòng cùng mẫu.</p>""",
@@ -110,28 +110,28 @@ def quang_ninh():
        ("Có làm nội thất căn hộ cho thuê, homestay không?", "Có. Làm đồng loạt nhiều phòng cùng mẫu giúp giảm giá thành và dễ thay thế sau này."),
        ("Chi phí vận chuyển ra Quảng Ninh?", "Ghi thành dòng riêng trong báo giá, tùy quãng đường và khối lượng hàng.")],
       "Nội thất Quảng Ninh, Hạ Long – Tủ bếp, tủ áo MDF chống ẩm | VND Home",
-      "Làm nội thất gỗ MDF chống ẩm tại Quảng Ninh: Hạ Long, Uông Bí, Quảng Yên, Cẩm Phả. Tủ bếp, tủ áo, chung cư, homestay. Đo tận nơi, 3D miễn phí. Gọi 078 555 2222.")
+      "Làm nội thất gỗ MDF chống ẩm tại Quảng Ninh: Hạ Long, Uông Bí, Quảng Yên, Cẩm Phả. Tủ bếp, tủ áo, chung cư, homestay. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.")
 
 def thai_binh():
-    return area_page("noi-that-thai-binh-hung-yen", "Thái Bình, Hưng Yên", "Nội thất Thái Bình, Hưng Yên: xưởng MDF ngay bên kia sông",
-      "Xưởng VND Home ở Tiên Lãng, giáp Thái Bình cũ (nay thuộc tỉnh Hưng Yên). Đo tận nơi, 3D miễn phí, lắp đặt tủ bếp, tủ áo, nội thất nhà phố và chung cư.",
+    return area_page("noi-that-thai-binh-hung-yen", "Thái Bình, Hưng Yên", "Nội thất Thái Bình, Hưng Yên: đặt thẳng từ xưởng MDF Hải Phòng",
+      "Xưởng VND Home ở Kiến Thụy, Hải Phòng, cách Thái Bình cũ (nay thuộc tỉnh Hưng Yên) khoảng 1 giờ đi xe. Đo tận nơi, 3D miễn phí, lắp đặt tủ bếp, tủ áo, nội thất nhà phố và chung cư.",
       "ngu-5", "Phòng ngủ với đầu giường bọc nệm và tủ đầu giường",
-      "Tiên Lãng nằm sát Thái Bình cũ: đến Quỳnh Phụ, Thái Thụy chỉ khoảng 30 – 40 km, đến trung tâm Thái Bình khoảng 50 km. Khu vực Hưng Yên cũ, Văn Lâm, Mỹ Hào khoảng 90 – 110 km.",
-      """<p>Từ năm 2025, Thái Bình và Hưng Yên hợp nhất thành tỉnh Hưng Yên. Với VND Home, đây là khu vực rất gần: xưởng ở Tiên Lãng chỉ cách Thái Bình cũ một con sông, nên đo, lắp và bảo hành đều nhanh.</p>
+      "Từ xưởng ở Kiến Thụy qua cầu sang Thái Thụy, Quỳnh Phụ khoảng 40 – 50 km; đến trung tâm Thái Bình khoảng 60 – 70 km. Khu vực Hưng Yên cũ, Văn Lâm, Mỹ Hào khoảng 90 – 110 km.",
+      """<p>Từ năm 2025, Thái Bình và Hưng Yên hợp nhất thành tỉnh Hưng Yên. Với VND Home, đây là khu vực gần: từ xưởng ở Kiến Thụy chỉ khoảng 1 giờ đi xe, nên đo, lắp và bảo hành đều nhanh.</p>
 <p>Nhà phố, nhà nhiều tầng ở Thái Bình, Hưng Yên thường cần tủ bếp, tủ áo, tủ giày, phòng thờ đơn giản và nội thất phòng ngủ cho từng tầng; VND Home làm theo đúng số đo từng tầng, chia module để đưa lên cầu thang hẹp.</p>
 <ul class="checks"><li>Thái Bình, Quỳnh Phụ, Thái Thụy, Kiến Xương, Tiền Hải, Đông Hưng, Vũ Thư</li><li>Hưng Yên, Văn Lâm, Mỹ Hào, Văn Giang, Yên Mỹ, Khoái Châu</li></ul>""",
-      [("pin","Gần xưởng","Khu Thái Bình cũ chỉ 30 – 50 km từ xưởng."),("ruler","Đo từng tầng","Nhà phố nhiều tầng đo đủ một lần."),("shield","Bảo hành nhanh","Kỹ thuật tới nhanh khi cần.")],
-      [("VND Home có làm nội thất ở Thái Bình không?", "Có. Thái Bình cũ (nay thuộc tỉnh Hưng Yên) giáp ngay xưởng ở Tiên Lãng, là khu vực phục vụ thường xuyên."),
+      [("pin","Gần xưởng","Khu Thái Bình cũ khoảng 1 giờ đi xe từ xưởng."),("ruler","Đo từng tầng","Nhà phố nhiều tầng đo đủ một lần."),("shield","Bảo hành nhanh","Kỹ thuật tới nhanh khi cần.")],
+      [("VND Home có làm nội thất ở Thái Bình không?", "Có. Thái Bình cũ (nay thuộc tỉnh Hưng Yên) cách xưởng ở Kiến Thụy khoảng 1 giờ đi xe, là khu vực phục vụ thường xuyên."),
        ("Có làm ở Hưng Yên, Văn Giang, Mỹ Hào không?", "Có, trong bán kính phục vụ 300 km của xưởng."),
        ("Nhà phố nhiều tầng có làm trọn gói được không?", "Được. Đo từng tầng, thiết kế 3D cả nhà, báo giá tách theo tầng để chủ nhà làm dần nếu cần.")],
       "Nội thất Thái Bình, Hưng Yên – Đóng tủ bếp, tủ áo MDF giá xưởng | VND Home",
-      "Làm nội thất gỗ MDF tại Thái Bình, Hưng Yên: tủ bếp, tủ quần áo, nhà phố, chung cư. Xưởng ở Tiên Lãng sát Thái Bình, đo tận nơi, 3D miễn phí. Gọi 078 555 2222.")
+      "Làm nội thất gỗ MDF tại Thái Bình, Hưng Yên: tủ bếp, tủ quần áo, nhà phố, chung cư. Xưởng Hải Phòng cách khoảng 1 giờ, đo tận nơi, 3D miễn phí. Gọi 0785 552 222.")
 
 def ha_noi():
     return area_page("noi-that-ha-noi", "Hà Nội", "Nội thất Hà Nội giá xưởng: đặt làm từ xưởng MDF Hải Phòng",
       "Chủ nhà ở Hà Nội có thể đặt nội thất trực tiếp từ xưởng VND Home ở Hải Phòng: đo tận nơi, duyệt 3D và báo giá qua Zalo, sản xuất bằng máy CNC và chở lên lắp trong một chuyến.",
       "khach-4", "Phòng khách sáng màu với gương mây tre",
-      "Từ xưởng đến Hà Nội khoảng 120 – 130 km, đi khoảng 2 giờ theo cao tốc Hà Nội – Hải Phòng. Đo và lắp đặt đi theo lịch hẹn trước.",
+      "Từ xưởng đến Hà Nội khoảng 110 – 120 km, đi khoảng 2 giờ theo cao tốc Hà Nội – Hải Phòng. Đo và lắp đặt đi theo lịch hẹn trước.",
       """<p>Ở Hà Nội có rất nhiều đơn vị nội thất, nhưng phần lớn nhận đơn rồi đặt xưởng gia công. Đặt thẳng tại xưởng giúp chủ nhà biết rõ ai sản xuất, dùng ván gì và trả đúng chi phí sản xuất, không qua nhiều lớp trung gian.</p>
 <p>Phù hợp nhất với Hà Nội là các đơn nội thất chung cư trọn gói hoặc nhiều hạng mục cùng lúc, để chuyến đo và chuyến lắp được dùng hiệu quả.</p>
 <ul class="checks"><li>Gửi mặt bằng căn hộ qua Zalo để báo giá sơ bộ</li><li>Hẹn ngày đo, duyệt 3D và báo giá online</li><li>Sản xuất tại Hải Phòng, chở và lắp trong một chuyến</li></ul>""",
@@ -140,6 +140,6 @@ def ha_noi():
        ("Chi phí vận chuyển lên Hà Nội tính thế nào?", "Ghi thành dòng riêng trong báo giá trước khi ký, tùy khối lượng hàng."),
        ("Bảo hành ở Hà Nội thế nào?", "Bảo hành 24 tháng như ở Hải Phòng; lỗi phụ kiện được xử lý theo lịch kỹ thuật tuyến Hà Nội.")],
       "Nội thất Hà Nội giá xưởng – Đặt nội thất MDF từ xưởng Hải Phòng | VND Home",
-      "Đặt nội thất chung cư, tủ bếp, tủ áo gỗ MDF tại Hà Nội trực tiếp từ xưởng VND Home Hải Phòng. Đo tận nơi, 3D và báo giá qua Zalo, giá tận xưởng. Gọi 078 555 2222.")
+      "Đặt nội thất chung cư, tủ bếp, tủ áo gỗ MDF tại Hà Nội trực tiếp từ xưởng VND Home Hải Phòng. Đo tận nơi, 3D và báo giá qua Zalo, giá tận xưởng. Gọi 0785 552 222.")
 
 ALL = [xuong, quy_trinh, khu_vuc, hai_duong, quang_ninh, thai_binh, ha_noi]

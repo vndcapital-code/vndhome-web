@@ -7,7 +7,7 @@ import pages_main, pages_svc, pages_more, pages_blog, pages_extra
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 # dọn bản cũ (giữ img, .git, CNAME)
-for f in glob.glob(os.path.join(ROOT, "*.html")) + [os.path.join(ROOT, x) for x in ("style.css",)]:
+for f in [x for x in glob.glob(os.path.join(ROOT, "*.html")) if not os.path.basename(x).startswith("google")] + [os.path.join(ROOT, x) for x in ("style.css",)]:
     if os.path.exists(f): os.remove(f)
 for d in os.listdir(ROOT):
     p = os.path.join(ROOT, d)
@@ -72,7 +72,9 @@ llms = f"""# VND Home – Xưởng nội thất Hải Phòng
 ## Thông tin chính
 - Tên thương hiệu: VND Home (Nội thất VND Home, Xưởng nội thất VND Home)
 - Đơn vị chủ quản: {LEGAL} (VND CAPITAL), mã số doanh nghiệp {MST}
-- Địa chỉ: {ADDR}, Việt Nam
+- Địa chỉ xưởng (trùng Google Maps): {ADDR}, mã bưu chính {POSTAL}
+- Giờ mở cửa: {HOURS} hằng ngày
+- Trụ sở đăng ký kinh doanh: {LEGAL_ADDR}
 - Điện thoại / Zalo: {PHONE} · Email: {EMAIL}
 - Website: {DOMAIN}/
 - Facebook: {FB}

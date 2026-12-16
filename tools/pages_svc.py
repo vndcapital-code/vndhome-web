@@ -38,7 +38,7 @@ def chung_cu():
         "Nội thất chung cư trọn gói tại Hải Phòng", "Một hợp đồng cho cả căn hộ: đo tận nơi, thiết kế 3D miễn phí, sản xuất bằng máy CNC tại xưởng, lắp đặt đồng bộ và bảo hành 24 tháng.",
         "bep-dao", "Bếp căn hộ với tủ cao vân gỗ và đảo bếp", "Một đầu mối cho cả căn hộ", intro, pts, MAT_TABLE, faq,
         "Nội thất chung cư Hải Phòng trọn gói – Xưởng MDF VND Home | 3D miễn phí",
-        "Thi công nội thất chung cư trọn gói tại Hải Phòng: tủ bếp, tủ áo, giường, kệ tivi bằng gỗ MDF. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp đặt nhanh, ít ồn. Gọi 078 555 2222.",
+        "Thi công nội thất chung cư trọn gói tại Hải Phòng: tủ bếp, tủ áo, giường, kệ tivi bằng gỗ MDF. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp đặt nhanh, ít ồn. Gọi 0785 552 222.",
         "Thi công nội thất chung cư trọn gói",
         gallery=[("khach-2", "Phòng khách ấm, vật liệu gỗ sáng"), ("ngu-4", "Phòng ngủ tối giản"), ("bep-3", "Bếp chữ I trắng hiện đại")],
         related=rel("tb", "ta", "kt", "gn", "np", "bg"))
@@ -59,7 +59,7 @@ def nha_pho():
         "Nội thất nhà phố, nhà ống tại Hải Phòng", "Đo từng tầng, thiết kế 3D theo đúng nhà, tận dụng gầm cầu thang và hốc tường. Sản xuất tại xưởng, chia module để lắp qua cầu thang hẹp.",
         "nha-1", "Nhà phố hiện đại với ốp gỗ mặt ngoài", "Nội thất vừa khít nhà hẹp, nhiều tầng", intro, pts, MAT_TABLE, faq,
         "Nội thất nhà phố Hải Phòng – Nhà ống, liền kề | Xưởng MDF VND Home",
-        "Làm nội thất nhà phố, nhà ống, nhà liền kề tại Hải Phòng bằng gỗ MDF: tủ bếp, tủ giày, tủ gầm cầu thang, tủ áo, giường. Đo tận nơi, 3D miễn phí. Gọi 078 555 2222.",
+        "Làm nội thất nhà phố, nhà ống, nhà liền kề tại Hải Phòng bằng gỗ MDF: tủ bếp, tủ giày, tủ gầm cầu thang, tủ áo, giường. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Thi công nội thất nhà phố", related=rel("cc", "tb", "ta", "kt", "bg"))
 
 def tu_bep():
@@ -79,7 +79,7 @@ def tu_bep():
         "Tủ bếp MDF chống ẩm tại Hải Phòng", "Tủ bếp chữ I, L, U và bếp đảo, đo đúng từng centimet, dựng 3D trước khi sản xuất, cắt CNC tại xưởng.",
         "bep-4", "Tủ bếp chữ U màu xám than, mặt đá trắng", "Bền với hơi ẩm, khít từng milimet", intro, pts, MAT_TABLE, faq,
         "Tủ bếp Hải Phòng – Tủ bếp MDF chống ẩm đóng theo yêu cầu | VND Home",
-        "Đóng tủ bếp MDF chống ẩm tại Hải Phòng: chữ I, L, U, bếp đảo. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp 1 – 2 ngày, bảo hành 24 tháng. Gọi 078 555 2222.",
+        "Đóng tủ bếp MDF chống ẩm tại Hải Phòng: chữ I, L, U, bếp đảo. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp 1 – 2 ngày, bảo hành 24 tháng. Gọi 0785 552 222.",
         "Đóng tủ bếp MDF chống ẩm",
         gallery=[("bep-1", "Bếp chữ L cánh xám bóng"), ("bep-2", "Bếp trắng tân cổ điển"), ("bep-3", "Bếp chữ I trắng, đảo bếp")],
         related=rel("cc", "ta", "kt", "bg"))
@@ -101,7 +101,7 @@ def tu_ao():
         "Tủ quần áo gỗ MDF đóng theo yêu cầu tại Hải Phòng", "Tủ áo kịch trần, cánh mở hoặc cánh lùa, chia khoang theo đồ dùng. Giá tham khảo từ 1.750.000 đ/m² mặt đứng.",
         "tu-go", "Tủ quần áo hai cánh vân gỗ ấm có ngăn kéo", "Đúng kích thước phòng, đúng thói quen dùng", intro, pts, MAT_TABLE, faq,
         "Tủ quần áo Hải Phòng – Tủ áo MDF kịch trần giá xưởng | VND Home",
-        "Đóng tủ quần áo gỗ MDF tại Hải Phòng: kịch trần, cánh mở, cánh lùa, chia khoang theo yêu cầu. Giá từ 1.750.000 đ/m² mặt đứng. 3D miễn phí. Gọi 078 555 2222.",
+        "Đóng tủ quần áo gỗ MDF tại Hải Phòng: kịch trần, cánh mở, cánh lùa, chia khoang theo yêu cầu. Giá từ 1.750.000 đ/m² mặt đứng. 3D miễn phí. Gọi 0785 552 222.",
         "Đóng tủ quần áo gỗ MDF", offers=offer(1750000, "MTK", "m² mặt đứng"),
         gallery=[("ngu-3", "Phòng ngủ tông tối, tủ và đầu giường bọc"), ("ngu-1", "Phòng ngủ vách ốp tối màu"), ("ke-1", "Tủ treo vân gỗ sồi")],
         related=rel("gn", "cc", "kt", "bg"))
@@ -121,7 +121,7 @@ def giuong():
         "Giường ngủ gỗ MDF đóng theo yêu cầu tại Hải Phòng", "Giường 1m6 – 1m8, đầu giường ốp, ngăn kéo dưới gầm, đồng bộ với tủ áo. Giá tham khảo từ 4.500.000 đ/chiếc.",
         "ngu-2", "Phòng ngủ với giường đầu bọc xám và tab gỗ sáng", "Chắc chắn, đồng bộ cả phòng ngủ", intro, pts, None, faq,
         "Giường ngủ gỗ MDF Hải Phòng – Đóng giường theo yêu cầu | VND Home",
-        "Đóng giường ngủ gỗ công nghiệp MDF tại Hải Phòng: giường 1m6 – 1m8, đầu giường ốp, ngăn kéo gầm. Giá từ 4.500.000 đ/chiếc. Đo tận nơi, 3D miễn phí. Gọi 078 555 2222.",
+        "Đóng giường ngủ gỗ công nghiệp MDF tại Hải Phòng: giường 1m6 – 1m8, đầu giường ốp, ngăn kéo gầm. Giá từ 4.500.000 đ/chiếc. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Đóng giường ngủ gỗ MDF", offers=offer(4500000, "C62", "chiếc"), related=rel("ta", "cc", "kt", "bg"))
 
 def ke_tivi():
@@ -137,7 +137,7 @@ def ke_tivi():
         "Kệ tivi và vách ốp gỗ MDF tại Hải Phòng", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ phòng khách, đi dây và đèn LED âm. Kệ tivi giá tham khảo từ 1.250.000 đ/mét dài.",
         "khach-5", "Phòng khách với vách tivi đá trắng và hai tủ kệ âm tường", "Mảng tường làm nên phòng khách", intro, pts, None, faq,
         "Kệ tivi, vách ốp tivi gỗ MDF Hải Phòng – Giá xưởng | VND Home",
-        "Làm kệ tivi, vách ốp tivi, vách ốp tường gỗ MDF tại Hải Phòng. Kệ tivi từ 1.250.000 đ/mét dài, đi dây và đèn LED âm. Đo tận nơi, 3D miễn phí. Gọi 078 555 2222.",
+        "Làm kệ tivi, vách ốp tivi, vách ốp tường gỗ MDF tại Hải Phòng. Kệ tivi từ 1.250.000 đ/mét dài, đi dây và đèn LED âm. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Làm kệ tivi và vách ốp gỗ MDF", offers=offer(1250000, "LM", "mét dài"), related=rel("cc", "ta", "gn", "bg"))
 
 def bang_gia():

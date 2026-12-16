@@ -30,10 +30,10 @@ def price_html():
     cards = "".join(f'<div><h3>{t}</h3><p class="mut small" style="margin:0">Giá từ</p><p class="v">{v}</p><p class="u">{u}</p><ul class="checks">{"".join(f"<li>{x}</li>" for x in L)}</ul><a class="more" href="{link}">Chi tiết {ic("arrow",16)}</a></div>' for t, v, u, L, link in PRICES)
     return f'<div class="price">{cards}</div><p class="small mut" style="margin-top:18px">Giá tham khảo năm 2026, chưa gồm VAT. Giá thực tế phụ thuộc kích thước, loại ván, bề mặt và phụ kiện; báo giá chi tiết gửi miễn phí sau khi đo.</p>'
 
-AREA_CARDS = [("/khu-vuc-phuc-vu/#hai-phong", "Hải Phòng", "Nội thành, Thủy Nguyên, An Dương, Kiến An, Tiên Lãng, Vĩnh Bảo…"),
+AREA_CARDS = [("/khu-vuc-phuc-vu/#hai-phong", "Hải Phòng", "Nội thành, Thủy Nguyên, An Dương, Kiến An, Kiến Thụy, Tiên Lãng, Vĩnh Bảo…"),
               ("/noi-that-hai-duong/", "Hải Dương cũ", "Nay thuộc TP Hải Phòng: Hải Dương, Chí Linh, Kinh Môn…"),
               ("/noi-that-quang-ninh/", "Quảng Ninh", "Hạ Long, Uông Bí, Quảng Yên, Cẩm Phả, Đông Triều"),
-              ("/noi-that-thai-binh-hung-yen/", "Thái Bình, Hưng Yên", "Sát Tiên Lãng, qua cầu là tới"),
+              ("/noi-that-thai-binh-hung-yen/", "Thái Bình, Hưng Yên", "Khoảng 1 giờ đi xe từ xưởng"),
               ("/noi-that-ha-noi/", "Hà Nội", "Khoảng 2 giờ theo cao tốc Hà Nội – Hải Phòng"),
               ("/khu-vuc-phuc-vu/", "Các tỉnh trong 300 km", "Bắc Ninh, Ninh Bình, Lạng Sơn, Thái Nguyên, Phú Thọ, Thanh Hóa…")]
 
@@ -41,7 +41,7 @@ def areas_html():
     return '<div class="areas">' + "".join(f'<a href="{u}"><b>{t}</b><span>{d}</span></a>' for u, t, d in AREA_CARDS) + "</div>"
 
 HOME_FAQ = [
- ("Xưởng nội thất VND Home ở đâu?", f"VND Home là xưởng nội thất gỗ công nghiệp MDF tại Hải Phòng, đơn vị chủ quản là {LEGAL} (mã số doanh nghiệp {MST}), địa chỉ {ADDR}. Gọi hoặc Zalo {PHONE} để hẹn lịch đo."),
+ ("Xưởng nội thất VND Home ở đâu?", f"VND Home là xưởng nội thất gỗ công nghiệp MDF tại Hải Phòng, xưởng đặt tại {ADDR}, mở cửa {HOURS} hằng ngày. Đơn vị chủ quản là {LEGAL} (mã số doanh nghiệp {MST}). Gọi hoặc Zalo {PHONE} để hẹn lịch đo."),
  ("VND Home nhận làm nội thất ở những tỉnh nào?", "Nhận đo, sản xuất và lắp đặt trong bán kính khoảng 300 km quanh Hải Phòng: Hải Phòng (gồm cả Hải Dương cũ), Quảng Ninh, Hà Nội, Hưng Yên (gồm Thái Bình cũ), Bắc Ninh, Ninh Bình, Lạng Sơn, Thái Nguyên, Phú Thọ và Thanh Hóa."),
  ("Thiết kế 3D có mất phí không?", "Không. Sau khi đo thực tế, VND Home dựng bản 3D theo đúng kích thước căn nhà và gửi kèm báo giá chi tiết, không thu phí thiết kế."),
  ("Nên dùng MDF thường hay MDF chống ẩm?", "Khu vực bếp, nhà tắm, tường hay ẩm nên dùng MDF chống ẩm lõi xanh. Phòng ngủ, phòng khách khô ráo có thể dùng MDF thường để tiết kiệm chi phí."),
@@ -91,7 +91,7 @@ def home():
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Giá tận xưởng</p><h2>Bảng giá nội thất Hải Phòng tham khảo</h2><p class="lead">Sản xuất trực tiếp tại xưởng nên giá sát chi phí thật. Xem cách tính và các yếu tố làm thay đổi giá ở trang bảng giá.</p></div>
 {price_html()}<p style="margin-top:8px"><a class="more" href="/bang-gia-noi-that/">Xem bảng giá đầy đủ {ic("arrow",16)}</a></p></div></section>
 
-<section class="sec sand"><div class="wrap"><div class="head"><p class="kick">Khu vực phục vụ</p><h2>Làm nội thất trong bán kính 300 km quanh Hải Phòng</h2><p class="lead">Xưởng đặt tại Tiên Lãng, Hải Phòng. Đội đo và đội lắp đặt đi theo tuyến, đồ được chở thẳng từ xưởng đến công trình.</p></div>{areas_html()}</div></section>
+<section class="sec sand"><div class="wrap"><div class="head"><p class="kick">Khu vực phục vụ</p><h2>Làm nội thất trong bán kính 300 km quanh Hải Phòng</h2><p class="lead">Xưởng đặt tại Kiến Thụy, Hải Phòng. Đội đo và đội lắp đặt đi theo tuyến, đồ được chở thẳng từ xưởng đến công trình.</p></div>{areas_html()}</div></section>
 
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Kiến thức</p><h2>Đọc trước khi làm nội thất</h2></div>
 <div class="grid3">
@@ -103,7 +103,7 @@ def home():
 {faq_html(HOME_FAQ)}
 {cta()}'''
     return {"path": "/", "title": "Nội thất Hải Phòng – Xưởng nội thất MDF VND Home | 3D miễn phí, giá tận xưởng",
-            "desc": "Xưởng nội thất Hải Phòng VND Home: thiết kế, sản xuất, thi công nội thất chung cư, nhà phố trọn gói bằng gỗ MDF. Cắt CNC tại xưởng, 3D miễn phí, báo giá từng tấm ván. Gọi 078 555 2222.",
+            "desc": "Xưởng nội thất Hải Phòng VND Home: thiết kế, sản xuất, thi công nội thất chung cư, nhà phố trọn gói bằng gỗ MDF. Cắt CNC tại xưởng, 3D miễn phí, báo giá từng tấm ván. Gọi 0785 552 222.",
             "body": body, "faq": HOME_FAQ, "img": "hero", "preload": preload_hero("hero", hero_sizes)}
 
 # ---------- trang dịch vụ (khung chung) ----------
