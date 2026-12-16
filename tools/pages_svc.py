@@ -70,7 +70,7 @@ def tu_bep():
            ("Chiều cao tủ bếp dưới bao nhiêu là chuẩn?", "Mặt đá thường cao 810 – 860 mm tùy chiều cao người nấu chính; tủ dưới sâu khoảng 600 mm, tủ trên sâu 320 – 350 mm.")]
     intro = """<p>Bếp là nơi ẩm và nóng nhất trong nhà. VND Home dùng <strong>MDF chống ẩm lõi xanh</strong> cho toàn bộ tủ bếp dưới, dán cạnh kín bốn mặt và kê chân nhựa cách sàn để nước không ngấm lên ván.</p>
 <p>Mỗi bộ tủ bếp được đo theo đúng vị trí bếp từ, máy hút mùi, chậu rửa, ổ điện và đường nước, rồi bóc tách thành từng tấm ván và cắt bằng máy CNC. Lỗ bản lề được khoan sẵn nên tủ lắp khít, cánh đều.</p>
-<p>Trước khi ký hợp đồng anh chị nhận bản 3D và báo giá ghi rõ loại ván, độ dày, màu bề mặt, số bản lề, ray ngăn kéo, phụ kiện và đá mặt bếp. Xem thêm <a href="/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/">cách chọn tủ bếp chữ I, L, U</a>.</p>"""
+<p>Trước khi ký hợp đồng anh chị nhận bản 3D và báo giá ghi rõ loại ván, độ dày, màu bề mặt, số bản lề, ray ngăn kéo, phụ kiện và đá mặt bếp. Xem thêm <a href="/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/">cách chọn tủ bếp chữ I, L, U</a> và <a href="/kien-thuc/bao-gia-tu-bep-mdf/">cách đọc báo giá tủ bếp MDF</a>.</p>"""
     pts = [("leaf", "Thân MDF chống ẩm", "Dùng cho toàn bộ tủ bếp dưới, khu chậu rửa có tấm lót."),
            ("shield", "Phụ kiện giảm chấn", "Bản lề và ray bi đóng êm, bền."),
            ("ruler", "Đo theo điện nước", "Chừa sẵn vị trí bếp, hút mùi, chậu, máy rửa bát."),
@@ -91,7 +91,8 @@ def tu_ao():
            ("Tủ áo có làm ngăn kéo, gương, đèn không?", "Có: ngăn kéo ray giảm chấn, khay phụ kiện, gương trong cánh và đèn LED cảm biến; mỗi thứ là một dòng trong báo giá.")]
     intro = """<p>Tủ quần áo là món dùng hằng ngày và chiếm cả một mảng tường, nên cần đúng kích thước phòng và đúng thói quen của người dùng: bao nhiêu ngăn treo dài, treo ngắn, ngăn kéo, chỗ để chăn màn.</p>
 <p>VND Home làm <strong>tủ quần áo kịch trần</strong> theo số đo thực tế, chia khoang theo đồ của từng người. Thân tủ bằng MDF chống ẩm, cánh phủ Melamine hoặc Laminate, bản lề giảm chấn. Giá tính theo m² mặt đứng nên anh chị tự ước tính được trước.</p>
-<ul class="checks"><li>Cánh mở, cánh lùa, tủ góc chữ L</li><li>Chia khoang: treo dài, treo ngắn, ngăn kéo, khay</li><li>Tủ áo kết hợp bàn trang điểm, bàn học</li></ul>"""
+<ul class="checks"><li>Cánh mở, cánh lùa, tủ góc chữ L</li><li>Chia khoang: treo dài, treo ngắn, ngăn kéo, khay</li><li>Tủ áo kết hợp bàn trang điểm, bàn học</li></ul>
+<p>Chưa biết chọn kiểu nào? Đọc <a href="/kien-thuc/tu-quan-ao-canh-lua-hay-canh-mo/">tủ quần áo cánh lùa hay cánh mở</a>.</p>"""
     pts = [("ruler", "Kịch trần, theo dầm", "Tận dụng hết chiều cao phòng, cắt theo dầm trần."),
            ("doc", "Giá theo m² mặt đứng", "Dễ tự ước tính: rộng × cao × đơn giá."),
            ("shield", "Bản lề giảm chấn", "Đóng êm, cánh không xệ theo thời gian."),
@@ -111,7 +112,8 @@ def giuong():
            ("Có làm giường có ngăn kéo dưới gầm không?", "Có, ngăn kéo ray bi giảm chấn hoặc gầm nâng thủy lực, tùy nhu cầu chứa đồ.")]
     intro = """<p>Giường làm theo yêu cầu cho phép chọn đúng kích thước đệm, chiều cao đầu giường hợp với tủ áo và vách ốp, cùng một màu ván trong phòng.</p>
 <p>VND Home làm giường 1m6 – 1m8 phản MDF 17 mm, đầu giường ốp MDF hoặc bọc nệm, có thể thêm ngăn kéo dưới gầm và tab đầu giường liền khối.</p>
-<ul class="checks"><li>Giường phản, giường hộp có ngăn kéo</li><li>Đầu giường ốp vách kịch trần</li><li>Tab đầu giường, giường tầng cho phòng trẻ em</li></ul>"""
+<ul class="checks"><li>Giường phản, giường hộp có ngăn kéo</li><li>Đầu giường ốp vách kịch trần</li><li>Tab đầu giường, giường tầng cho phòng trẻ em</li></ul>
+<p>Phòng nhỏ? Xem <a href="/kien-thuc/noi-that-phong-ngu-nho-chung-cu/">cách làm nội thất phòng ngủ nhỏ chung cư</a>.</p>"""
     pts = [("shield", "Phản 17 mm", "Khung chịu lực, chân đỡ giữa."),
            ("cube", "Đồng bộ phòng ngủ", "Cùng màu với tủ áo, bàn trang điểm."),
            ("doc", "Giá từ 4,5 triệu", "Giường 1m6 – 1m8, đầu giường ốp MDF.")]

@@ -144,4 +144,61 @@ def p404():
     body = f'''<section class="sec"><div class="wrap" style="text-align:center;max-width:640px"><p class="kick">Lỗi 404</p><h1>Không tìm thấy trang</h1><p class="lead" style="margin:0 auto">Trang anh chị tìm có thể đã đổi địa chỉ. Xem các trang chính dưới đây hoặc gọi {PHONE}.</p><div class="btns" style="justify-content:center"><a class="btn b-or" href="/">Về trang chủ</a><a class="btn b-ln" href="/bang-gia-noi-that/">Xem bảng giá</a></div></div></section>'''
     return {"path": "/404.html", "title": "Không tìm thấy trang | VND Home", "desc": "Trang không tồn tại.", "body": body, "robots": "noindex,follow", "nocanon": True}
 
-ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem]
+
+def tu_ao_guide():
+    body = """<h2 id="canh-mo-canh-lua">Cánh mở hay cánh lùa?</h2>
+<div class="tw"><table class="tbl"><thead><tr><th></th><th>Cánh mở</th><th>Cánh lùa</th></tr></thead><tbody>
+<tr><td>Khoảng trống trước tủ</td><td>Cần khoảng 50 – 60 cm để mở cánh</td><td>Gần như không cần, hợp phòng hẹp</td></tr>
+<tr><td>Nhìn bên trong</td><td>Thấy toàn bộ tủ khi mở hết cánh</td><td>Mỗi lần chỉ thấy một nửa</td></tr>
+<tr><td>Độ kín, chống bụi</td><td>Kín hơn</td><td>Có khe ray</td></tr>
+<tr><td>Giá</td><td>Thường thấp hơn</td><td>Cao hơn do ray và cánh lớn</td></tr></tbody></table></div>
+<p>Phòng ngủ chung cư nhỏ, giường đặt sát tủ thì cánh lùa tiện hơn. Phòng rộng, muốn bền và giá tốt thì cánh mở là lựa chọn an toàn.</p>
+<h2 id="kich-thuoc">Kích thước tủ quần áo thường dùng</h2>
+<ul><li>Chiều sâu thân tủ: 55 – 60 cm để móc áo không chạm cánh.</li><li>Khoang treo dài (váy, áo khoác): cao khoảng 140 – 160 cm.</li><li>Khoang treo ngắn (sơ mi, áo vest): cao khoảng 90 – 100 cm.</li><li>Ngăn kéo: cao 15 – 25 cm; ngăn để chăn màn trên cùng.</li><li>Chiều rộng một cánh mở: 40 – 50 cm cho cánh không xệ.</li></ul>
+<h2 id="kich-tran">Có nên làm tủ kịch trần?</h2>
+<p>Nên, nếu trần phẳng. Tủ kịch trần không có khe hở bám bụi trên nóc, thêm ngăn chứa chăn màn trái mùa và trông gọn như một phần của tường. Nếu có dầm, tủ được cắt theo dầm khi đo.</p>
+<h2 id="chia-khoang">Chia khoang theo người dùng</h2>
+<p>Trước khi thiết kế, hãy đếm số áo treo dài, áo treo ngắn, quần gấp, đồ lót, phụ kiện của từng người. Tủ cho hai vợ chồng thường chia hai nửa; tủ cho trẻ em nên hạ thanh treo và chừa chỗ thay đổi khi trẻ lớn.</p>
+<h2 id="cach-tinh-gia">Cách tính giá tủ quần áo</h2>
+<p>Giá tính theo m² mặt đứng = chiều rộng × chiều cao. Tủ rộng 2,4 m, cao 2,6 m là 6,24 m²; với giá tham khảo từ 1.750.000 đ/m² của VND Home, tủ có giá từ khoảng 10,9 triệu đồng (chưa VAT). Gương, đèn LED, ngăn kéo thêm được báo giá từng món. Xem <a href="/tu-quan-ao-hai-phong/">tủ quần áo tại Hải Phòng</a> và <a href="/bang-gia-noi-that/">bảng giá</a>.</p>"""
+    faq = [("Tủ quần áo sâu bao nhiêu là đủ?", "Khoảng 55 – 60 cm để móc áo treo ngang không chạm cánh."),
+           ("Tủ cánh lùa có bền không?", "Bền nếu dùng ray tốt và cánh không quá lớn; cánh lùa cao kịch trần nên chia đố hoặc dùng ray chịu tải."),
+           ("Tủ quần áo 2,4 m giá bao nhiêu?", "Tủ rộng 2,4 m cao 2,6 m (6,24 m² mặt đứng) theo giá tham khảo của VND Home từ khoảng 10,9 triệu đồng, chưa VAT.")]
+    return art("tu-quan-ao-canh-lua-hay-canh-mo", "Tủ quần áo cánh lùa hay cánh mở? Kích thước chuẩn và cách tính giá | VND Home", "Tủ quần áo cánh lùa hay cánh mở, kích thước bao nhiêu?",
+               "So sánh tủ quần áo cánh lùa và cánh mở, kích thước chuẩn từng khoang, có nên làm kịch trần và cách tính giá theo m² mặt đứng.",
+               "ngu-3", "Phòng ngủ tông xám với giường bọc nệm trắng", "So sánh hai kiểu cánh, kích thước chuẩn từng khoang và cách tự tính giá theo m² mặt đứng.", body, faq)
+
+def bep_gia():
+    body = """<h2 id="tinh-theo-gi">Giá tủ bếp được tính theo gì?</h2>
+<p>Có hai cách phổ biến: tính theo mét dài (tủ trên, tủ dưới) và tính theo bóc tách thực tế. VND Home báo giá tủ bếp theo <strong>bóc tách</strong>: từ bản 3D đã chốt, phần mềm tính đúng số tấm ván, số mét dán cạnh, bản lề, ray, phụ kiện và công thợ. Cách này phản ánh đúng chi phí của chính căn bếp, không bị đội giá ở bếp nhiều góc hoặc nhiều ngăn kéo.</p>
+<h2 id="cac-dong">Một báo giá tủ bếp đầy đủ gồm những dòng nào?</h2>
+<ul class="checks"><li>Thân tủ dưới: MDF chống ẩm lõi xanh, độ dày, bề mặt</li><li>Thân tủ trên: loại ván, bề mặt</li><li>Cánh tủ: Melamine, Laminate hoặc Acrylic, màu</li><li>Phụ kiện: bản lề, ray ngăn kéo, giá bát, thùng gạo, phụ kiện góc</li><li>Chân nhựa, tấm lót chậu, nẹp, chỉ chân tủ</li><li>Đá mặt bếp, kính ốp bếp (đặt ngoài theo kích thước)</li><li>Vận chuyển, lắp đặt</li></ul>
+<h2 id="tang-giam">Điều gì làm giá tủ bếp chênh nhau?</h2>
+<p>Cùng một chiều dài, tủ bếp có thể chênh nhau nhiều vì: ván chống ẩm hay thường, cánh Acrylic hay Melamine, số ngăn kéo, phụ kiện nhập hay phổ thông, tủ trên kịch trần hay không, có đá và kính hay chưa. Khi so sánh báo giá, hãy so từng dòng thay vì chỉ nhìn tổng.</p>
+<h2 id="so-sanh">Cách so sánh báo giá giữa các đơn vị</h2>
+<ol><li>Yêu cầu ghi rõ loại ván và độ dày cho thân và cánh.</li><li>Yêu cầu ghi hãng và số lượng phụ kiện.</li><li>Kiểm tra đá, kính, lắp đặt đã nằm trong giá chưa.</li><li>Đối chiếu kích thước trong báo giá với bản 3D.</li></ol>
+<p>Muốn có giá chính xác cho căn bếp của mình, anh chị <a href="/lien-he/">hẹn lịch đo</a>; VND Home gửi bản 3D và báo giá bóc tách miễn phí. Xem thêm <a href="/tu-bep-hai-phong/">tủ bếp MDF chống ẩm tại Hải Phòng</a>.</p>"""
+    faq = [("Tủ bếp MDF tính giá theo mét dài hay theo bóc tách?", "VND Home báo giá theo bóc tách từ bản 3D: từng tấm ván, phụ kiện, công thợ, đá, kính, nên sát với chi phí thật của căn bếp."),
+           ("Báo giá tủ bếp đã gồm đá mặt bếp chưa?", "Đá và kính được ghi thành dòng riêng trong báo giá để chủ nhà thấy rõ và có thể chọn."),
+           ("Bao lâu thì nhận được báo giá?", "Sau khi đo và chốt phương án 3D, báo giá bóc tách được gửi qua Zalo.")]
+    return art("bao-gia-tu-bep-mdf", "Báo giá tủ bếp MDF: tính theo gì, gồm những dòng nào? | VND Home", "Báo giá tủ bếp MDF tính theo gì và gồm những dòng nào?",
+               "Cách tính giá tủ bếp MDF theo bóc tách, các dòng cần có trong báo giá, yếu tố làm giá chênh và cách so sánh báo giá giữa các đơn vị.",
+               "bep-2", "Bếp trắng tân cổ điển với tay nắm da", "Hiểu từng dòng trong báo giá để so sánh đúng và không bị phát sinh.", body, faq)
+
+def phong_ngu_nho():
+    body = """<h2 id="nguyen-tac">Nguyên tắc cho phòng ngủ nhỏ</h2>
+<p>Phòng ngủ chung cư phổ biến 9 – 12 m². Muốn rộng hơn, đồ phải làm theo đúng kích thước và tận dụng chiều cao: tủ kịch trần, giường có ngăn kéo, bàn làm việc gắn tường.</p>
+<h2 id="bo-tri">Bố trí đồ thế nào?</h2>
+<ul class="checks"><li>Giường đặt sát tường dài, chừa lối đi tối thiểu khoảng 60 cm</li><li>Tủ áo cánh lùa nếu lối đi trước tủ hẹp</li><li>Giường hộp có ngăn kéo thay cho tủ chứa chăn riêng</li><li>Bàn trang điểm hoặc bàn làm việc gắn liền tủ áo</li><li>Kệ treo tường thay tab đầu giường to</li></ul>
+<h2 id="mau-sac">Màu sắc và vật liệu</h2>
+<p>Tông sáng (trắng, kem, vân gỗ sồi nhạt) làm phòng trông rộng hơn. Cánh tủ cùng màu tường giúp tủ “lẫn” vào tường. MDF thường phủ Melamine là đủ bền cho phòng ngủ khô ráo; tường hướng ngoài hay ẩm thì dùng MDF chống ẩm.</p>
+<h2 id="dong-bo">Làm đồng bộ một lần</h2>
+<p>Làm tủ áo, giường, bàn cùng một lần giúp màu ván đồng nhất và tiết kiệm chuyến đo, chuyến lắp. Xem <a href="/giuong-ngu-hai-phong/">giường ngủ</a>, <a href="/tu-quan-ao-hai-phong/">tủ quần áo</a> và <a href="/noi-that-chung-cu-hai-phong/">nội thất chung cư trọn gói</a> của VND Home.</p>"""
+    faq = [("Phòng ngủ 10 m² nên đặt giường bao nhiêu?", "Giường 1m6 thường vừa, chừa được lối đi và tủ áo; giường 1m8 cần phòng rộng hơn."),
+           ("Phòng nhỏ nên dùng tủ cánh lùa không?", "Nên nếu lối đi trước tủ dưới khoảng 60 cm."),
+           ("Có nên dùng giường có ngăn kéo?", "Nên, ngăn kéo dưới gầm thay được một tủ chứa chăn màn.")]
+    return art("noi-that-phong-ngu-nho-chung-cu", "Nội thất phòng ngủ nhỏ chung cư: bố trí, màu sắc, đồ gỗ MDF | VND Home", "Làm nội thất phòng ngủ nhỏ chung cư cho rộng và gọn",
+               "Cách bố trí nội thất phòng ngủ nhỏ chung cư 9 – 12 m²: tủ áo kịch trần, giường có ngăn kéo, màu sáng, làm đồng bộ bằng gỗ MDF.",
+               "ngu-5", "Phòng ngủ sáng màu với đầu giường bọc nệm", "Bố trí, màu sắc và đồ gỗ đóng theo kích thước để phòng ngủ 9 – 12 m² rộng và gọn hơn.", body, faq)
+
+ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho]

@@ -149,7 +149,7 @@ p{margin:0 0 1em}ul{padding-left:1.2em}li{margin:.3em 0}
 .steps h3{font-size:18px;margin-bottom:6px}.steps p{margin:0;font-size:15px;color:var(--mut)}
 .checks{list-style:none;padding:0}.checks li{position:relative;padding-left:30px;margin:.55em 0}
 .checks li::before{content:"";position:absolute;left:2px;top:.5em;width:14px;height:8px;border-left:2px solid var(--or);border-bottom:2px solid var(--or);transform:rotate(-45deg)}
-.tbl{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff}
+.tbl{width:100%;min-width:600px;border-collapse:collapse;font-size:15.5px;background:#fff}
 .tbl th,.tbl td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
 .tbl th{background:var(--sand);font-weight:600}
 .tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r)}
