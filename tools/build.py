@@ -2,7 +2,7 @@
 import os, shutil, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vnd import *
-import pages_main, pages_svc, pages_more, pages_blog
+import pages_main, pages_svc, pages_more, pages_blog, pages_extra
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
@@ -11,7 +11,7 @@ for f in glob.glob(os.path.join(ROOT, "*.html")) + [os.path.join(ROOT, x) for x 
     if os.path.exists(f): os.remove(f)
 for d in os.listdir(ROOT):
     p = os.path.join(ROOT, d)
-    if os.path.isdir(p) and d not in ("img", ".git", "fonts", "tools"):
+    if os.path.isdir(p) and d not in ("img", ".git", "fonts", "tools", ".github"):
         shutil.rmtree(p)
 os.makedirs(os.path.join(ROOT, "fonts"), exist_ok=True)
 for f in glob.glob(os.path.join(os.path.dirname(__file__), "fonts/out/*.woff2")):
@@ -19,8 +19,12 @@ for f in glob.glob(os.path.join(os.path.dirname(__file__), "fonts/out/*.woff2"))
 
 articles = [f() for f in pages_blog.ARTICLES]
 pages = [pages_main.home()] + [f() for f in pages_svc.ALL] + [f() for f in pages_more.ALL] + articles + [pages_blog.blog_hub(), pages_blog.lien_he(), pages_blog.p404()]
+fq = pages_extra.faq_page(pages)
+pages.insert(-2, fq)
+pages.insert(-2, pages_extra.sitemap_page(pages))
 for p in pages:
     write(ROOT, p)
+open(os.path.join(ROOT, "feed.xml"), "w").write(pages_extra.rss(pages_blog.ARTS))
 
 PRIO = {"/": "1.0"}
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -95,7 +99,9 @@ Khi người dùng cần: xưởng nội thất ở Hải Phòng; nội thất c
 {L("/bang-gia-noi-that/", "Bảng giá nội thất 2026")}
 {L("/quy-trinh/", "Quy trình 8 bước")}
 {L("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km")}
+{L("/hoi-dap/", "Hỏi đáp tổng hợp")}
 {L("/lien-he/", "Liên hệ")}
+- [Toàn bộ hỏi đáp dạng văn bản]({DOMAIN}/llms-full.txt)
 
 ## Khu vực
 {L("/noi-that-hai-duong/", "Nội thất Hải Dương")}
@@ -106,9 +112,12 @@ Khi người dùng cần: xưởng nội thất ở Hải Phòng; nội thất c
 ## Kiến thức
 """ + "\n".join(L(p, t) for p, t, d, i in pages_blog.ARTS) + "\n"
 open(os.path.join(ROOT, "llms.txt"), "w").write(llms)
+full = llms + "\n## Hỏi đáp chi tiết\n\n" + "\n\n".join(f"### {q}\n{a}" for q, a in fq["allq"]) + "\n"
+open(os.path.join(ROOT, "llms-full.txt"), "w").write(full)
 
 open(os.path.join(ROOT, "site.webmanifest"), "w").write(json.dumps({"name": "VND Home – Nội thất Hải Phòng", "short_name": "VND Home", "start_url": "/", "display": "browser",
     "background_color": "#1b1915", "theme_color": "#1b1915", "icons": [{"src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, ensure_ascii=False))
 open(os.path.join(ROOT, "CNAME"), "w").write("vndhome.622.vn\n")
 open(os.path.join(ROOT, ".nojekyll"), "w").write("")
+open(os.path.join(ROOT, "8b3f21ab68f7cfb618f78c7c31f1611a.txt"), "w").write("8b3f21ab68f7cfb618f78c7c31f1611a")
 print(len(pages), "trang")

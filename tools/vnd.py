@@ -219,7 +219,7 @@ FOOT_SVC = [("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư trọn gó
             ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/bang-gia-noi-that/", "Bảng giá nội thất")]
 FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-hai-duong/", "Nội thất Hải Dương"), ("/noi-that-quang-ninh/", "Nội thất Quảng Ninh"),
              ("/noi-that-ha-noi/", "Nội thất Hà Nội"), ("/noi-that-thai-binh-hung-yen/", "Nội thất Thái Bình, Hưng Yên")]
-FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/lien-he/", "Liên hệ")]
+FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
 
 def footer():
     col = lambda t, L: f'<div><h2>{t}</h2>' + "".join(f'<a href="{u}">{x}</a>' for u, x in L) + "</div>"
@@ -318,8 +318,8 @@ def render(page):
 {pre}{fonts}
 <meta name="theme-color" content="#1b1915"><meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="VN-HP"><meta name="geo.placename" content="Hải Phòng"><meta name="geo.position" content="{GEO[0]};{GEO[1]}"><meta name="ICBM" content="{GEO[0]}, {GEO[1]}">
-<meta property="og:type" content="{page.get("ogtype","website")}"><meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="VND Home"><meta property="og:title" content="{esc(page["title"])}"><meta property="og:description" content="{esc(page["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="{page.get("ogtype","website")}"><meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="VND Home"><meta property="og:title" content="{esc(page["title"])}"><meta property="og:description" content="{esc(page["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="VND Home – Xưởng nội thất Hải Phòng"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Kiến thức nội thất VND Home" href="/feed.xml">
 <style>{css}</style>
 <script type="application/ld+json">{ld(page)}</script>
 </head><body>

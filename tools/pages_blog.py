@@ -201,4 +201,60 @@ def phong_ngu_nho():
                "Cách bố trí nội thất phòng ngủ nhỏ chung cư 9 – 12 m²: tủ áo kịch trần, giường có ngăn kéo, màu sáng, làm đồng bộ bằng gỗ MDF.",
                "ngu-5", "Phòng ngủ sáng màu với đầu giường bọc nệm", "Bố trí, màu sắc và đồ gỗ đóng theo kích thước để phòng ngủ 9 – 12 m² rộng và gọn hơn.", body, faq)
 
-ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho]
+
+def mdf_mfc_plywood():
+    body = """<h2 id="tong-quan">Ba loại gỗ công nghiệp phổ biến</h2>
+<div class="tw"><table class="tbl"><thead><tr><th></th><th>MDF</th><th>MFC (ván dăm phủ Melamine)</th><th>Plywood (ván ép lớp)</th></tr></thead><tbody>
+<tr><td>Cấu tạo</td><td>Sợi gỗ mịn ép keo</td><td>Dăm gỗ ép, phủ sẵn Melamine</td><td>Nhiều lớp gỗ lạng mỏng dán chéo thớ</td></tr>
+<tr><td>Bề mặt cạnh</td><td>Mịn, cắt CNC, phay chỉ, sơn được</td><td>Cạnh dăm thô, chỉ dán cạnh</td><td>Thấy rõ các lớp</td></tr>
+<tr><td>Bắt vít</td><td>Tốt</td><td>Trung bình, dễ toác nếu tháo lắp nhiều</td><td>Rất tốt</td></tr>
+<tr><td>Chịu ẩm</td><td>Bản chống ẩm lõi xanh khá tốt</td><td>Bản chống ẩm khá</td><td>Tốt (loại keo chịu nước)</td></tr>
+<tr><td>Giá</td><td>Trung bình</td><td>Thấp</td><td>Cao hơn</td></tr>
+<tr><td>Hợp với</td><td>Tủ bếp, tủ áo, cánh phủ Laminate, Acrylic, sơn</td><td>Tủ văn phòng, tủ áo giá rẻ</td><td>Khung chịu lực, tủ lavabo, đồ cần chắc</td></tr></tbody></table></div>
+<h2 id="vi-sao-mdf">Vì sao VND Home dùng MDF làm vật liệu chính?</h2>
+<p>MDF mịn và đồng đều nên máy CNC cắt, khoan, phay chính xác; mép cắt sạch để dán cạnh kín; phủ được nhiều loại bề mặt từ Melamine đến Acrylic bóng gương. Với bếp và khu vực ẩm, xưởng dùng MDF chống ẩm lõi xanh. Xem thêm <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm là gì</a>.</p>
+<h2 id="khi-nao-plywood">Khi nào nên cân nhắc Plywood?</h2>
+<p>Tủ lavabo sát sàn nhà tắm, khung đỡ chịu tải lớn hoặc đồ hay tháo lắp. Chi phí cao hơn, nên chỉ dùng ở chỗ thật sự cần.</p>
+<h2 id="chon">Chọn nhanh theo vị trí</h2>
+<ul class="checks"><li>Tủ bếp dưới, tủ lavabo: MDF chống ẩm lõi xanh (hoặc Plywood nếu sát nước)</li><li>Tủ bếp trên, tủ áo, giường, kệ tivi: MDF thường hoặc chống ẩm tùy độ ẩm phòng</li><li>Đồ văn phòng giá rẻ: MFC</li></ul>"""
+    faq = [("MDF và MFC loại nào tốt hơn?", "MDF mịn, bắt vít và chịu ẩm (bản lõi xanh) tốt hơn, phủ được nhiều bề mặt; MFC rẻ hơn nhưng cạnh thô, hợp đồ văn phòng giá rẻ."),
+           ("Plywood có tốt hơn MDF không?", "Plywood chắc và chịu nước tốt hơn nhưng giá cao, bề mặt kém mịn; MDF hợp hơn cho cánh tủ và đồ cần đẹp, đều màu."),
+           ("Tủ bếp nên dùng MDF hay MFC?", "Nên dùng MDF chống ẩm lõi xanh cho tủ bếp dưới vì chịu ẩm và bắt vít tốt hơn.")]
+    return art("so-sanh-mdf-mfc-plywood", "So sánh gỗ MDF, MFC và Plywood: loại nào cho tủ bếp, tủ áo? | VND Home", "So sánh gỗ MDF, MFC và Plywood: chọn loại nào?",
+               "So sánh gỗ công nghiệp MDF, MFC và Plywood về cấu tạo, chịu ẩm, bắt vít, giá và nên dùng cho tủ bếp, tủ áo, tủ lavabo ở đâu.",
+               "ban-1", "Kệ và bàn gỗ sáng màu gắn tường", "Cấu tạo, độ bền, chịu ẩm, giá và vị trí nên dùng của ba loại ván phổ biến nhất.", body, faq)
+
+def chon_xuong():
+    body = """<h2 id="xuong-hay-cong-ty">Đặt xưởng hay công ty thiết kế?</h2>
+<p>Công ty thiết kế mạnh về ý tưởng nhưng thường đặt xưởng khác sản xuất. Xưởng sản xuất trực tiếp kiểm soát vật liệu, kích thước, tiến độ và giá sát chi phí hơn. Cách tốt nhất là chọn đơn vị vừa có xưởng vừa dựng được 3D theo số đo thật.</p>
+<h2 id="checklist">8 điều nên kiểm tra trước khi đặt cọc</h2>
+<ol><li>Có xưởng thật không: địa chỉ cụ thể, có thể đến xem máy móc.</li><li>Có pháp nhân: tên công ty, mã số doanh nghiệp tra cứu được trên Cổng thông tin quốc gia về đăng ký doanh nghiệp.</li><li>Có đo tận nơi và dựng 3D theo số đo thật, không chỉ gửi ảnh mẫu.</li><li>Báo giá ghi rõ loại ván, độ dày, bề mặt, phụ kiện từng hạng mục.</li><li>Hợp đồng ghi lịch sản xuất, lắp đặt, các đợt thanh toán.</li><li>Có chính sách bảo hành bằng văn bản.</li><li>Có công trình thật hoặc khách cũ để tham khảo.</li><li>Đánh giá trên Google Maps từ khách thật.</li></ol>
+<h2 id="dau-hieu">Dấu hiệu nên cẩn thận</h2>
+<ul><li>Báo giá trọn gói một con số, không tách hạng mục, không ghi vật liệu.</li><li>Đòi đặt cọc lớn trước khi có bản 3D.</li><li>Không cho xem xưởng, không có địa chỉ rõ ràng.</li><li>Giá rẻ bất thường so với mặt bằng.</li></ul>
+<h2 id="vnd-home">Thông tin để anh chị kiểm tra VND Home</h2>
+<p>VND Home thuộc <strong>Công ty TNHH VND Capital</strong>, mã số doanh nghiệp <strong>0202358493</strong>, địa chỉ Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng. Xưởng dùng máy CNC router 4 đầu; đo tận nơi, 3D miễn phí, báo giá bóc tách từng tấm ván. Anh chị có thể gọi 078 555 2222 để hẹn đến xem xưởng. Xem <a href="/xuong-noi-that-hai-phong/">xưởng sản xuất</a> và <a href="/quy-trinh/">quy trình 8 bước</a>.</p>"""
+    faq = [("Làm sao biết xưởng nội thất có uy tín?", "Kiểm tra địa chỉ xưởng thật, mã số doanh nghiệp, báo giá ghi rõ vật liệu từng hạng mục, hợp đồng có lịch thanh toán và bảo hành, cùng đánh giá của khách thật."),
+           ("Nên đặt cọc bao nhiêu?", "Chỉ đặt cọc sau khi đã chốt 3D và báo giá chi tiết; tại VND Home đợt cọc là 50% khi ký hợp đồng."),
+           ("Xưởng nội thất VND Home ở đâu?", "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng. Gọi 078 555 2222 để hẹn.")]
+    return art("kinh-nghiem-chon-xuong-noi-that", "Kinh nghiệm chọn xưởng nội thất uy tín: 8 điều cần kiểm tra | VND Home", "Kinh nghiệm chọn xưởng nội thất uy tín ở Hải Phòng",
+               "8 điều cần kiểm tra trước khi đặt cọc làm nội thất: xưởng thật, pháp nhân, 3D theo số đo, báo giá chi tiết, hợp đồng, bảo hành và dấu hiệu cần cẩn thận.",
+               "thiet-ke", "Bản vẽ kỹ thuật trên bàn làm việc", "Tám điều nên kiểm tra trước khi đặt cọc, và các dấu hiệu nên cẩn thận.", body, faq)
+
+def lavabo():
+    body = """<h2 id="vi-sao">Vì sao tủ nhà tắm, lô gia dễ hỏng?</h2>
+<p>Nhà tắm và lô gia là nơi ẩm nhất nhà: hơi nước, nước bắn, nước lau sàn. Tủ hỏng thường bắt đầu từ cạnh ván hở và đáy tủ chạm sàn ướt.</p>
+<h2 id="tu-lavabo">Làm tủ lavabo bền</h2>
+<ul class="checks"><li>Dùng MDF chống ẩm lõi xanh hoặc Plywood chịu nước</li><li>Dán cạnh kín tất cả các cạnh, kể cả cạnh khuất</li><li>Tủ treo tường hoặc kê chân cao, không đặt sát sàn ướt</li><li>Khoét lỗ xi phông, ống nước chính xác, bơm keo kín mép lỗ</li><li>Bản lề, tay nắm chống gỉ</li></ul>
+<h2 id="tu-may-giat">Tủ máy giặt ở lô gia</h2>
+<p>Tủ máy giặt cần chừa khoảng hở cho máy rung (thường 2 – 3 cm mỗi bên), lỗ thoát khí phía sau, chỗ cho đường cấp, thoát nước và ổ điện. Nếu lô gia bị nắng mưa hắt, nên có cánh che và dùng MDF chống ẩm phủ Laminate.</p>
+<h2 id="kich-thuoc">Kích thước tham khảo</h2>
+<ul><li>Tủ lavabo: cao mặt chậu khoảng 80 – 85 cm, sâu 45 – 50 cm.</li><li>Tủ máy giặt cửa trước: khoang rộng theo máy cộng 4 – 6 cm, phía trên làm kệ để bột giặt.</li></ul>
+<p>Xem <a href="/noi-that-chung-cu-hai-phong/">nội thất chung cư trọn gói</a> hoặc <a href="/lien-he/">hẹn lịch đo</a>.</p>"""
+    faq = [("Tủ lavabo nên dùng gỗ gì?", "MDF chống ẩm lõi xanh dán cạnh kín, hoặc Plywood chịu nước cho tủ sát sàn."),
+           ("Tủ máy giặt cần chừa khe bao nhiêu?", "Thường 2 – 3 cm mỗi bên để máy rung không chạm tủ, kèm lỗ thoát khí phía sau."),
+           ("Lô gia hay bị mưa hắt có làm tủ gỗ được không?", "Được nếu dùng MDF chống ẩm phủ Laminate, dán cạnh kín và có cánh che, nhưng nên hạn chế mưa hắt trực tiếp.")]
+    return art("tu-lavabo-tu-may-giat-chong-am", "Tủ lavabo, tủ máy giặt gỗ MDF chống ẩm: làm sao cho bền? | VND Home", "Tủ lavabo, tủ máy giặt chống ẩm: làm sao cho bền?",
+               "Cách làm tủ lavabo nhà tắm và tủ máy giặt lô gia bằng gỗ MDF chống ẩm cho bền: vật liệu, dán cạnh, chân tủ, khe hở máy giặt, kích thước tham khảo.",
+               "ke-1", "Tủ treo vân gỗ trong phòng tắm", "Vật liệu, chi tiết thi công và kích thước để tủ ở nơi ẩm nhất nhà dùng được lâu.", body, faq)
+
+ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho, mdf_mfc_plywood, chon_xuong, lavabo]
