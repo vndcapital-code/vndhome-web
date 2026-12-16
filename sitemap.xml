@@ -1,2 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://vndhome.622.vn/</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/tu-bep-hai-phong.html</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/tu-quan-ao-hai-phong.html</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/noi-that-chung-cu-tron-goi-hai-phong.html</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/bang-gia.html</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/quy-trinh.html</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://vndhome.622.vn/lien-he.html</loc><lastmod>2026-12-16</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://vndhome.622.vn/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/hero-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-chung-cu-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/bep-dao-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-nha-pho-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/nha-1-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/tu-bep-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/bep-4-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/tu-quan-ao-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/tu-go-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/giuong-ngu-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/ngu-2-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/ke-tivi-vach-op-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-5-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/bang-gia-noi-that/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/bep-3-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/xuong-noi-that-hai-phong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/thiet-ke-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/quy-trinh/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-4-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/khu-vuc-phuc-vu/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-3-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-hai-duong/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-2-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-quang-ninh/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-1-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-thai-binh-hung-yen/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/ngu-5-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/noi-that-ha-noi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-4-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/kien-thuc/go-mdf-chong-am-la-gi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/ke-1-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/kien-thuc/chi-phi-noi-that-chung-cu-2-phong-ngu/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-2-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/bep-1-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/kien-thuc/kinh-nghiem-lam-noi-that-chung-cu/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/ngu-4-800.webp</image:loc></image:image></url>
+<url><loc>https://vndhome.622.vn/kien-thuc/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://vndhome.622.vn/lien-he/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://vndhome.622.vn/img/khach-4-800.webp</image:loc></image:image></url>
+</urlset>

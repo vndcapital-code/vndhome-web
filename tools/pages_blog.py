@@ -1,0 +1,147 @@
+# -*- coding: utf-8 -*-
+from vnd import *
+
+ARTS = []
+
+def art(slug, title, h1, desc, img, alt, lead, body, faq):
+    path = f"/kien-thuc/{slug}/"
+    toc = re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', body)
+    toc_html = '<nav class="note" aria-label="Mục lục"><b>Trong bài</b><ul style="margin:.4em 0 0">' + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc) + "</ul></nav>" if toc else ""
+    page_body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/"), (h1 if len(h1) < 60 else h1[:57] + "…", path)])}<p class="kick">Kiến thức nội thất</p><h1 style="max-width:22ch">{h1}</h1><p class="lead">{lead}</p><p class="small mut">VND Home · Cập nhật 16/12/2026</p></div></section>
+<section class="sec" style="padding-top:40px"><div class="wrap"><div class="prose"><div class="rad" style="aspect-ratio:16/9;margin-bottom:28px">{pic(img, alt, "(max-width: 800px) 100vw, 760px", eager=True)}</div>{toc_html}{body}</div></div></section>
+{faq_html(faq, "Hỏi nhanh")}{cta()}'''
+    article = {"@type": "Article", "@id": DOMAIN + path + "#bai-viet", "headline": h1, "description": desc, "inLanguage": "vi-VN",
+               "datePublished": TODAY, "dateModified": TODAY, "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
+               "image": DOMAIN + f"/img/{img}-800.webp", "mainEntityOfPage": DOMAIN + path}
+    p = {"path": path, "title": title, "desc": desc, "body": page_body, "faq": faq, "img": img, "ogtype": "article",
+         "crumbs": [("Kiến thức", "/kien-thuc/"), (h1, path)], "schema": [article]}
+    ARTS.append((path, h1, desc, img))
+    return p
+
+def mdf():
+    body = '''<h2 id="mdf-la-gi">MDF là gì?</h2>
+<p>MDF (Medium Density Fiberboard) là ván sợi mật độ trung bình: gỗ rừng trồng được nghiền thành sợi, trộn keo rồi ép nóng thành tấm. Bề mặt MDF phẳng, mịn, không có mắt gỗ, nên rất hợp để phủ các lớp trang trí như Melamine, Laminate, Acrylic và để máy CNC cắt, khoan chính xác.</p>
+<p>Khổ ván phổ biến là 1220 × 2440 mm; độ dày thường dùng 17 – 18 mm cho thân và cánh tủ, 8 – 9 mm cho tấm hậu.</p>
+<h2 id="chong-am">MDF chống ẩm lõi xanh khác gì MDF thường?</h2>
+<p>MDF chống ẩm được trộn thêm phụ gia chống hút nước trong quá trình ép, lõi thường nhuộm màu xanh để dễ phân biệt. Ván chống ẩm hút nước và trương nở ít hơn MDF thường khi gặp hơi ẩm, nhưng <strong>không phải ván chịu nước</strong>: nếu ngâm nước lâu hoặc để hở cạnh, ván vẫn có thể hỏng.</p>
+<div class="tw"><table class="tbl"><thead><tr><th></th><th>MDF thường</th><th>MDF chống ẩm lõi xanh</th></tr></thead><tbody>
+<tr><td>Khả năng chịu ẩm</td><td>Thấp</td><td>Tốt hơn rõ rệt</td></tr><tr><td>Giá</td><td>Thấp hơn</td><td>Cao hơn</td></tr>
+<tr><td>Nên dùng</td><td>Phòng ngủ, phòng khách khô ráo</td><td>Tủ bếp dưới, tủ lavabo, tường hay ẩm, nhà tầng 1, vùng ven biển</td></tr></tbody></table></div>
+<h2 id="be-mat">Các lớp bề mặt: Melamine, Laminate, Acrylic</h2>
+<ul><li><strong>Melamine</strong>: lớp giấy trang trí tẩm keo ép thẳng lên ván. Nhiều màu đơn sắc và vân gỗ, chống trầy khá, giá tốt. Dùng cho thân tủ, tủ áo, kệ.</li>
+<li><strong>Laminate (HPL)</strong>: tấm nhựa nhiều lớp ép cao áp, dày và cứng hơn Melamine, chịu nhiệt, va đập tốt. Hợp cho cánh tủ bếp, mặt bàn.</li>
+<li><strong>Acrylic</strong>: bề mặt bóng gương, màu sâu, dễ lau chùi, giá cao hơn. Hợp cánh tủ bếp hiện đại.</li></ul>
+<h2 id="dan-canh">Dán cạnh: chi tiết quyết định độ bền</h2>
+<p>Nước và hơi ẩm thường ngấm vào ván qua cạnh cắt. Vì vậy mọi cạnh lộ cần được dán chỉ nhựa (PVC hoặc ABS) kín, và tủ bếp nên kê chân nhựa để đáy tủ không chạm nước lau sàn. Tại xưởng VND Home, ván được cắt bằng máy CNC và dán cạnh bằng máy, nên mép dán đều và kín.</p>
+<h2 id="chon-dung">Chọn ván đúng cho từng vị trí</h2>
+<ul class="checks"><li>Tủ bếp dưới, tủ lavabo: MDF chống ẩm lõi xanh, chân nhựa, dán cạnh kín</li><li>Tủ bếp trên: MDF chống ẩm hoặc MDF thường nếu bếp thoáng</li><li>Tủ áo, giường, kệ tivi phòng khô: MDF thường để tiết kiệm; tủ sát tường ngoài hay ẩm thì dùng MDF chống ẩm</li></ul>
+<p>Muốn xem cụ thể ván nào dùng cho căn nhà của mình, anh chị xem <a href="/tu-bep-hai-phong/">tủ bếp MDF chống ẩm</a> hoặc <a href="/lien-he/">hẹn lịch đo</a> để được tư vấn tại chỗ.</p>'''
+    faq = [("MDF chống ẩm có chịu nước không?", "Không. MDF chống ẩm chịu hơi ẩm tốt hơn MDF thường nhưng không phải ván chịu nước; cần dán cạnh kín và tránh ngâm nước."),
+           ("Làm sao phân biệt MDF chống ẩm?", "Lõi ván chống ẩm thường có màu xanh; khi nhận báo giá, hãy yêu cầu ghi rõ loại ván cho từng hạng mục."),
+           ("MDF có bền bằng gỗ tự nhiên không?", "Ở điều kiện dùng trong nhà, MDF phủ bề mặt tốt và dán cạnh kín có độ bền cao, ít cong vênh, nứt nẻ hơn nhiều loại gỗ tự nhiên rẻ tiền.")]
+    return art("go-mdf-chong-am-la-gi", "Gỗ MDF chống ẩm là gì? Phân biệt MDF thường, lõi xanh và bề mặt", "Gỗ MDF chống ẩm là gì, dùng ở đâu cho đúng?",
+               "MDF chống ẩm lõi xanh khác MDF thường thế nào, các bề mặt Melamine, Laminate, Acrylic, vì sao dán cạnh quan trọng và chọn ván cho bếp, phòng ngủ.",
+               "ke-1", "Tủ treo vân gỗ sồi trong phòng tắm", "Hiểu đúng về MDF thường, MDF chống ẩm lõi xanh và các lớp bề mặt để chọn ván hợp từng vị trí trong nhà.", body, faq)
+
+def chi_phi():
+    body = '''<h2 id="nguyen-tac">Chi phí được tính từ những gì?</h2>
+<p>Không có một con số chung cho “căn hộ 2 phòng ngủ”, vì mỗi căn khác nhau về số hạng mục, kích thước, loại ván và phụ kiện. Cách đáng tin nhất là cộng từng hạng mục theo đúng đơn vị tính của nó:</p>
+<ul><li><strong>Tủ quần áo</strong>: theo m² mặt đứng (rộng × cao).</li><li><strong>Kệ tivi</strong>: theo mét dài.</li><li><strong>Giường</strong>: theo chiếc.</li><li><strong>Tủ bếp, vách ốp, tủ giày</strong>: theo bóc tách thực tế sau khi đo.</li></ul>
+<h2 id="vi-du">Ví dụ cách tính với giá tham khảo</h2>
+<p>Giả sử căn hộ có 2 tủ áo kịch trần rộng 2,4 m, cao 2,6 m; 2 giường 1m6 – 1m8; 1 kệ tivi dài 2,4 m. Theo <a href="/bang-gia-noi-that/">giá tham khảo của VND Home</a> (chưa VAT):</p>
+<div class="tw"><table class="tbl"><thead><tr><th>Hạng mục</th><th>Khối lượng</th><th>Đơn giá từ</th><th>Thành tiền từ</th></tr></thead><tbody>
+<tr><td>Tủ quần áo × 2</td><td>2 × 6,24 m² = 12,48 m²</td><td>1.750.000 đ/m²</td><td>21.840.000 đ</td></tr>
+<tr><td>Giường × 2</td><td>2 chiếc</td><td>4.500.000 đ/chiếc</td><td>9.000.000 đ</td></tr>
+<tr><td>Kệ tivi</td><td>2,4 m</td><td>1.250.000 đ/m</td><td>3.000.000 đ</td></tr>
+<tr><td colspan="3"><b>Cộng ba hạng mục</b></td><td><b>33.840.000 đ</b></td></tr></tbody></table></div>
+<p>Tủ bếp, tủ giày, vách ốp, bàn trang điểm, tủ lavabo được cộng thêm theo báo giá bóc tách sau khi đo. Đây chỉ là ví dụ cách tính, không phải báo giá; giá thật phụ thuộc kích thước, ván, bề mặt và phụ kiện của căn nhà anh chị.</p>
+<h2 id="lam-tang-giam">Điều gì làm chi phí tăng hoặc giảm?</h2>
+<ul><li>Ván MDF chống ẩm đắt hơn MDF thường; chỉ dùng ở chỗ cần thiết là cách tiết kiệm hợp lý.</li><li>Bề mặt Acrylic, Laminate đắt hơn Melamine.</li><li>Phụ kiện: ray âm, giá bát nâng hạ, đèn LED cảm biến tăng chi phí đáng kể.</li><li>Kịch trần, góc chữ L, chữ U nhiều ván hơn tủ thẳng.</li><li>Đá, kính, nhôm kính, đồ da đặt ngoài theo kích thước tủ.</li></ul>
+<h2 id="tiet-kiem">Năm cách tiết kiệm mà không giảm chất lượng</h2>
+<ol><li>Dùng MDF chống ẩm cho bếp, nhà tắm; MDF thường cho phòng khô.</li><li>Giữ Melamine cho thân tủ, chỉ nâng cấp bề mặt ở cánh nhìn thấy.</li><li>Chốt 3D kỹ trước khi ký để không phát sinh vì đổi thiết kế.</li><li>Làm trọn gói một lần để dùng chung chuyến đo, chuyến chở và lắp.</li><li>Đặt thẳng tại xưởng để không trả thêm qua trung gian.</li></ol>
+<p>Muốn có con số chính xác cho căn hộ của mình, anh chị <a href="/lien-he/">hẹn lịch đo</a>; VND Home gửi bản 3D và báo giá bóc tách miễn phí.</p>'''
+    faq = [("Làm nội thất chung cư 2 phòng ngủ hết bao nhiêu tiền?", "Tùy số hạng mục và vật liệu. Ví dụ hai tủ áo 2,4 × 2,6 m, hai giường và một kệ tivi 2,4 m theo giá tham khảo của VND Home từ khoảng 33,8 triệu đồng (chưa VAT), chưa gồm tủ bếp và các hạng mục khác."),
+           ("Có cần trả tiền thiết kế không?", "Không, VND Home đo và thiết kế 3D miễn phí, chỉ đặt cọc khi đồng ý báo giá."),
+           ("Thanh toán mấy đợt?", "Ba đợt: 50% khi ký hợp đồng, 40% khi giao hàng, 10% sau nghiệm thu.")]
+    return art("chi-phi-noi-that-chung-cu-2-phong-ngu", "Chi phí nội thất chung cư 2 phòng ngủ: cách tính và ví dụ 2026 | VND Home", "Chi phí nội thất chung cư 2 phòng ngủ tính thế nào?",
+               "Cách tự tính chi phí nội thất chung cư 2 phòng ngủ theo m² mặt đứng, mét dài, từng hạng mục, kèm ví dụ với giá tham khảo 2026 và cách tiết kiệm.",
+               "khach-2", "Phòng khách căn hộ có sofa da và cây xanh", "Cách tự ước tính theo từng hạng mục, kèm ví dụ cụ thể với giá tham khảo tại xưởng VND Home năm 2026.", body, faq)
+
+def tu_bep_guide():
+    body = '''<h2 id="kich-thuoc">Kích thước tủ bếp chuẩn</h2>
+<div class="tw"><table class="tbl"><thead><tr><th>Bộ phận</th><th>Kích thước thường dùng</th></tr></thead><tbody>
+<tr><td>Chiều cao mặt đá tủ dưới</td><td>810 – 860 mm (theo chiều cao người nấu chính)</td></tr>
+<tr><td>Chiều sâu tủ dưới</td><td>khoảng 600 mm</td></tr><tr><td>Chiều sâu tủ trên</td><td>320 – 350 mm</td></tr>
+<tr><td>Khoảng cách mặt đá đến đáy tủ trên</td><td>650 – 750 mm</td></tr><tr><td>Lối đi giữa hai dãy tủ (chữ U, song song)</td><td>tối thiểu khoảng 1.000 mm</td></tr></tbody></table></div>
+<h2 id="tam-giac">Tam giác làm việc</h2>
+<p>Ba điểm dùng nhiều nhất trong bếp là tủ lạnh, chậu rửa và bếp nấu. Nối ba điểm thành tam giác; tổng ba cạnh vừa phải thì đi lại ít, nấu nhanh. Chậu rửa nên nằm giữa tủ lạnh và bếp, có mặt đá trống hai bên để sơ chế.</p>
+<h2 id="chu-i">Tủ bếp chữ I</h2>
+<p>Một dãy thẳng dọc một bức tường. Hợp căn hộ nhỏ, nhà ống hẹp, bếp dài từ khoảng 2,4 m. Ưu điểm: gọn, giá thấp nhất. Nhược điểm: ít mặt bằng sơ chế; nên thêm tủ cao để chứa đồ.</p>
+<h2 id="chu-l">Tủ bếp chữ L</h2>
+<p>Hai dãy vuông góc ở góc phòng, phổ biến nhất trong căn hộ chung cư. Tận dụng góc, có nhiều mặt đá, dễ đặt tam giác làm việc. Góc chết của chữ L nên dùng phụ kiện góc liên hoàn hoặc mâm xoay để lấy đồ dễ.</p>
+<h2 id="chu-u">Tủ bếp chữ U và bếp đảo</h2>
+<p>Chữ U chạy ba mặt tường, nhiều chỗ chứa nhất, hợp bếp rộng và người nấu nhiều; cần lối đi giữa đủ rộng. Bếp đảo cần diện tích lớn hơn, thường kết hợp chữ I hoặc chữ L và làm thêm chỗ ăn nhanh.</p>
+<h2 id="vat-lieu">Vật liệu nên chọn</h2>
+<p>Tủ dưới dùng <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm lõi xanh</a>, dán cạnh kín, chân nhựa cách sàn; khu chậu có tấm lót. Cánh tủ có thể dùng Laminate hoặc Acrylic để bền và dễ lau.</p>
+<h2 id="truoc-khi-dong">Kiểm tra trước khi đóng tủ</h2>
+<ul class="checks"><li>Vị trí đường nước cấp, thoát và ổ điện cho bếp, hút mùi, máy rửa bát, lò</li><li>Kích thước tủ lạnh, chậu, bếp đã chọn mua</li><li>Ống thoát khói của máy hút mùi</li><li>Tường đã ốp gạch hay để ốp kính sau</li></ul>
+<p>Xem thêm dịch vụ <a href="/tu-bep-hai-phong/">đóng tủ bếp tại Hải Phòng</a> của VND Home.</p>'''
+    faq = [("Bếp chung cư nhỏ nên làm tủ chữ gì?", "Bếp dưới khoảng 2,4 m chiều dài nên làm chữ I kèm tủ cao; nếu có góc vuông đủ 1,6 m mỗi cạnh thì chữ L cho nhiều mặt bằng hơn."),
+           ("Tủ bếp trên cao bao nhiêu?", "Thường cao 700 – 900 mm hoặc làm kịch trần; khoảng cách từ mặt đá đến đáy tủ trên 650 – 750 mm."),
+           ("Có nên làm bếp đảo trong chung cư?", "Chỉ khi bếp rộng, lối đi quanh đảo còn tối thiểu khoảng 900 – 1.000 mm.")]
+    return art("chon-tu-bep-chu-i-chu-l-chu-u", "Chọn tủ bếp chữ I, chữ L hay chữ U? Kích thước chuẩn cho căn hộ | VND Home", "Chọn tủ bếp chữ I, chữ L hay chữ U cho căn hộ?",
+               "Kích thước tủ bếp chuẩn, tam giác làm việc, ưu nhược điểm tủ bếp chữ I, L, U, bếp đảo và những điều cần kiểm tra trước khi đóng tủ.",
+               "bep-1", "Bếp chữ L cánh xám bóng, mặt đá vân trắng", "Kích thước chuẩn, tam giác làm việc và cách chọn kiểu tủ bếp theo diện tích bếp.", body, faq)
+
+def kinh_nghiem():
+    body = '''<h2 id="thoi-diem">Làm nội thất vào lúc nào?</h2>
+<p>Thời điểm tốt nhất để thợ đo là khi căn hộ đã xong trần, sơn bả, ốp lát và đã cố định vị trí điện nước, điều hòa. Đo sớm hơn, số đo dễ lệch khi phần thô thay đổi; đo muộn quá thì phải chờ lâu mới vào ở.</p>
+<h2 id="chuan-bi">Chuẩn bị trước khi gọi đơn vị nội thất</h2>
+<ul class="checks"><li>Bản vẽ mặt bằng căn hộ (chủ đầu tư thường cấp) hoặc ảnh chụp từng phòng</li><li>Danh sách đồ dùng sẽ mua: tủ lạnh, máy giặt, tivi, đệm (kích thước)</li><li>Phong cách và màu sắc muốn có, vài ảnh tham khảo</li><li>Ngân sách dự kiến và ngày muốn vào ở</li></ul>
+<h2 id="do-dac">Những thứ phải đo, không được bỏ sót</h2>
+<p>Ngoài chiều dài, chiều cao tường, thợ đo cần ghi: độ lệch tường, vị trí ổ điện, công tắc, đường nước, ống thoát, cục điều hòa, cột, dầm, hộp kỹ thuật, cửa sổ và chiều mở cửa. Ở VND Home, phiếu đo thiếu những dữ liệu này thì chưa được chuyển sang thiết kế.</p>
+<h2 id="3d-bao-gia">Đọc 3D và báo giá thế nào cho đúng</h2>
+<ul><li>Báo giá phải ghi loại ván (MDF thường hay chống ẩm), độ dày, bề mặt, hãng phụ kiện cho từng hạng mục.</li><li>Kích thước trong báo giá khớp với bản 3D.</li><li>Hạng mục đặt ngoài (đá, kính) ghi thành dòng riêng.</li><li>Lịch thanh toán và ngày bàn giao ghi trong hợp đồng.</li></ul>
+<h2 id="nghiem-thu">Nghiệm thu: kiểm tra gì?</h2>
+<ul class="checks"><li>Kích thước, màu đúng bản 3D đã chốt</li><li>Cánh tủ thẳng, khe đều, đóng êm</li><li>Ngăn kéo chạy êm, không kẹt</li><li>Cạnh dán kín, không bong</li><li>Vệ sinh sạch sau thi công</li></ul>
+<p>Xem thêm <a href="/noi-that-chung-cu-hai-phong/">nội thất chung cư trọn gói</a> và <a href="/quy-trinh/">quy trình 8 bước</a> của VND Home.</p>'''
+    faq = [("Có nên làm nội thất trước khi nhận nhà?", "Nên chờ nhận nhà và hoàn thiện phần thô xong mới đo, để số đo chính xác."),
+           ("Làm nội thất chung cư cần xin phép ban quản lý không?", "Thường phải đăng ký thi công với ban quản lý tòa nhà; giờ thi công theo quy định từng tòa."),
+           ("Bao lâu thì vào ở được?", "Căn hộ 2 phòng ngủ dự kiến 7 – 15 ngày làm việc kể từ khi chốt thiết kế và đặt cọc.")]
+    return art("kinh-nghiem-lam-noi-that-chung-cu", "Kinh nghiệm làm nội thất chung cư: chuẩn bị, đo đạc, nghiệm thu | VND Home", "Kinh nghiệm làm nội thất chung cư từ A đến Z",
+               "Kinh nghiệm làm nội thất chung cư: khi nào nên đo, chuẩn bị gì, những gì phải đo, cách đọc 3D, báo giá và checklist nghiệm thu.",
+               "ngu-4", "Phòng ngủ căn hộ nhiều cây xanh", "Khi nào nên đo, chuẩn bị gì, đọc báo giá thế nào và nghiệm thu ra sao để không phải sửa đi sửa lại.", body, faq)
+
+def blog_hub():
+    items = "".join(f'<a class="card" href="{p}">{pic(img, t, "(max-width: 560px) 100vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>' for p, t, d, img in ARTS)
+    body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/")])}<p class="kick">Kiến thức nội thất</p><h1>Kiến thức làm nội thất gỗ MDF</h1><p class="lead">Viết từ kinh nghiệm xưởng: chọn ván, tính chi phí, chọn kiểu tủ bếp, chuẩn bị và nghiệm thu nội thất chung cư.</p></div></section>
+<section class="sec"><div class="wrap"><div class="grid3">{items}</div></div></section>{cta()}'''
+    return {"path": "/kien-thuc/", "title": "Kiến thức nội thất gỗ MDF – Chọn ván, tính chi phí, tủ bếp | VND Home",
+            "desc": "Kiến thức làm nội thất gỗ MDF từ xưởng VND Home Hải Phòng: MDF chống ẩm, chi phí nội thất chung cư, chọn tủ bếp chữ I, L, U, kinh nghiệm nghiệm thu.",
+            "body": body, "crumbs": [("Kiến thức", "/kien-thuc/")], "ptype": "CollectionPage"}
+
+def lien_he():
+    form_js = """<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,t='Yêu cầu tư vấn nội thất\\nHọ tên: '+f.ten.value+'\\nĐiện thoại: '+f.sdt.value+'\\nKhu vực: '+f.kv.value+'\\nHạng mục: '+f.hm.value+'\\nGhi chú: '+f.gc.value;var b=e.submitter&&e.submitter.value;if(b==='mail'){location.href='mailto:""" + EMAIL + """?subject='+encodeURIComponent('Yêu cầu tư vấn nội thất – '+f.ten.value)+'&body='+encodeURIComponent(t);return}(navigator.clipboard?navigator.clipboard.writeText(t):Promise.resolve()).finally(function(){document.getElementById('ok').hidden=false;window.open('""" + ZALO + """','_blank')})});</script>"""
+    body = f'''{page_hero([("Liên hệ", "/lien-he/")], "Liên hệ VND Home", "Liên hệ xưởng nội thất VND Home Hải Phòng", "Gọi hoặc nhắn Zalo để hẹn lịch đo và nhận thiết kế 3D miễn phí. Gửi kèm ảnh hiện trạng hoặc bản vẽ mặt bằng để được tư vấn nhanh hơn.", "khach-4", "Phòng khách sáng màu", btn=False)}
+<section class="sec"><div class="wrap grid2"><div><h2>Thông tin liên hệ</h2><div class="contact">
+<a href="tel:{TEL}">{ic("phone",24)}<span><b>Điện thoại, Zalo: {PHONE}</b>Tư vấn và đặt lịch đo</span></a>
+<a href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",24)}<span><b>Nhắn Zalo</b>Gửi ảnh hiện trạng, bản vẽ mặt bằng</span></a>
+<a href="mailto:{EMAIL}">{ic("mail",24)}<span><b>Email</b>{EMAIL}</span></a>
+<div>{ic("pin",24)}<span><b>Địa chỉ</b>{ADDR}, Việt Nam</span></div>
+<div>{ic("truck",24)}<span><b>Khu vực phục vụ</b>Bán kính khoảng 300 km quanh Hải Phòng. <a href="/khu-vuc-phuc-vu/" style="display:inline;padding:0;border:0">Xem danh sách</a></span></div>
+</div><p class="small mut" style="margin-top:18px">VND Home là thương hiệu của {LEGAL}, mã số doanh nghiệp {MST}.</p></div>
+<div><h2>Gửi yêu cầu tư vấn</h2><form id="f" class="form"><label>Họ tên<input name="ten" required autocomplete="name"></label><label>Số điện thoại<input name="sdt" type="tel" required pattern="0[0-9 ]{{9,12}}" autocomplete="tel" inputmode="tel"></label>
+<label>Khu vực công trình<input name="kv" placeholder="Ví dụ: chung cư ở Hạ Long, nhà phố ở Thái Bình"></label>
+<label>Hạng mục<select name="hm"><option>Trọn gói căn hộ</option><option>Tủ bếp</option><option>Tủ quần áo</option><option>Giường</option><option>Kệ tivi, vách ốp</option><option>Tủ giày</option><option>Khác</option></select></label>
+<label>Ghi chú<textarea name="gc" placeholder="Diện tích, phong cách, ngân sách, thời gian muốn vào ở"></textarea></label>
+<div class="btns" style="margin-top:4px"><button class="btn b-or" type="submit" value="zalo">{ic("chat",18)}Gửi qua Zalo</button><button class="btn b-ln" type="submit" value="mail">{ic("mail",18)}Gửi qua email</button></div>
+<p id="ok" class="note" hidden>Đã chép nội dung. Trong cửa sổ Zalo vừa mở, bấm giữ ô nhắn tin và chọn Dán để gửi.</p></form></div></div></section>{cta()}'''
+    return {"path": "/lien-he/", "title": "Liên hệ VND Home – Xưởng nội thất Hải Phòng | 078 555 2222",
+            "desc": f"Liên hệ xưởng nội thất VND Home: điện thoại, Zalo 078 555 2222, email {EMAIL}, địa chỉ {ADDR}. Hẹn lịch đo, nhận 3D miễn phí.",
+            "body": body, "img": "khach-4", "crumbs": [("Liên hệ", "/lien-he/")], "ptype": "ContactPage", "js": form_js}
+
+def p404():
+    body = f'''<section class="sec"><div class="wrap" style="text-align:center;max-width:640px"><p class="kick">Lỗi 404</p><h1>Không tìm thấy trang</h1><p class="lead" style="margin:0 auto">Trang anh chị tìm có thể đã đổi địa chỉ. Xem các trang chính dưới đây hoặc gọi {PHONE}.</p><div class="btns" style="justify-content:center"><a class="btn b-or" href="/">Về trang chủ</a><a class="btn b-ln" href="/bang-gia-noi-that/">Xem bảng giá</a></div></div></section>'''
+    return {"path": "/404.html", "title": "Không tìm thấy trang | VND Home", "desc": "Trang không tồn tại.", "body": body, "robots": "noindex,follow", "nocanon": True}
+
+ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem]
