@@ -13,6 +13,10 @@ ADDR = "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng"
 LEGAL = "Công ty TNHH VND Capital"
 MST = "0202358493"
 TODAY = "2026-12-16"
+FB = "https://www.facebook.com/vndnoithat"
+TIKTOK = "https://www.tiktok.com/@vndnoithat"
+# Dán link Google Maps của xưởng vào đây khi có (ví dụ https://maps.app.goo.gl/...), web sẽ tự hiện nút "Chỉ đường"
+MAPS = ""
 GEO = (20.7236, 106.5536)  # Tiên Lãng, Hải Phòng (gần đúng)
 
 META = json.load(open(os.path.join(os.path.dirname(__file__), "imgmeta.json")))
@@ -53,6 +57,9 @@ IC = {
  "leaf": '<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/>',
  "mail": '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/>',
  "truck": '<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ "fb": '<path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/>',
+ "tt": '<path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5"/><path d="M14 3c.5 3 2.5 5 5.5 5"/>',
+ "map": '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
  "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
 }
 def ic(n, s=22):
@@ -181,7 +188,7 @@ p{margin:0 0 1em}ul{padding-left:1.2em}li{margin:.3em 0}
 .ft h2{font:600 14px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#fff;margin:6px 0 18px}
 .ft a{display:block;color:var(--mut-d);text-decoration:none;padding:5px 0}.ft a:hover{color:#fff}
 .ft .legal{border-top:1px solid var(--line-d);margin-top:48px;padding-top:24px;font-size:13.5px;line-height:1.8}
-.ft .nap b{color:#fff}
+.ft .nap b{color:#fff}.soc{display:flex;gap:10px;margin-top:8px}.soc a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line-d);border-radius:50%;padding:0;color:#e9e2d8}.soc a:hover{background:var(--orb);border-color:var(--orb);color:#fff}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-d)}
 .bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;font-weight:600;color:#fff;text-decoration:none;background:var(--ink)}
 .bar a:first-child{background:var(--orb)}
@@ -226,7 +233,8 @@ def footer():
     return f'''<footer class="ft"><div class="wrap"><div class="cols">
 <div class="nap"><a class="logo" href="/" aria-label="VND Home"><img src="/img/logo-272.webp" width="136" height="44" alt="VND Home" loading="lazy"></a>
 <p style="margin-top:18px">Xưởng nội thất gỗ công nghiệp MDF tại Hải Phòng. Đo tận nơi, dựng 3D, cắt CNC tại xưởng, lắp đặt trong bán kính 300 km.</p>
-<p><b>VND Home</b><br>{ADDR}<br><a href="tel:{TEL}" style="display:inline">{PHONE}</a> · <a href="mailto:{EMAIL}" style="display:inline">{EMAIL}</a></p></div>
+<p><b>VND Home</b><br>{ADDR}<br><a href="tel:{TEL}" style="display:inline">{PHONE}</a> · <a href="mailto:{EMAIL}" style="display:inline">{EMAIL}</a></p>
+<div class="soc"><a href="{FB}" rel="noopener me" target="_blank" aria-label="Facebook VND Home">{ic("fb",20)}</a><a href="{TIKTOK}" rel="noopener me" target="_blank" aria-label="TikTok VND Home">{ic("tt",20)}</a><a href="{ZALO}" rel="nofollow noopener" target="_blank" aria-label="Zalo VND Home">{ic("chat",20)}</a>{f'<a href="{MAPS}" rel="noopener" target="_blank" aria-label="VND Home trên Google Maps">{ic("map",20)}</a>' if MAPS else ""}</div></div>
 {col("Dịch vụ", FOOT_SVC)}{col("Khu vực", FOOT_AREA)}{col("Công ty", FOOT_CO)}
 </div>
 <div class="legal">VND Home là thương hiệu của <b>{LEGAL.upper()}</b> (tên viết tắt: VND CAPITAL). Mã số doanh nghiệp: {MST}. Địa chỉ: {ADDR}, Việt Nam. Điện thoại: {PHONE}. Email: {EMAIL}.<br>Một số ảnh trên website là ảnh minh họa phong cách; ảnh công trình thật của VND Home được cập nhật dần. © 2026 VND Home.</div>
@@ -251,6 +259,8 @@ def biz():
         "priceRange": "₫₫", "currenciesAccepted": "VND", "paymentAccepted": "Tiền mặt, chuyển khoản",
         "knowsAbout": ["Nội thất gỗ công nghiệp MDF", "MDF chống ẩm lõi xanh", "Tủ bếp", "Tủ quần áo", "Nội thất chung cư", "Gia công CNC", "Thiết kế nội thất 3D"],
         "contactPoint": {"@type": "ContactPoint", "telephone": TEL_INTL, "contactType": "customer service", "areaServed": "VN", "availableLanguage": "vi"},
+        "sameAs": [FB, TIKTOK] + ([MAPS] if MAPS else []),
+        **({"hasMap": MAPS} if MAPS else {}),
         "parentOrganization": {"@type": "Organization", "name": LEGAL, "legalName": LEGAL, "taxID": MST, "address": ADDR + ", Việt Nam"},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Dịch vụ nội thất", "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": DOMAIN + u}} for u, n in FOOT_SVC[:6]]},

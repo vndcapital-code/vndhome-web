@@ -75,6 +75,8 @@ llms = f"""# VND Home – Xưởng nội thất Hải Phòng
 - Địa chỉ: {ADDR}, Việt Nam
 - Điện thoại / Zalo: {PHONE} · Email: {EMAIL}
 - Website: {DOMAIN}/
+- Facebook: {FB}
+- TikTok: {TIKTOK}{chr(10) + "- Google Maps: " + MAPS if MAPS else ""}
 - Khu vực phục vụ: Hải Phòng (gồm Hải Dương cũ), Quảng Ninh (Hạ Long, Uông Bí, Quảng Yên, Cẩm Phả), Hưng Yên (gồm Thái Bình cũ), Hà Nội, Bắc Ninh, Ninh Bình, Lạng Sơn, Thái Nguyên, Phú Thọ, Thanh Hóa – bán kính khoảng 300 km.
 - Xưởng: máy CNC router 4 đầu, bàn 2500 × 1300 mm, cắt trọn khổ ván 1220 × 2440 mm; dán cạnh kín mép.
 - Vật liệu: MDF thường, MDF chống ẩm lõi xanh; bề mặt Melamine, Laminate, Acrylic. Hãng ván theo lựa chọn của khách.

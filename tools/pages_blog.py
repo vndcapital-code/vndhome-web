@@ -127,7 +127,9 @@ def lien_he():
 <a href="tel:{TEL}">{ic("phone",24)}<span><b>Điện thoại, Zalo: {PHONE}</b>Tư vấn và đặt lịch đo</span></a>
 <a href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",24)}<span><b>Nhắn Zalo</b>Gửi ảnh hiện trạng, bản vẽ mặt bằng</span></a>
 <a href="mailto:{EMAIL}">{ic("mail",24)}<span><b>Email</b>{EMAIL}</span></a>
-<div>{ic("pin",24)}<span><b>Địa chỉ</b>{ADDR}, Việt Nam</span></div>
+{f'<a href="{MAPS}" rel="noopener" target="_blank">{ic("pin",24)}<span><b>Địa chỉ – bấm để chỉ đường</b>{ADDR}, Việt Nam</span></a>' if MAPS else f'<div>{ic("pin",24)}<span><b>Địa chỉ</b>{ADDR}, Việt Nam</span></div>'}
+<a href="{FB}" rel="noopener me" target="_blank">{ic("fb",24)}<span><b>Facebook</b>facebook.com/vndnoithat</span></a>
+<a href="{TIKTOK}" rel="noopener me" target="_blank">{ic("tt",24)}<span><b>TikTok</b>@vndnoithat – video xưởng và công trình</span></a>
 <div>{ic("truck",24)}<span><b>Khu vực phục vụ</b>Bán kính khoảng 300 km quanh Hải Phòng. <a href="/khu-vuc-phuc-vu/" style="display:inline;padding:0;border:0">Xem danh sách</a></span></div>
 </div><p class="small mut" style="margin-top:18px">VND Home là thương hiệu của {LEGAL}, mã số doanh nghiệp {MST}.</p></div>
 <div><h2>Gửi yêu cầu tư vấn</h2><form id="f" class="form"><label>Họ tên<input name="ten" required autocomplete="name"></label><label>Số điện thoại<input name="sdt" type="tel" required pattern="0[0-9 ]{{9,12}}" autocomplete="tel" inputmode="tel"></label>
