@@ -185,7 +185,7 @@ def bep_gia():
     faq = [("Tủ bếp MDF tính giá theo mét dài hay theo bóc tách?", "VND Home báo giá theo bóc tách từ bản 3D: từng tấm ván, phụ kiện, công thợ, đá, kính, nên sát với chi phí thật của căn bếp."),
            ("Báo giá tủ bếp đã gồm đá mặt bếp chưa?", "Đá và kính được ghi thành dòng riêng trong báo giá để chủ nhà thấy rõ và có thể chọn."),
            ("Bao lâu thì nhận được báo giá?", "Sau khi đo và chốt phương án 3D, báo giá bóc tách được gửi qua Zalo.")]
-    return art("bao-gia-tu-bep-mdf", "Báo giá tủ bếp MDF: tính theo gì, gồm những dòng nào? | VND Home", "Báo giá tủ bếp MDF tính theo gì và gồm những dòng nào?",
+    return art("bao-gia-tu-bep-mdf", "Giá làm tủ bếp gỗ MDF 2026: báo giá tính theo gì, gồm những dòng nào? | VND Home", "Giá làm tủ bếp gỗ MDF: báo giá tính theo gì và gồm những dòng nào?",
                "Cách tính giá tủ bếp MDF theo bóc tách, các dòng cần có trong báo giá, yếu tố làm giá chênh và cách so sánh báo giá giữa các đơn vị.",
                "bep-2", "Bếp trắng tân cổ điển với tay nắm da", "Hiểu từng dòng trong báo giá để so sánh đúng và không bị phát sinh.", body, faq)
 

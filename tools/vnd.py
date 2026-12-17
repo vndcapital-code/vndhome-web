@@ -225,10 +225,13 @@ def header(path):
 
 FOOT_SVC = [("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư trọn gói"), ("/noi-that-nha-pho-hai-phong/", "Nội thất nhà phố"),
             ("/tu-bep-hai-phong/", "Tủ bếp MDF"), ("/tu-quan-ao-hai-phong/", "Tủ quần áo"), ("/giuong-ngu-hai-phong/", "Giường ngủ"),
-            ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/bang-gia-noi-that/", "Bảng giá nội thất")]
-FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-hai-duong/", "Nội thất Hải Dương"), ("/noi-that-quang-ninh/", "Nội thất Quảng Ninh"),
+            ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/tu-giay-hai-phong/", "Tủ giày"), ("/ban-trang-diem-hai-phong/", "Bàn trang điểm"),
+            ("/ban-lam-viec-hai-phong/", "Bàn làm việc"), ("/phong-tho-go-mdf-hai-phong/", "Kệ thờ, tủ thờ"), ("/noi-that-van-phong-hai-phong/", "Nội thất văn phòng"),
+            ("/noi-that-homestay-ha-long/", "Homestay Hạ Long"), ("/bang-gia-noi-that/", "Bảng giá nội thất")]
+FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-kien-thuy/", "Nội thất Kiến Thụy"), ("/noi-that-kien-an/", "Nội thất Kiến An"),
+             ("/noi-that-an-duong/", "Nội thất An Dương"), ("/noi-that-thuy-nguyen/", "Nội thất Thủy Nguyên"), ("/noi-that-hai-duong/", "Nội thất Hải Dương"), ("/noi-that-quang-ninh/", "Nội thất Quảng Ninh"),
              ("/noi-that-ha-noi/", "Nội thất Hà Nội"), ("/noi-that-thai-binh-hung-yen/", "Nội thất Thái Bình, Hưng Yên")]
-FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
+FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/hop-tac-kien-truc-su/", "Hợp tác kiến trúc sư"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
 
 def footer():
     col = lambda t, L: f'<div><h2>{t}</h2>' + "".join(f'<a href="{u}">{x}</a>' for u, x in L) + "</div>"

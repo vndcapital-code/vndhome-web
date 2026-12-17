@@ -75,7 +75,8 @@ def home():
 {card("/giuong-ngu-hai-phong/", "ngu-2", "Giường ngủ", "Giường 1m6 – 1m8, đầu giường ốp, ngăn kéo dưới gầm.")}
 {card("/ke-tivi-vach-op-hai-phong/", "khach-5", "Kệ tivi và vách ốp", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ màu phòng khách.")}
 {card("/noi-that-nha-pho-hai-phong/", "nha-1", "Nội thất nhà phố", "Nhà ống, nhà liền kề nhiều tầng: tủ bếp, tủ áo, tủ giày, gầm cầu thang.")}
-</div></div></section>
+</div>
+<p class="small" style="margin-top:22px">Sản phẩm khác: <a href="/tu-giay-hai-phong/">tủ giày</a> · <a href="/ban-trang-diem-hai-phong/">bàn trang điểm</a> · <a href="/ban-lam-viec-hai-phong/">bàn làm việc, bàn học</a> · <a href="/phong-tho-go-mdf-hai-phong/">kệ thờ, tủ thờ</a> · <a href="/noi-that-van-phong-hai-phong/">nội thất văn phòng</a> · <a href="/noi-that-homestay-ha-long/">homestay, căn hộ cho thuê</a> · Kiến trúc sư, nhà thiết kế: <a href="/hop-tac-kien-truc-su/">hợp tác gia công theo bản vẽ</a></p></div></section>
 
 <section class="sec dark"><div class="wrap"><div class="head"><p class="kick">Lý do chọn</p><h2>Vì sao chủ nhà chọn xưởng VND Home</h2></div>
 {feats([("cnc","Cắt CNC tại xưởng","Máy CNC router 4 đầu, bàn 2500 × 1300 mm, cắt trọn khổ ván 1220 × 2440 mm. Mép cắt sạch, lỗ bản lề khoan sẵn."),

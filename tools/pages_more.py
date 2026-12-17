@@ -44,7 +44,7 @@ def quy_trinh():
 
 # ---------- khu vực ----------
 REGIONS = [
- ("hai-phong", "Hải Phòng", "Nơi đặt xưởng. Phục vụ toàn thành phố: khu nội thành cũ (Lê Chân, Ngô Quyền, Hồng Bàng, Hải An, Dương Kinh, Đồ Sơn, Kiến An), Thủy Nguyên, An Dương, An Lão, Kiến Thụy, Tiên Lãng, Vĩnh Bảo và khu vực Hải Dương cũ.", "/"),
+ ("hai-phong", "Hải Phòng", "Nơi đặt xưởng. Phục vụ toàn thành phố: khu nội thành cũ (Lê Chân, Ngô Quyền, Hồng Bàng, Hải An, Dương Kinh, Đồ Sơn, Kiến An), Thủy Nguyên, An Dương, An Lão, Kiến Thụy, Tiên Lãng, Vĩnh Bảo và khu vực Hải Dương cũ. Trang riêng: <a href=\"/noi-that-kien-thuy/\">Kiến Thụy</a>, <a href=\"/noi-that-kien-an/\">Kiến An</a>, <a href=\"/noi-that-an-duong/\">An Dương</a>, <a href=\"/noi-that-thuy-nguyen/\">Thủy Nguyên</a>.", "/"),
  ("hai-duong", "Hải Dương cũ (nay thuộc Hải Phòng)", "Hải Dương, Chí Linh, Kinh Môn, Cẩm Giàng, Gia Lộc, Thanh Miện, Ninh Giang và các khu vực lân cận.", "/noi-that-hai-duong/"),
  ("quang-ninh", "Quảng Ninh", "Hạ Long, Uông Bí, Quảng Yên, Đông Triều, Cẩm Phả; Vân Đồn, Móng Cái theo lịch tuyến.", "/noi-that-quang-ninh/"),
  ("thai-binh-hung-yen", "Hưng Yên (gồm Thái Bình cũ)", "Thái Bình, Quỳnh Phụ, Thái Thụy, Kiến Xương, Tiền Hải, Hưng Yên, Văn Lâm, Mỹ Hào.", "/noi-that-thai-binh-hung-yen/"),
