@@ -261,4 +261,49 @@ def lavabo():
                "Cách làm tủ lavabo nhà tắm và tủ máy giặt lô gia bằng gỗ MDF chống ẩm cho bền: vật liệu, dán cạnh, chân tủ, khe hở máy giặt, kích thước tham khảo.",
                "ke-1", "Tủ treo vân gỗ trong phòng tắm", "Vật liệu, chi tiết thi công và kích thước để tủ ở nơi ẩm nhất nhà dùng được lâu.", body, faq)
 
-ARTICLES = [mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho, mdf_mfc_plywood, chon_xuong, lavabo]
+def noi_that_hp():
+    body = """<h2 id="khi-hau">1. Khí hậu Hải Phòng: nồm ẩm và hơi muối</h2>
+<p>Hải Phòng nằm sát biển, mùa xuân thường có những đợt nồm ẩm kéo dài, tường và sàn đọng nước. Các căn hộ gần biển hoặc tầng thấp còn chịu thêm hơi muối. Đây là lý do nội thất gỗ công nghiệp ở Hải Phòng cần chú ý chống ẩm hơn nhiều nơi khác.</p>
+<ul class="checks"><li>Tủ bếp dưới, tủ lavabo, tủ sát tường ngoài: dùng <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm lõi xanh</a></li><li>Dán cạnh kín cả cạnh khuất, chân tủ nhựa cách sàn</li><li>Bản lề, ray, tay nắm loại chống gỉ</li><li>Tủ áo áp tường ngoài nên chừa khe thoáng phía sau</li></ul>
+<h2 id="thoi-diem">2. Thời điểm làm nội thất</h2>
+<p>Nên đo khi căn hộ đã xong trần, sơn bả, ốp lát. Nếu nhận nhà vào mùa nồm, hãy để tường khô hẳn rồi mới lắp tủ sát tường, tránh hơi ẩm bị nhốt sau lưng tủ.</p>
+<h2 id="chung-cu">3. Quy định thi công ở chung cư</h2>
+<p>Phần lớn các tòa chung cư ở Hải Phòng yêu cầu đăng ký thi công với ban quản lý, giới hạn giờ gây ồn và quy định dùng thang máy chở hàng. Vì vậy nên chọn đơn vị cắt, khoan sẵn ở xưởng, lên công trình chỉ lắp ráp: nhanh, ít bụi, ít ồn.</p>
+<h2 id="nha-pho">4. Nhà phố, nhà ống: hẹp, sâu, nhiều tầng</h2>
+<p>Nhà ống ở nội thành Hải Phòng thường rộng 4 – 5 m, nhiều tầng, cầu thang hẹp. Đồ cần chia module nhỏ để đưa lên tầng, tận dụng gầm cầu thang và hốc tường. Xem thêm <a href="/noi-that-nha-pho-hai-phong/">nội thất nhà phố Hải Phòng</a>.</p>
+<h2 id="chon-don-vi">5. Chọn xưởng ở Hải Phòng hay đặt nơi khác?</h2>
+<p>Đặt xưởng trong thành phố giúp đo lại nhanh khi cần, lắp đặt và bảo hành không phụ thuộc chuyến xe đường dài. Trước khi đặt cọc, nên kiểm tra xưởng thật, pháp nhân và báo giá chi tiết theo <a href="/kien-thuc/kinh-nghiem-chon-xuong-noi-that/">8 điều cần kiểm tra</a>.</p>
+<h2 id="chi-phi">6. Chi phí</h2>
+<p>Chi phí cộng theo từng hạng mục: tủ áo theo m² mặt đứng, kệ tivi theo mét dài, giường theo chiếc, tủ bếp theo bóc tách. Xem <a href="/bang-gia-noi-that/">bảng giá tham khảo</a> và <a href="/kien-thuc/chi-phi-noi-that-chung-cu-2-phong-ngu/">ví dụ tính chi phí căn 2 phòng ngủ</a>.</p>
+<h2 id="vnd-home">7. VND Home làm nội thất ở Hải Phòng thế nào?</h2>
+<p>Xưởng VND Home ở Kiến Thụy, Hải Phòng: đo tận nơi, dựng 3D miễn phí, cắt ván bằng máy CNC 4 đầu, dán cạnh kín, lắp đặt và bảo hành 24 tháng. Xem <a href="/noi-that-chung-cu-hai-phong/">nội thất chung cư trọn gói</a> hoặc gọi 0785 552 222.</p>"""
+    faq = [("Làm nội thất ở Hải Phòng có cần ván chống ẩm không?", "Nên dùng MDF chống ẩm lõi xanh cho tủ bếp dưới, tủ lavabo và tủ sát tường ngoài vì Hải Phòng có mùa nồm ẩm và gần biển."),
+           ("Mùa nồm có nên lắp tủ không?", "Nên chờ tường khô hẳn rồi mới lắp tủ sát tường; ván đã cắt sẵn ở xưởng có thể lắp ngay khi tường khô."),
+           ("Xưởng nội thất VND Home ở đâu tại Hải Phòng?", "Ở Kiến Hưng, Kiến Thụy, Hải Phòng, mở cửa 8:00 – 17:30. Gọi 0785 552 222 để hẹn.")]
+    return art("lam-noi-that-o-hai-phong-can-biet", "Làm nội thất ở Hải Phòng: 7 điều cần biết (nồm ẩm, chung cư, chi phí) | VND Home", "Làm nội thất ở Hải Phòng: 7 điều cần biết trước khi đặt",
+               "Kinh nghiệm làm nội thất ở Hải Phòng: khí hậu nồm ẩm ven biển, chọn ván chống ẩm, quy định thi công chung cư, nhà ống nhiều tầng, chi phí và chọn xưởng.",
+               "khach-1", "Phòng khách căn hộ có vách gỗ và tủ thấp", "Khí hậu nồm ẩm ven biển, quy định chung cư, nhà ống nhiều tầng: những điều riêng của Hải Phòng ảnh hưởng tới chất lượng và chi phí nội thất.", body, faq)
+
+def xuong_vs_do_san():
+    body = """<h2 id="so-sanh">So sánh nhanh</h2>
+<div class="tw"><table class="tbl"><thead><tr><th></th><th>Đặt làm tại xưởng</th><th>Mua đồ làm sẵn</th></tr></thead><tbody>
+<tr><td>Kích thước</td><td>Đúng từng centimet theo số đo nhà</td><td>Kích thước cố định, dễ hở hoặc không vừa</td></tr>
+<tr><td>Tận dụng không gian</td><td>Kịch trần, theo dầm, góc chết, gầm cầu thang</td><td>Khó tận dụng góc, nóc tủ đọng bụi</td></tr>
+<tr><td>Vật liệu</td><td>Chọn loại ván, bề mặt, phụ kiện từng chỗ</td><td>Theo mẫu có sẵn, ít thông tin vật liệu</td></tr>
+<tr><td>Màu sắc</td><td>Đồng bộ cả căn</td><td>Ghép nhiều nơi dễ lệch tông</td></tr>
+<tr><td>Thời gian</td><td>Khoảng 5 – 15 ngày làm việc sau khi chốt</td><td>Có ngay nếu còn hàng</td></tr>
+<tr><td>Giá</td><td>Theo bóc tách thực tế, sát chi phí</td><td>Rẻ với món nhỏ, đắt khi cần nhiều món lớn</td></tr></tbody></table></div>
+<h2 id="khi-nao-xuong">Khi nào nên đặt làm tại xưởng?</h2>
+<ul class="checks"><li>Tủ bếp, tủ áo kịch trần, vách tivi: món gắn với kích thước tường</li><li>Căn hộ có cột, dầm, hộp kỹ thuật, tường lệch</li><li>Muốn cả căn một màu, một phong cách</li><li>Nhà ống cần tận dụng gầm cầu thang, hốc tường</li></ul>
+<h2 id="khi-nao-do-san">Khi nào mua đồ sẵn hợp lý?</h2>
+<ul><li>Món rời không gắn tường: ghế, bàn ăn, sofa, kệ nhỏ</li><li>Cần ngay trong vài ngày</li><li>Nhà thuê ngắn hạn</li></ul>
+<h2 id="ket-hop">Cách kết hợp tiết kiệm nhất</h2>
+<p>Đặt xưởng làm phần cố định (tủ bếp, tủ áo, kệ tivi, vách ốp, tủ giày) để vừa khít và bền; mua sẵn phần rời (sofa, ghế, bàn ăn). Đặt thẳng tại xưởng nội thất ở Hải Phòng thì không qua trung gian, báo giá rõ từng tấm ván. Xem <a href="/xuong-noi-that-hai-phong/">xưởng VND Home</a> và <a href="/bang-gia-noi-that/">bảng giá</a>.</p>"""
+    faq = [("Đặt xưởng làm nội thất có đắt hơn mua sẵn không?", "Với món nhỏ, đồ sẵn thường rẻ hơn. Với tủ bếp, tủ áo kịch trần, vách tivi, đặt xưởng thường hợp lý hơn vì vừa khít, bền và giá theo bóc tách thực tế."),
+           ("Đặt xưởng mất bao lâu?", "Tại VND Home khoảng 5 – 7 ngày với tủ bếp, 7 – 15 ngày làm việc với căn hộ 2 phòng ngủ sau khi chốt thiết kế và đặt cọc."),
+           ("Xưởng có làm đồ rời như bàn, giường không?", "Có, VND Home làm giường, bàn làm việc, bàn trang điểm bằng MDF theo kích thước yêu cầu.")]
+    return art("dat-xuong-hay-mua-do-noi-that-san", "Đặt xưởng nội thất hay mua đồ làm sẵn? So sánh chi phí, độ bền | VND Home", "Đặt xưởng nội thất hay mua đồ làm sẵn: chọn thế nào?",
+               "So sánh đặt làm nội thất tại xưởng và mua đồ làm sẵn về kích thước, vật liệu, thời gian, giá; khi nào nên đặt xưởng ở Hải Phòng và cách kết hợp tiết kiệm.",
+               "khach-5", "Phòng khách với tủ kệ âm tường đóng theo kích thước", "Kích thước, vật liệu, thời gian và chi phí: khi nào nên đặt xưởng làm, khi nào mua sẵn là đủ.", body, faq)
+
+ARTICLES = [noi_that_hp, xuong_vs_do_san, mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho, mdf_mfc_plywood, chon_xuong, lavabo]

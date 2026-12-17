@@ -271,7 +271,7 @@ def biz():
 
 def ld(page):
     url = DOMAIN + page["path"]
-    g = [biz(), {"@type": "WebSite", "@id": DOMAIN + "/#website", "url": DOMAIN + "/", "name": "VND Home", "inLanguage": "vi-VN", "publisher": {"@id": ORG_ID}}]
+    g = [biz(), {"@type": "WebSite", "@id": DOMAIN + "/#website", "url": DOMAIN + "/", "name": "VND Home", "alternateName": ["VND Home – Xưởng nội thất Hải Phòng", "Nội thất VND Home"], "inLanguage": "vi-VN", "publisher": {"@id": ORG_ID}}]
     wp = {"@type": page.get("ptype", "WebPage"), "@id": url + "#trang", "url": url, "name": page["title"], "description": page["desc"],
           "inLanguage": "vi-VN", "isPartOf": {"@id": DOMAIN + "/#website"}, "about": {"@id": ORG_ID}, "dateModified": TODAY}
     if page.get("img"):

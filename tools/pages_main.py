@@ -95,14 +95,14 @@ def home():
 
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Kiến thức</p><h2>Đọc trước khi làm nội thất</h2></div>
 <div class="grid3">
-<a class="card" href="/kien-thuc/go-mdf-chong-am-la-gi/"><div class="tx"><h3>Gỗ MDF chống ẩm là gì, dùng ở đâu cho đúng?</h3><p>Phân biệt MDF thường, MDF chống ẩm lõi xanh và các lớp bề mặt Melamine, Laminate, Acrylic.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
+<a class="card" href="/kien-thuc/lam-noi-that-o-hai-phong-can-biet/"><div class="tx"><h3>Làm nội thất ở Hải Phòng: 7 điều cần biết</h3><p>Nồm ẩm ven biển, quy định chung cư, nhà ống nhiều tầng, chi phí và cách chọn xưởng.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
 <a class="card" href="/kien-thuc/chi-phi-noi-that-chung-cu-2-phong-ngu/"><div class="tx"><h3>Chi phí nội thất chung cư 2 phòng ngủ tính thế nào?</h3><p>Cách tự ước tính theo m² mặt đứng, mét dài và từng hạng mục, kèm ví dụ cụ thể.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
-<a class="card" href="/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/"><div class="tx"><h3>Chọn tủ bếp chữ I, chữ L hay chữ U?</h3><p>Kích thước chuẩn, tam giác làm việc và cách chọn theo diện tích bếp căn hộ.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
+<a class="card" href="/kien-thuc/dat-xuong-hay-mua-do-noi-that-san/"><div class="tx"><h3>Đặt xưởng nội thất hay mua đồ làm sẵn?</h3><p>So sánh kích thước, vật liệu, thời gian, giá và cách kết hợp tiết kiệm nhất.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
 </div></div></section>
 
 {faq_html(HOME_FAQ)}
 {cta()}'''
-    return {"path": "/", "title": "Nội thất Hải Phòng – Xưởng nội thất MDF VND Home | 3D miễn phí, giá tận xưởng",
+    return {"path": "/", "title": "VND Home – Xưởng nội thất Hải Phòng | Nội thất MDF, 3D miễn phí, giá tận xưởng",
             "desc": "Xưởng nội thất Hải Phòng VND Home: thiết kế, sản xuất, thi công nội thất chung cư, nhà phố trọn gói bằng gỗ MDF. Cắt CNC tại xưởng, 3D miễn phí, báo giá từng tấm ván. Gọi 0785 552 222.",
             "body": body, "faq": HOME_FAQ, "img": "hero", "preload": preload_hero("hero", hero_sizes)}
 
