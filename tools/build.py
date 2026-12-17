@@ -29,7 +29,7 @@ open(os.path.join(ROOT, "feed.xml"), "w").write(pages_extra.rss(pages_blog.ARTS)
 PRIO = {"/": "1.0"}
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
 for p in pages:
-    if p["path"].endswith(".html"): continue
+    if p["path"].endswith(".html") or "noindex" in p.get("robots", ""): continue
     img = f'<image:image><image:loc>{DOMAIN}/img/{p["img"]}-800.webp</image:loc></image:image>' if p.get("img") and 800 in META[p["img"]]["ws"] else ""
     sm.append(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{TODAY}</lastmod>{img}</url>')
 sm.append("</urlset>")

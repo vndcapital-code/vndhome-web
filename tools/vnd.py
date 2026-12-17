@@ -20,7 +20,7 @@ TODAY = "2026-12-16"
 FB = "https://www.facebook.com/vndnoithat"
 TIKTOK = "https://www.tiktok.com/@vndnoithat"
 # Dán link Google Maps của xưởng vào đây khi có (ví dụ https://maps.app.goo.gl/...), web sẽ tự hiện nút "Chỉ đường"
-MAPS = ""
+MAPS = "https://maps.app.goo.gl/bGfo5EZPJ15BUQ1E9"
 GEO = (20.7560, 106.6560)  # Kiến Thụy, Hải Phòng (gần đúng)
 
 META = json.load(open(os.path.join(os.path.dirname(__file__), "imgmeta.json")))
@@ -117,7 +117,6 @@ p{margin:0 0 1em}ul{padding-left:1.2em}li{margin:.3em 0}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{font-size:15px;color:#e9e2d8;text-decoration:none;padding:10px 12px;border-radius:4px}
 .nav a:hover,.nav a[aria-current]{color:#fff;background:rgba(255,255,255,.08)}
-.hd .tel{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#fff;text-decoration:none;background:var(--orb);padding:10px 16px;border-radius:var(--r);white-space:nowrap}
 .mnav{display:none;margin-left:auto}
 .mnav summary{list-style:none;cursor:pointer;width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--line-d);border-radius:var(--r)}
 .mnav summary::-webkit-details-marker{display:none}
@@ -197,9 +196,9 @@ p{margin:0 0 1em}ul{padding-left:1.2em}li{margin:.3em 0}
 .bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;font-weight:600;color:#fff;text-decoration:none;background:var(--ink)}
 .bar a:first-child{background:var(--orb)}
 :focus-visible{outline:3px solid var(--or);outline-offset:2px}
-@media (max-width:1060px){.nav{display:none}.mnav{display:block}.hd .tel{margin-left:auto}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1060px){.nav{display:none}.mnav{display:block}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.svc,.feat,.grid3,.price,.areas{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}.ft .cols{grid-template-columns:1fr 1fr}.cta{grid-template-columns:1fr}.cta .btns{justify-content:flex-start}}
-@media (max-width:760px){.grid2{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.hd .tel span{display:none}.bar{display:grid}.hero{min-height:auto}.hero .wrap{padding-top:140px}}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.bar{display:grid}.hero{min-height:auto}.hero .wrap{padding-top:140px}}
 @media (max-width:560px){body{font-size:16px}.svc,.feat,.grid3,.price,.areas,.steps,.ft .cols,.grid4{grid-template-columns:1fr}.btns .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 """
@@ -221,7 +220,6 @@ def header(path):
     return f'''<a class="skip" href="#nd">Bỏ qua menu</a>
 <header class="hd"><div class="wrap"><a class="logo" href="/" aria-label="VND Home – Nội thất Hải Phòng, về trang chủ"><img src="/img/logo-272.webp" width="136" height="44" alt="VND Home – Thiết kế, thi công nội thất"></a>
 <nav class="nav" aria-label="Menu chính">{links}</nav>
-<a class="tel" href="tel:{TEL}" aria-label="Gọi {PHONE}">{ic("phone",18)}<span>{PHONE}</span></a>
 <details class="mnav"><summary aria-label="Mở menu"><span></span></summary><nav class="panel" aria-label="Menu điện thoại">{mlinks}</nav></details>
 </div></header>'''
 
@@ -334,7 +332,7 @@ def render(page):
 <meta name="theme-color" content="#1b1915"><meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="VN-HP"><meta name="geo.placename" content="Hải Phòng"><meta name="geo.position" content="{GEO[0]};{GEO[1]}"><meta name="ICBM" content="{GEO[0]}, {GEO[1]}">
 <meta property="og:type" content="{page.get("ogtype","website")}"><meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="VND Home"><meta property="og:title" content="{esc(page["title"])}"><meta property="og:description" content="{esc(page["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="VND Home – Xưởng nội thất Hải Phòng"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Kiến thức nội thất VND Home" href="/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Kiến thức nội thất VND Home" href="/feed.xml">
 <style>{css}</style>
 <script type="application/ld+json">{ld(page)}</script>
 </head><body>

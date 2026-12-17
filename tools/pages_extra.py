@@ -22,9 +22,9 @@ def sitemap_page(pages):
     out = ""
     for name, f in groups:
         L = [p for p in pages if not p["path"].endswith(".html") and f(p["path"])]
-        out += f'<h2 style="font-size:24px;margin-top:1.4em">{name}</h2><ul>' + "".join(f'<li><a href="{p["path"]}">{esc(p["title"].split(" | ")[0])}</a></li>' for p in L) + "</ul>"
-    body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Sơ đồ trang", "/so-do-trang/")])}<h1>Sơ đồ trang</h1><p class="lead">Tất cả các trang trên website VND Home.</p></div></section><section class="sec" style="padding-top:32px"><div class="wrap prose">{out}</div></section>'''
-    return {"path": "/so-do-trang/", "title": "Sơ đồ trang website VND Home", "desc": "Danh sách tất cả các trang dịch vụ, khu vực và bài kiến thức trên website nội thất VND Home Hải Phòng.", "body": body, "crumbs": [("Sơ đồ trang", "/so-do-trang/")]}
+        out += f'<h2 style="font-size:26px;margin:1.6em 0 .8em">{name}</h2><div class="areas">' + "".join(f'<a href="{p["path"]}"><b style="font-size:17px">{esc(p["title"].split(" | ")[0].split(" – ")[0])}</b><span>{esc(p["desc"][:110].rsplit(" ",1)[0])}…</span></a>' for p in L) + "</div>"
+    body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Sơ đồ trang", "/so-do-trang/")])}<h1>Sơ đồ trang</h1><p class="lead">Tất cả các trang trên website VND Home.</p></div></section><section class="sec" style="padding-top:8px"><div class="wrap">{out}</div></section>'''
+    return {"path": "/so-do-trang/", "title": "Sơ đồ trang website VND Home", "desc": "Danh sách tất cả các trang dịch vụ, khu vực và bài kiến thức trên website nội thất VND Home Hải Phòng.", "body": body, "crumbs": [("Sơ đồ trang", "/so-do-trang/")], "robots": "noindex,follow"}
 
 def rss(arts):
     items = "".join(f"<item><title>{esc(t)}</title><link>{DOMAIN}{p}</link><guid>{DOMAIN}{p}</guid><description>{esc(d)}</description><pubDate>Wed, 16 Dec 2026 08:00:00 +0700</pubDate></item>" for p, t, d, i in arts)
