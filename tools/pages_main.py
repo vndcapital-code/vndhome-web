@@ -76,7 +76,7 @@ def home():
 {card("/ke-tivi-vach-op-hai-phong/", "khach-5", "Kệ tivi và vách ốp", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ màu phòng khách.")}
 {card("/noi-that-nha-pho-hai-phong/", "nha-1", "Nội thất nhà phố", "Nhà ống, nhà liền kề nhiều tầng: tủ bếp, tủ áo, tủ giày, gầm cầu thang.")}
 </div>
-<p class="small" style="margin-top:22px">Sản phẩm khác: <a href="/tu-giay-hai-phong/">tủ giày</a> · <a href="/ban-trang-diem-hai-phong/">bàn trang điểm</a> · <a href="/ban-lam-viec-hai-phong/">bàn làm việc, bàn học</a> · <a href="/phong-tho-go-mdf-hai-phong/">kệ thờ, tủ thờ</a> · <a href="/noi-that-van-phong-hai-phong/">nội thất văn phòng</a> · <a href="/noi-that-homestay-ha-long/">homestay, căn hộ cho thuê</a> · Kiến trúc sư, nhà thiết kế: <a href="/hop-tac-kien-truc-su/">hợp tác gia công theo bản vẽ</a></p></div></section>
+<p class="small" style="margin-top:22px">Sản phẩm khác: <a href="/noi-that-tron-goi-hai-phong/">nội thất trọn gói cả nhà</a> · <a href="/ban-tho-go-mdf-hai-phong/">bàn thờ gỗ MDF</a> · <a href="/tu-giay-hai-phong/">tủ giày</a> · <a href="/ban-trang-diem-hai-phong/">bàn trang điểm</a> · <a href="/ban-lam-viec-hai-phong/">bàn làm việc, bàn học</a> · <a href="/phong-tho-go-mdf-hai-phong/">kệ thờ, tủ thờ</a> · <a href="/noi-that-van-phong-hai-phong/">nội thất văn phòng</a> · <a href="/noi-that-homestay-ha-long/">homestay, căn hộ cho thuê</a> · Kiến trúc sư, nhà thiết kế: <a href="/hop-tac-kien-truc-su/">hợp tác gia công theo bản vẽ</a> · Nhà thầu: <a href="/gia-cong-noi-that-cho-nha-thau/">gia công đồ gỗ cho công trình</a></p></div></section>
 
 <section class="sec dark"><div class="wrap"><div class="head"><p class="kick">Lý do chọn</p><h2>Vì sao chủ nhà chọn xưởng VND Home</h2></div>
 {feats([("cnc","Cắt CNC tại xưởng","Máy CNC router 4 đầu, bàn 2500 × 1300 mm, cắt trọn khổ ván 1220 × 2440 mm. Mép cắt sạch, lỗ bản lề khoan sẵn."),
@@ -103,7 +103,7 @@ def home():
 
 {faq_html(HOME_FAQ)}
 {cta()}'''
-    return {"path": "/", "title": "VND Home – Xưởng nội thất Hải Phòng | Nội thất MDF, 3D miễn phí, giá tận xưởng",
+    return {"path": "/", "title": "VND Home – Xưởng nội thất MDF Hải Phòng | Làm trọn gói cả nhà, giá tận xưởng",
             "desc": "Xưởng nội thất Hải Phòng VND Home: thiết kế, sản xuất, thi công nội thất chung cư, nhà phố trọn gói bằng gỗ MDF. Cắt CNC tại xưởng, 3D miễn phí, báo giá từng tấm ván. Gọi 0785 552 222.",
             "body": body, "faq": HOME_FAQ, "img": "hero", "preload": preload_hero("hero", hero_sizes)}
 
