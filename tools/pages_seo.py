@@ -3,6 +3,7 @@
 from vnd import *
 from pages_main import svc_page, feats
 from pages_svc import REL_ALL, rel, MAT_TABLE
+from pages_more import xuong_gallery
 
 REL_ALL.update({
  "bt": ("/ban-tho-go-mdf-hai-phong/", "Bàn thờ gỗ MDF", "Bàn thờ treo tường, bàn thờ đứng, tủ thờ"),
@@ -82,11 +83,12 @@ def nha_thau():
            ("Có xuất hóa đơn VAT không?", f"Có. VND Home là thương hiệu của {LEGAL}, mã số doanh nghiệp {MST}, ký hợp đồng và xuất hóa đơn cho doanh nghiệp."),
            ("Công trình nhiều căn cùng mẫu làm thế nào?", "Bóc tách một lần, xếp tấm tối ưu trên máy CNC và sản xuất hàng loạt, nên giá mỗi căn hợp lý hơn và các căn giống hệt nhau. Tiến độ từng đợt ghi trong hợp đồng theo lịch công trình."),
            ("Thanh toán và bảo hành với nhà thầu thế nào?", "Thỏa thuận theo từng hợp đồng: tạm ứng, thanh toán theo đợt nghiệm thu. Bảo hành 24 tháng kết cấu và phụ kiện.")]
-    body = f'''{page_hero([("Gia công cho nhà thầu", path)], "Dành cho nhà thầu, công ty xây dựng", "Xưởng gia công nội thất gỗ MDF cho nhà thầu, công ty xây dựng tại Hải Phòng", "Anh chị lo phần xây, VND Home làm phần đồ gỗ: bóc tách từ hồ sơ, cắt CNC, dán cạnh, lắp đặt đúng lịch công trình, có hợp đồng và hóa đơn VAT.", "thiet-ke", "Bản vẽ kỹ thuật trên bàn làm việc")}
+    body = f'''{page_hero([("Gia công cho nhà thầu", path)], "Dành cho nhà thầu, công ty xây dựng", "Xưởng gia công nội thất gỗ MDF cho nhà thầu, công ty xây dựng tại Hải Phòng", "Anh chị lo phần xây, VND Home làm phần đồ gỗ: bóc tách từ hồ sơ, cắt CNC, dán cạnh, lắp đặt đúng lịch công trình, có hợp đồng và hóa đơn VAT.", "xuong-dan-canh", "Khu dán cạnh và ván MDF đã cắt tại xưởng VND Home")}
 <section class="sec"><div class="wrap grid2"><div><p class="kick">Vì sao nhà thầu cần xưởng riêng</p><h2>Phần đồ gỗ hay làm chậm cả công trình</h2>
 <p class="lead">Nhà xây xong nhưng tủ bếp, tủ áo chưa về thì chưa bàn giao được. Thuê thợ lẻ thì khó kiểm soát chất lượng và tiến độ, mỗi căn một kiểu.</p>
 <ul class="checks"><li>Một xưởng nhận cả phần đồ gỗ của công trình</li><li>Bóc tách từ hồ sơ, báo giá theo hạng mục, dễ đưa vào dự toán</li><li>Nhiều căn cùng mẫu cắt CNC hàng loạt, căn nào cũng giống nhau</li><li>Tiến độ từng đợt ghi trong hợp đồng theo lịch công trình</li></ul></div>
 <div>{feats([("doc","Hợp đồng, hóa đơn VAT","Ký với {LEGAL}, MST {MST}."),("cnc","CNC 4 đầu","Bàn 2500 × 1300 mm, cắt trọn khổ ván 1220 × 2440 mm."),("ruler","Đo kiểm hiện trạng","Đối chiếu hồ sơ với công trình trước khi cắt."),("truck","Trong bán kính 300 km","Hải Phòng, Quảng Ninh, Hưng Yên, Hà Nội và lân cận.")], one=True)}</div></div></section>
+{xuong_gallery("Năng lực xưởng", "Xưởng tự cắt, dán cạnh và lắp ráp", "Ảnh thật tại xưởng VND Home ở Kiến Thụy, Hải Phòng.", [("xuong-cnc", "Máy CNC cắt và khoan ván theo file bóc tách"), ("xuong-cua", "Máy cưa bàn trượt cắt tấm ván MDF"), ("xuong-lap-bep", "Lắp khung tủ bếp tại xưởng trước khi giao")], more=True, cls="")}
 <section class="sec paper"><div class="wrap"><div class="head"><p class="kick">Cách làm việc</p><h2>Năm bước từ hồ sơ đến bàn giao</h2></div>
 <ol class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
 <li><h3>Gửi hồ sơ công trình</h3><p>Bản vẽ, danh mục đồ gỗ, vật liệu yêu cầu, lịch bàn giao.</p></li>
@@ -103,7 +105,7 @@ def nha_thau():
     sch = [service_schema("Gia công nội thất gỗ MDF cho nhà thầu, công ty xây dựng", path, desc)]
     sch[0]["audience"] = {"@type": "BusinessAudience", "audienceType": "Nhà thầu xây dựng, công ty xây nhà trọn gói, chủ đầu tư"}
     return {"path": path, "title": "Xưởng gia công nội thất cho nhà thầu, công ty xây dựng Hải Phòng | VND Home",
-            "desc": desc, "body": body, "faq": faq, "img": "thiet-ke", "crumbs": [("Gia công cho nhà thầu", path)], "schema": sch}
+            "desc": desc, "body": body, "faq": faq, "img": "xuong-dan-canh", "crumbs": [("Gia công cho nhà thầu", path)], "schema": sch}
 
 def sofa():
     path = "/sofa-hai-phong/"

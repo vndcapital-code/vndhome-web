@@ -2,22 +2,38 @@
 from vnd import *
 from pages_main import feats, steps_sec, STEPS, areas_html, card, AREA_CARDS
 
+XUONG_IMGS = [
+ ("xuong-mat-tien", "Mặt tiền xưởng VND Home ở Kiến Thụy, Hải Phòng"),
+ ("xuong-cua", "Máy cưa bàn trượt cắt tấm ván MDF"),
+ ("xuong-dan-canh", "Máy dán cạnh và ván đã cắt chờ dán mép"),
+ ("xuong-lap-tu", "Thợ lắp ráp thử tủ tại xưởng trước khi giao"),
+ ("xuong-lap-bep", "Lắp khung tủ bếp MDF trắng tại xưởng"),
+ ("xuong-tong", "Bên trong xưởng: khu cắt, dán cạnh và ván thành phẩm"),
+]
+
+def xuong_gallery(kick="Ảnh thật tại xưởng", title="Xưởng VND Home hôm nay", lead="Ảnh chụp tại xưởng ở Kiến Thụy, Hải Phòng, không phải ảnh minh họa.", imgs=None, more=False, cls="paper"):
+    imgs = imgs or XUONG_IMGS
+    figs = "".join(f'<figure style="margin:0"><div class="rad" style="aspect-ratio:4/3">{pic(n, c, "(max-width: 560px) 100vw, (max-width: 900px) 50vw, 380px")}</div><figcaption class="small mut" style="margin-top:8px">{c}</figcaption></figure>' for n, c in imgs)
+    m = f'<p style="margin-top:24px"><a class="more" href="/xuong-noi-that-hai-phong/">Xem xưởng sản xuất {ic("arrow",16)}</a></p>' if more else ""
+    return f'<section class="sec {cls}"><div class="wrap"><div class="head"><p class="kick">{kick}</p><h2>{title}</h2><p class="lead mut">{lead}</p></div><div class="grid3">{figs}</div>{m}</div></section>'
+
 def xuong():
     faq = [("Xưởng VND Home dùng máy gì?", "Máy CNC router 4 đầu (bộ điều khiển LNC), bàn làm việc 2500 × 1300 mm, cắt trọn khổ ván tiêu chuẩn 1220 × 2440 mm, cùng máy dán cạnh và máy khoan."),
            ("Có tham quan xưởng được không?", f"Được. Anh chị gọi {PHONE} để hẹn giờ, xưởng ở {ADDR}."),
            ("Xưởng có nhận gia công cắt CNC cho đơn vị khác không?", f"Có thể nhận theo năng lực máy tại từng thời điểm. Liên hệ {PHONE} để trao đổi file và khối lượng.")]
-    body = f'''{page_hero([("Xưởng sản xuất", "/xuong-noi-that-hai-phong/")], "Xưởng nội thất Hải Phòng", "Xưởng sản xuất nội thất gỗ công nghiệp tại Hải Phòng", "Từ bản 3D đến tấm ván cắt sẵn: bóc tách bằng phần mềm, xếp tấm tối ưu, cắt và khoan bằng máy CNC 4 đầu, dán cạnh kín mép ngay tại xưởng.", "thiet-ke", "Bản vẽ kỹ thuật và dụng cụ đo trên bàn làm việc")}
+    body = f'''{page_hero([("Xưởng sản xuất", "/xuong-noi-that-hai-phong/")], "Xưởng nội thất Hải Phòng", "Xưởng sản xuất nội thất gỗ công nghiệp tại Hải Phòng", "Từ bản 3D đến tấm ván cắt sẵn: bóc tách bằng phần mềm, xếp tấm tối ưu, cắt và khoan bằng máy CNC 4 đầu, dán cạnh kín mép ngay tại xưởng.", "xuong-cnc", "Máy CNC cắt ván gỗ MDF tại xưởng VND Home ở Kiến Thụy, Hải Phòng")}
 <section class="sec"><div class="wrap grid2"><div><h2>Làm thẳng tại xưởng, không qua trung gian</h2>
 <p>Nhiều đơn vị nội thất nhận đơn rồi đặt lại xưởng khác sản xuất. VND Home tự sản xuất toàn bộ phần gỗ công nghiệp tại xưởng ở {ADDR}, nên kiểm soát được kích thước, vật liệu và tiến độ của từng đơn hàng.</p>
 <p>Mỗi đơn hàng đi qua cùng một dây chuyền: bóc tách chi tiết trên phần mềm, xếp tấm để giảm hao hụt, xuất file cho máy CNC, cắt và khoan, dán cạnh, kiểm tra và đóng gói theo phòng. Hạng mục xưởng không tự làm như đá, kính, nhôm kính, đồ bọc da được đặt theo đúng kích thước tủ và ghi riêng trong báo giá.</p>
 <ul class="checks"><li>Máy CNC router 4 đầu, bàn 2500 × 1300 mm</li><li>Cắt trọn khổ ván 1220 × 2440 mm</li><li>Lỗ bản lề, lỗ chốt khoan sẵn theo file</li><li>Dán cạnh kín mép chống ẩm</li><li>Đội thợ lắp đặt riêng, vệ sinh sau thi công</li></ul></div>
 <div>{feats([("cnc","Sai số nhỏ","Máy cắt theo file bóc tách nên các tấm khớp nhau, cánh đều, ít phải sửa tại công trình."),("leaf","Ít hao hụt","Phần mềm xếp tấm tối ưu trên khổ ván, giảm phần thừa và giảm giá thành."),("clock","Chủ động tiến độ","Lịch máy do xưởng tự sắp, không phụ thuộc bên gia công ngoài."),("truck","Chở thẳng đến công trình","Đơn vị chủ quản VND Capital có xe tải chở hàng đường bộ.")], one=True)}</div></div></section>
 {steps_sec("Quy trình từ bản vẽ đến lắp đặt")}
-<section class="sec"><div class="wrap"><div class="note"><b>Ảnh xưởng thật đang được cập nhật.</b> Ảnh máy CNC, khu dán cạnh và đội thợ của VND Home sẽ thay cho ảnh minh họa ở trang này. Anh chị muốn xem tận nơi, gọi {PHONE} để hẹn giờ. <a href="{MAPS}" rel="noopener" target="_blank">Xem đường đến xưởng trên Google Maps</a>.</div></div></section>
+{xuong_gallery()}
+<section class="sec"><div class="wrap"><div class="note"><b>Muốn xem tận nơi?</b> Gọi {PHONE} để hẹn giờ, xưởng ở {ADDR}. <a href="{MAPS}" rel="noopener" target="_blank">Xem đường đến xưởng trên Google Maps</a>.</div></div></section>
 {faq_html(faq)}{cta("Đến xem xưởng hoặc hẹn lịch đo", "Gọi trước để xưởng sắp người đón. Hoặc nhắn Zalo để đặt lịch đo tận nhà.")}'''
     return {"path": "/xuong-noi-that-hai-phong/", "title": "Xưởng nội thất Hải Phòng – Xưởng gỗ công nghiệp MDF cắt CNC | VND Home",
             "desc": "Xưởng sản xuất nội thất gỗ công nghiệp MDF tại Hải Phòng: máy CNC 4 đầu, bóc tách phần mềm, dán cạnh kín mép. Làm thẳng tại xưởng, giá sát chi phí. Gọi 0785 552 222.",
-            "body": body, "faq": faq, "img": "thiet-ke", "crumbs": [("Xưởng sản xuất", "/xuong-noi-that-hai-phong/")]}
+            "body": body, "faq": faq, "img": "xuong-cnc", "crumbs": [("Xưởng sản xuất", "/xuong-noi-that-hai-phong/")]}
 
 def quy_trinh():
     detail = [
