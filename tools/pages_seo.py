@@ -42,7 +42,7 @@ def ban_tho():
     return svc_page(path, "Bàn thờ gỗ MDF", "Bàn thờ Hải Phòng",
         "Bàn thờ treo tường, bàn thờ đứng, tủ thờ gỗ MDF tại Hải Phòng",
         "Đóng bàn thờ theo đúng kích thước gia chủ chọn: treo tường cho chung cư, bàn thờ đứng và tủ thờ có hộc kéo cho nhà phố. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng.",
-        "khach-4", "Phòng khách ấm với gỗ sáng màu", "Bàn thờ trang nghiêm, vừa khít vị trí", intro, pts, None, faq,
+        "tho-1", "Tủ thờ gỗ liền tường có ô thờ và đèn hắt", "Bàn thờ trang nghiêm, vừa khít vị trí", intro, pts, None, faq,
         "Bàn thờ gỗ MDF Hải Phòng – Bàn thờ treo tường, bàn thờ đứng, tủ thờ | VND Home",
         "Đóng bàn thờ gỗ MDF tại Hải Phòng: bàn thờ treo tường chung cư, bàn thờ đứng, tủ thờ có hộc kéo, đúng kích thước gia chủ chọn. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Đóng bàn thờ gỗ MDF theo yêu cầu", extra=extra, related=rel("pt", "kt", "cc", "np", "bg"))
@@ -70,7 +70,7 @@ def tron_goi():
     return svc_page(path, "Nội thất trọn gói", "Nội thất trọn gói Hải Phòng",
         "Làm nội thất trọn gói cả nhà tại Hải Phòng, thẳng từ xưởng MDF",
         "Một xưởng làm đủ đồ gỗ cho cả căn: tủ bếp, tủ áo, giường, bàn phấn, bàn thờ, vách tivi. Đo một lần, 3D miễn phí, báo giá bóc tách, lắp đặt trọn gói.",
-        "khach-1", "Phòng khách căn hộ với vách gỗ và tủ kệ thấp", "Cả nhà một xưởng, một bản 3D, một hợp đồng", intro, pts, MAT_TABLE, faq,
+        "khach-1", "Căn hộ có tủ gỗ kịch trần và vách lam gỗ ngăn phòng ngủ", "Cả nhà một xưởng, một bản 3D, một hợp đồng", intro, pts, MAT_TABLE, faq,
         "Nội thất trọn gói Hải Phòng – Full nội thất gỗ MDF cả nhà từ xưởng | VND Home",
         "Làm nội thất trọn gói cả nhà tại Hải Phòng: tủ bếp, tủ áo, giường, bàn phấn, bàn thờ, vách tivi gỗ MDF. Đo một lần, 3D miễn phí, báo giá bóc tách. Gọi 0785 552 222.",
         "Thiết kế, thi công nội thất trọn gói", extra=extra, related=rel("cc", "np", "tb", "ta", "bt", "sf", "bg"))
@@ -129,7 +129,7 @@ def sofa():
     return svc_page(path, "Sofa", "Sofa Hải Phòng",
         "Sofa đồng bộ phòng khách tại Hải Phòng, thiết kế cùng nội thất gỗ",
         "Nhận mọi mẫu sofa: văng, góc chữ L, chữ U, sofa giường, bọc nỉ hoặc da. Thiết kế cùng vách tivi, kệ, tủ trong một bản 3D, giao cùng đợt với đồ gỗ.",
-        "khach-3", "Phòng khách rộng với sofa xám", "Sofa ăn khớp với cả phòng khách", intro, pts, None, faq,
+        "khach-3", "Phòng khách sofa nỉ kem, vách tivi có kệ đèn LED", "Sofa ăn khớp với cả phòng khách", intro, pts, None, faq,
         "Sofa Hải Phòng – Sofa góc chữ L, sofa văng đồng bộ nội thất | VND Home",
         "Sofa đồng bộ phòng khách tại Hải Phòng: nhận mọi mẫu sofa văng, góc chữ L, chữ U, sofa giường, bọc nỉ hoặc da, thiết kế cùng nội thất gỗ trong bản 3D. Gọi 0785 552 222.",
         "Thiết kế sofa đồng bộ nội thất", extra=extra, related=rel("trg", "kt", "cc", "np"))

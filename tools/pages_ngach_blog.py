@@ -39,7 +39,7 @@ def bao_gia_tu_ao():
     return art("bao-gia-tu-quan-ao-go-mdf", "Báo giá tủ quần áo gỗ MDF 2026: giá đóng tủ theo m², ví dụ cụ thể | VND Home",
                "Báo giá tủ quần áo gỗ MDF 2026: tự tính giá đóng tủ trong 1 phút",
                "Giá đóng tủ quần áo gỗ MDF 2026 tại Hải Phòng: từ 1.750.000 đ/m² mặt đứng, ví dụ tủ 1,6 m, 2 m, 2,4 m, yếu tố làm giá thay đổi và cách không bị phát sinh.",
-               "tu-go", "Tủ quần áo hai cánh vân gỗ ấm", "Cách tính theo m² mặt đứng, ví dụ giá cho từng cỡ tủ và những dòng cần có trong báo giá để không bị phát sinh.", body, faq)
+               "tu-go", "Tủ quần áo gỗ kịch trần liền tường", "Cách tính theo m² mặt đứng, ví dụ giá cho từng cỡ tủ và những dòng cần có trong báo giá để không bị phát sinh.", body, faq)
 
 def bao_gia_giuong():
     body = f"""<h2 id="van-de">Giường rẻ thì ọp ẹp, giường đẹp thì không vừa phòng</h2>
@@ -61,7 +61,7 @@ def bao_gia_giuong():
     return art("bao-gia-giuong-ngu-go-mdf", "Báo giá giường ngủ gỗ MDF 2026: từ 4,5 triệu, chọn sao cho bền | VND Home",
                "Báo giá giường ngủ gỗ MDF 2026 và cách chọn giường không ọp ẹp",
                "Báo giá giường ngủ gỗ MDF 2026 tại Hải Phòng: từ 4.500.000 đ/chiếc giường 1m6 – 1m8, giá ngăn kéo, đầu giường bọc, cách chọn giường bền.",
-               "ngu-2", "Phòng ngủ với giường đầu bọc xám", "Giá giường 1m6 – 1m8, các tùy chọn làm thay đổi giá và cách chọn giường chắc chắn, hợp phòng.", body, faq)
+               "ngu-2", "Phòng ngủ master, đầu giường bọc nỉ", "Giá giường 1m6 – 1m8, các tùy chọn làm thay đổi giá và cách chọn giường chắc chắn, hợp phòng.", body, faq)
 
 def gia_ban_phan():
     body = f"""<h2 id="van-de">Mua bàn phấn rồi mới thấy chật và thiếu chỗ</h2>
@@ -80,7 +80,7 @@ def gia_ban_phan():
     return art("gia-ban-trang-diem-go-mdf", "Giá bàn trang điểm, bàn phấn gỗ MDF: tính theo gì, mẫu cho phòng nhỏ | VND Home",
                "Giá bàn trang điểm gỗ MDF tính theo gì? Giải pháp cho phòng nhỏ",
                "Giá bàn trang điểm, bàn phấn gỗ MDF đóng theo yêu cầu tại Hải Phòng: 5 yếu tố quyết định giá, kích thước chuẩn, mẫu bàn phấn liền tủ áo cho phòng nhỏ.",
-               "ngu-5", "Phòng ngủ sáng màu nội thất gỗ", "Năm yếu tố quyết định giá bàn phấn đóng theo yêu cầu, kích thước chuẩn và kiểu bàn liền tủ áo cho phòng nhỏ.", body, faq)
+               "ban-phan", "Bàn phấn gỗ gương tròn trong phòng ngủ", "Năm yếu tố quyết định giá bàn phấn đóng theo yêu cầu, kích thước chuẩn và kiểu bàn liền tủ áo cho phòng nhỏ.", body, faq)
 
 def xuong_gia_re():
     body = f"""<h2 id="van-de">"Giá rẻ" mà phải làm lại thì thành đắt</h2>
@@ -100,7 +100,7 @@ def xuong_gia_re():
     return art("xuong-noi-that-gia-re-hai-phong", "Xưởng nội thất giá rẻ Hải Phòng: rẻ thật và rẻ giả khác nhau thế nào | VND Home",
                "Xưởng nội thất giá rẻ Hải Phòng: rẻ thật đến từ đâu, rẻ giả nhận ra thế nào?",
                "Tìm xưởng nội thất giá rẻ tại Hải Phòng: giá rẻ thật đến từ mua tận xưởng, cắt CNC ít hao hụt; dấu hiệu báo giá rẻ giả; giá tham khảo 2026.",
-               "bep-1", "Bếp chữ L cánh xám bóng", "Giá rẻ thật đến từ mua thẳng tại xưởng và cắt CNC ít hao hụt. Đây là cách nhận ra báo giá rẻ giả trước khi đặt cọc.", body, faq)
+               "bep-1", "Bếp chữ I màu kem, tủ trên kịch trần", "Giá rẻ thật đến từ mua thẳng tại xưởng và cắt CNC ít hao hụt. Đây là cách nhận ra báo giá rẻ giả trước khi đặt cọc.", body, faq)
 
 # ---------------- nhóm MẪU ----------------
 def mau_tu_ao():
@@ -108,13 +108,13 @@ def mau_tu_ao():
 <p>Lướt mạng thấy mẫu nào cũng đẹp, nhưng đến khi đặt thì băn khoăn: mẫu này có hợp phòng nhà mình không, có đủ chỗ treo đồ không, màu này về nhà có bị tối không. Ảnh mẫu đẹp nhất cũng không cho biết tủ có vừa cái dầm trần nhà anh chị.</p>
 <h2 id="mau">6 mẫu tủ quần áo hiện đại dễ ứng dụng</h2>
 <h3>1. Tủ kịch trần cánh trơn, tay nắm âm</h3><p>Mặt tủ phẳng liền một khối, không lộ tay nắm. Hợp phòng nhỏ vì nhìn như một bức tường, không rối mắt.</p>
-{fig("tu-go", "Tủ quần áo vân gỗ ấm, ngăn kéo dưới")}
+{fig("tu-go", "Tủ quần áo gỗ kịch trần, ngăn tủ dưới")}
 <h3>2. Tủ cánh kính khung nhôm, đèn LED</h3><p>Phần trên cánh kính để trưng túi, áo vest; phần dưới cánh gỗ che đồ. Đèn LED cảm biến bật khi mở cánh.</p>
 <h3>3. Tủ cánh lùa cho phòng hẹp</h3><p>Không tốn lối mở cánh, hợp phòng có giường sát tủ. Xem <a href="/kien-thuc/tu-quan-ao-canh-lua-hay-canh-mo/">cánh lùa hay cánh mở</a>.</p>
 <h3>4. Tủ áo liền bàn trang điểm</h3><p>Hốc bàn phấn giữa hai khoang tủ, tiết kiệm diện tích cho phòng master chung cư.</p>
 <h3>5. Tủ góc chữ L</h3><p>Tận dụng góc phòng, chứa được gấp rưỡi tủ thẳng cùng chiều dài tường.</p>
 <h3>6. Tủ hai màu: trắng và vân gỗ</h3><p>Thân trắng cho phòng sáng, điểm xuyết cánh vân gỗ cho ấm. Kiểu phối màu an toàn, khó lỗi mốt.</p>
-{fig("ngu-3", "Phòng ngủ tông tối, tủ và đầu giường đồng bộ")}
+{fig("ngu-3", "Phòng master tủ áo kính khung gỗ đồng bộ đầu giường")}
 <h2 id="giai-phap">Cách chọn mẫu đúng cho phòng nhà mình</h2>
 <ul class="checks"><li>Phòng dưới 12 m²: cánh trơn, màu sáng, kịch trần, tay nắm âm</li><li>Hai vợ chồng: chia khoang riêng, mỗi người ít nhất 0,8 – 1 m treo đồ</li><li>Nhiều váy, áo dài: khoang treo dài cao 1,4 – 1,6 m</li><li>Không chọn mẫu qua ảnh: xem trên bản 3D đúng kích thước phòng</li></ul>
 <p>Giá tham khảo: tủ quần áo MDF từ 1.750.000 đ/m² mặt đứng. Xem <a href="/kien-thuc/bao-gia-tu-quan-ao-go-mdf/">cách tự tính giá tủ áo</a>.</p>
@@ -126,16 +126,16 @@ def mau_tu_ao():
     return art("mau-tu-quan-ao-dep-hien-dai", "Mẫu tủ quần áo đẹp, hiện đại 2026: 6 kiểu và cách chọn cho phòng nhà mình | VND Home",
                "6 mẫu tủ quần áo đẹp, hiện đại và cách chọn đúng cho phòng nhà mình",
                "Mẫu tủ quần áo đẹp, hiện đại 2026: tủ kịch trần, cánh kính, cánh lùa, liền bàn trang điểm, tủ góc chữ L. Cách chọn mẫu theo diện tích phòng và giá tham khảo.",
-               "tu-go", "Tủ quần áo vân gỗ ấm", "Sáu kiểu tủ áo dễ ứng dụng cho chung cư và nhà phố, kèm cách chọn mẫu theo diện tích phòng thay vì chọn theo ảnh.", body, faq)
+               "tu-go", "Tủ quần áo gỗ kịch trần liền tường", "Sáu kiểu tủ áo dễ ứng dụng cho chung cư và nhà phố, kèm cách chọn mẫu theo diện tích phòng thay vì chọn theo ảnh.", body, faq)
 
 def mau_master():
     body = f"""<h2 id="van-de">Phòng master rộng nhất nhà mà vẫn thấy bừa</h2>
 <p>Phòng ngủ master thường có giường to, tủ áo cho hai người, bàn trang điểm, có khi thêm góc làm việc. Đồ mua mỗi nơi một món, mỗi món một màu, nên phòng rộng mà vẫn rối. Vợ muốn bàn phấn, chồng muốn chỗ để laptop, ai cũng thiếu chỗ cất đồ.</p>
 <h2 id="mau">Mẫu phòng ngủ master gợi ý</h2>
 <h3>Master tông ấm: vân gỗ và vải bọc</h3><p>Vách đầu giường ốp gỗ kịch trần, giường đầu bọc nệm, đèn hắt vàng. Cảm giác như khách sạn.</p>
-{fig("ngu-3", "Phòng master tông tối, đầu giường bọc")}
+{fig("ngu-3", "Phòng master tủ áo kính, đầu giường bọc")}
 <h3>Master hiện đại tối giản: trắng, kem, xám</h3><p>Tủ áo cánh trơn kịch trần liền bàn trang điểm, giường thấp, ít chi tiết. Hợp căn hộ chung cư.</p>
-{fig("ngu-1", "Phòng ngủ có vách ốp tối màu")}
+{fig("ngu-1", "Phòng ngủ ốp gỗ, kệ tivi bo tròn, trần đèn hắt")}
 <h3>Master có góc làm việc</h3><p>Bàn làm việc nối dài từ bàn trang điểm hoặc đặt cạnh cửa sổ; giá sách treo phía trên.</p>
 <h2 id="giai-phap">Công thức một phòng master gọn và sang</h2>
 <ul class="checks"><li>Một vật liệu chủ đạo cho tủ, giường, vách: cả phòng liền mạch</li><li>Tủ áo kịch trần chia khoang riêng cho vợ và chồng</li><li>Bàn trang điểm liền tủ áo, gương đèn LED</li><li>Vách đầu giường làm điểm nhấn, chừa ổ cắm hai bên tab</li><li>Đèn hắt trần, đèn đầu giường riêng từng bên</li></ul>
@@ -148,19 +148,19 @@ def mau_master():
     return art("mau-phong-ngu-master-dep", "Mẫu phòng ngủ master đẹp: 3 phong cách và công thức bố trí | VND Home",
                "Mẫu phòng ngủ master đẹp: 3 phong cách và công thức để phòng gọn, sang",
                "Mẫu phòng ngủ master đẹp cho chung cư, nhà phố: tông ấm vân gỗ, hiện đại tối giản, có góc làm việc. Công thức bố trí tủ áo, giường, bàn trang điểm và gợi ý ngân sách.",
-               "ngu-3", "Phòng master tông tối", "Ba phong cách phòng master dễ làm bằng gỗ MDF và công thức bố trí để phòng rộng không bị bừa.", body, faq)
+               "ngu-3", "Phòng master tủ áo kính khung gỗ", "Ba phong cách phòng master dễ làm bằng gỗ MDF và công thức bố trí để phòng rộng không bị bừa.", body, faq)
 
 def mau_ngu_hien_dai():
     body = f"""<h2 id="van-de">"Hiện đại" mà làm xong lại thấy lạnh, trống</h2>
 <p>Nhiều người chọn phong cách hiện đại vì thấy gọn, nhưng làm xong phòng toàn màu trắng, thiếu điểm nhấn, nhìn như phòng khách sạn bình dân. Ngược lại, có phòng nhồi quá nhiều chi tiết lại thành rối.</p>
 <h2 id="dac-diem">Phòng ngủ hiện đại đẹp có gì?</h2>
 <ul><li><b>Đường nét thẳng, mặt phẳng</b>: cánh trơn, tay nắm âm hoặc nẹp nhôm mảnh.</li><li><b>Hai đến ba màu</b>: một màu nền sáng, một màu gỗ ấm, một màu nhấn (xám than, xanh rêu).</li><li><b>Ánh sáng nhiều lớp</b>: đèn trần, đèn hắt, đèn đầu giường.</li><li><b>Đồ ít mà đủ chỗ cất</b>: tủ kịch trần, giường ngăn kéo.</li></ul>
-{fig("ngu-4", "Phòng ngủ hiện đại tối giản có cây xanh")}
+{fig("ngu-4", "Phòng ngủ hiện đại, nội thất gỗ đồng bộ")}
 <h2 id="mau">Ba mẫu phòng ngủ hiện đại dễ làm</h2>
 <h3>Trắng – gỗ sồi</h3><p>Tủ trắng, giường và tab vân sồi. An toàn, sáng, hợp phòng nhỏ.</p>
 <h3>Xám – óc chó</h3><p>Cánh tủ xám nhạt, vách đầu giường vân óc chó, đèn hắt vàng. Sang hơn, hợp phòng master.</p>
 <h3>Kem – xanh rêu</h3><p>Nền kem, một mảng vách hoặc cánh tủ xanh rêu làm điểm nhấn. Trẻ trung.</p>
-{fig("ngu-2", "Phòng ngủ giường đầu bọc xám, tab gỗ sáng")}
+{fig("ngu-2", "Phòng ngủ master, đầu giường bọc nỉ, tủ kính dọc tường")}
 <h2 id="giai-phap">Để phòng hiện đại không bị lạnh</h2>
 <ul class="checks"><li>Luôn có ít nhất một vật liệu vân gỗ</li><li>Đèn ánh vàng ấm 3000K ở đầu giường</li><li>Vải: rèm, đầu giường bọc để mềm phòng</li><li>Xem màu trên bản 3D trước khi chốt</li></ul>
 <p>Xem thêm <a href="/kien-thuc/phong-cach-noi-that-hien-dai/">phong cách nội thất hiện đại</a> và <a href="/kien-thuc/noi-that-phong-ngu-nho-chung-cu/">phòng ngủ nhỏ chung cư</a>.</p>
@@ -172,14 +172,14 @@ def mau_ngu_hien_dai():
     return art("mau-phong-ngu-hien-dai", "Mẫu phòng ngủ hiện đại đẹp: 3 cách phối màu không bị lạnh | VND Home",
                "Mẫu phòng ngủ hiện đại đẹp: 3 cách phối màu để phòng gọn mà không lạnh",
                "Mẫu phòng ngủ hiện đại đẹp cho chung cư, nhà phố: đặc điểm phong cách hiện đại, 3 cách phối màu trắng – sồi, xám – óc chó, kem – xanh rêu, mẹo để phòng không bị lạnh.",
-               "ngu-4", "Phòng ngủ hiện đại tối giản", "Đặc điểm của phòng ngủ hiện đại đẹp, ba cách phối màu dễ làm bằng gỗ MDF và mẹo để phòng gọn mà vẫn ấm.", body, faq)
+               "ngu-4", "Phòng ngủ hiện đại, nội thất gỗ đồng bộ", "Đặc điểm của phòng ngủ hiện đại đẹp, ba cách phối màu dễ làm bằng gỗ MDF và mẹo để phòng gọn mà vẫn ấm.", body, faq)
 
 def mau_giuong():
     body = f"""<h2 id="van-de">Giường đẹp trên ảnh, về phòng lại vướng</h2>
 <p>Giường là món to nhất phòng ngủ. Chọn sai kích thước thì kẹt lối đi, không mở được cánh tủ; chọn đầu giường quá cao, quá cầu kỳ thì phòng nặng nề. Còn giường không có chỗ chứa đồ thì chăn màn trái mùa không biết để đâu.</p>
 <h2 id="mau">5 mẫu giường ngủ đẹp, dễ ứng dụng</h2>
 <h3>1. Giường đầu bọc nệm</h3><p>Tựa lưng êm, hợp người hay đọc sách trên giường. Màu xám, be dễ phối.</p>
-{fig("ngu-2", "Giường đầu bọc xám, tab đầu giường gỗ sáng")}
+{fig("ngu-2", "Giường gỗ đầu bọc nỉ, tab đầu giường liền vách")}
 <h3>2. Giường hộp có ngăn kéo</h3><p>Hai hoặc bốn ngăn kéo dưới gầm, cứu tinh cho phòng chung cư thiếu chỗ cất đồ.</p>
 <h3>3. Giường thấp kiểu Nhật</h3><p>Phản thấp, đầu giường mảnh. Phòng trông cao và thoáng hơn.</p>
 <h3>4. Giường liền vách ốp đầu giường kịch trần</h3><p>Vách gỗ chạy hết tường, tab đầu giường treo, đèn hắt. Kiểu khách sạn cho phòng master.</p>
@@ -198,7 +198,7 @@ def mau_giuong():
     return art("mau-giuong-ngu-dep", "Mẫu giường ngủ đẹp: 5 kiểu và cách chọn cỡ giường theo phòng | VND Home",
                "5 mẫu giường ngủ đẹp và cách chọn cỡ giường không vướng phòng",
                "Mẫu giường ngủ đẹp 2026: giường đầu bọc, giường hộp ngăn kéo, giường thấp kiểu Nhật, giường liền vách ốp, giường tầng. Bảng chọn cỡ giường theo diện tích phòng.",
-               "ngu-2", "Giường đầu bọc xám", "Năm kiểu giường dễ ứng dụng và bảng chọn cỡ giường theo diện tích phòng để không bị vướng lối đi.", body, faq)
+               "ngu-2", "Giường gỗ đầu bọc nỉ", "Năm kiểu giường dễ ứng dụng và bảng chọn cỡ giường theo diện tích phòng để không bị vướng lối đi.", body, faq)
 
 def mau_be_gai():
     body = f"""<h2 id="van-de">Phòng bé gái đẹp lúc 5 tuổi, đến 10 tuổi phải làm lại</h2>
@@ -207,7 +207,7 @@ def mau_be_gai():
 <ul class="checks"><li><b>Nội thất màu trung tính</b> (trắng, kem, gỗ sáng), màu hồng, tím, mint đưa vào rèm, chăn, giấy dán: dễ đổi khi bé lớn</li><li><b>Giường đơn 1m2</b> hoặc giường tầng nếu có hai bé; tránh kiểu dáng quá trẻ con</li><li><b>Bàn học dài liền giá sách</b>, đủ chỗ khi bé lên cấp hai</li><li><b>Tủ áo có thanh treo hạ thấp</b> để bé tự lấy đồ, sau nâng lên được</li><li><b>An toàn</b>: bo góc, ray giảm chấn chống kẹp tay, tủ bắt vít tường, ván đạt chuẩn phát thải thấp</li></ul>
 <h2 id="mau">Ba mẫu phòng ngủ bé gái</h2>
 <h3>Trắng – hồng phấn</h3><p>Nội thất trắng, đầu giường bọc hồng phấn có thể thay vỏ, đèn ngủ mềm.</p>
-{fig("ngu-5", "Phòng ngủ sáng màu nội thất gỗ")}
+{fig("be-1", "Góc học tập của bé với bàn uốn cong và tủ cửa vòm")}
 <h3>Gỗ sáng – xanh mint</h3><p>Ấm và tươi, hợp cả bé lớn. Mảng tường xanh mint sau giường.</p>
 <h3>Giường tầng cho hai chị em</h3><p>Tầng dưới kéo ra, có ngăn kéo; tận dụng diện tích cho bàn học đôi.</p>
 <h2 id="quy-trinh">Làm phòng cho bé với VND Home</h2>{QUY_TRINH}
@@ -218,17 +218,17 @@ def mau_be_gai():
     return art("mau-phong-ngu-be-gai", "Mẫu phòng ngủ bé gái đẹp, an toàn, dùng được nhiều năm | VND Home",
                "Mẫu phòng ngủ bé gái đẹp, an toàn và không phải làm lại khi con lớn",
                "Mẫu phòng ngủ bé gái: nguyên tắc chọn màu lớn cùng con, giường, bàn học, tủ áo an toàn, 3 mẫu phối màu trắng – hồng phấn, gỗ – mint, giường tầng hai chị em.",
-               "ngu-5", "Phòng ngủ sáng màu cho bé", "Nguyên tắc làm phòng bé gái vừa đẹp vừa an toàn, dùng được từ mẫu giáo đến cấp hai mà không phải làm lại.", body, faq)
+               "be-1", "Phòng bé có bàn học liền tường và giường bục", "Nguyên tắc làm phòng bé gái vừa đẹp vừa an toàn, dùng được từ mẫu giáo đến cấp hai mà không phải làm lại.", body, faq)
 
 def phong_cach_hien_dai():
     body = f"""<h2 id="van-de">Ai cũng nói "làm hiện đại", nhưng hiện đại là gì?</h2>
 <p>Đến khi làm việc với thợ, chủ nhà nói "làm hiện đại", thợ hiểu một kiểu, nhà thiết kế hiểu một kiểu. Kết quả là phòng khách hiện đại, phòng ngủ tân cổ điển, bếp lại kiểu khác. Không có ngôn ngữ chung thì rất khó ra một căn nhà đồng bộ.</p>
 <h2 id="dac-diem">5 đặc điểm nhận diện phong cách nội thất hiện đại</h2>
 <ol><li><b>Đường thẳng, mặt phẳng</b>: ít phào chỉ, ít hoa văn.</li><li><b>Màu trung tính làm nền</b>: trắng, kem, xám; thêm một màu gỗ và một màu nhấn.</li><li><b>Công năng trước</b>: tủ kịch trần, đồ âm tường, cất đồ kín.</li><li><b>Vật liệu công nghiệp</b>: gỗ MDF phủ Melamine, Laminate, Acrylic; kính, kim loại mảnh.</li><li><b>Ánh sáng</b>: đèn âm trần, đèn hắt, LED trong tủ.</li></ol>
-{fig("khach-5", "Phòng khách vách tivi đá trắng, tủ kệ âm tường")}
+{fig("khach-5", "Vách tivi đá vân trắng, lam gỗ hai bên")}
 <h2 id="bien-the">Các nhánh của phong cách hiện đại</h2>
 <ul><li><b>Tối giản (Minimalism)</b>: ít đồ nhất, màu trắng, mặt trơn.</li><li><b>Bắc Âu (Scandinavian)</b>: gỗ sáng, trắng, vải, cây xanh.</li><li><b>Japandi</b>: gỗ tự nhiên, đường nét mộc, màu đất.</li><li><b>Hiện đại sang trọng</b>: Acrylic bóng, vân đá, nẹp kim loại vàng.</li></ul>
-{fig("khach-2", "Phòng khách sáng, vật liệu gỗ")}
+{fig("khach-2", "Phòng khách liền phòng ăn, tủ kính có đèn")}
 <h2 id="giai-phap">Vì sao gỗ MDF hợp phong cách hiện đại?</h2>
 <p>MDF có bề mặt phẳng mịn, phủ được hàng trăm màu trơn và vân gỗ, cắt CNC cho cạnh thẳng tắp: đúng thứ phong cách hiện đại cần. Giá lại hợp lý hơn gỗ tự nhiên nhiều. Xem <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm là gì</a> và <a href="/kien-thuc/mau-phong-ngu-hien-dai/">mẫu phòng ngủ hiện đại</a>.</p>
 <h2 id="quy-trinh">Làm cả căn theo một phong cách</h2>{QUY_TRINH}
@@ -239,7 +239,7 @@ def phong_cach_hien_dai():
     return art("phong-cach-noi-that-hien-dai", "Phong cách nội thất hiện đại là gì? 5 đặc điểm và cách làm bằng gỗ MDF | VND Home",
                "Phong cách nội thất hiện đại: 5 đặc điểm nhận diện và cách làm đồng bộ cả căn",
                "Phong cách nội thất hiện đại là gì: 5 đặc điểm, các nhánh tối giản, Bắc Âu, Japandi, hiện đại sang trọng; vì sao gỗ MDF hợp phong cách hiện đại; cách làm đồng bộ cả căn.",
-               "khach-5", "Phòng khách hiện đại vách tivi", "Năm đặc điểm để nói cùng một ngôn ngữ với thợ, các nhánh phổ biến và cách làm cả căn nhà đồng bộ một phong cách.", body, faq)
+               "khach-5", "Phòng khách hiện đại với vách tivi đá và lam gỗ", "Năm đặc điểm để nói cùng một ngôn ngữ với thợ, các nhánh phổ biến và cách làm cả căn nhà đồng bộ một phong cách.", body, faq)
 
 # ---------------- B2B ----------------
 def kts_tim_xuong():

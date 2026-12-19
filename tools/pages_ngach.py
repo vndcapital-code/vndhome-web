@@ -28,7 +28,7 @@ def tu_giay():
            ("cube", "Đồng bộ phòng khách", "Cùng màu với kệ tivi, vách ốp.")]
     return svc_page("/tu-giay-hai-phong/", "Tủ giày", "Tủ giày Hải Phòng",
         "Tủ giày gỗ MDF đóng theo yêu cầu tại Hải Phòng", "Tủ giày âm tường, kịch trần, có ghế ngồi và gương, đo đúng hốc sảnh. Thiết kế 3D miễn phí, sản xuất tại xưởng Kiến Thụy.",
-        "ke-1", "Tủ treo vân gỗ sồi gọn gàng", "Gọn cửa nhà từ cái tủ đầu tiên", intro, pts, None, faq,
+        "ke-1", "Tủ giày và tủ âm tường lối vào, có ghế ngồi", "Gọn cửa nhà từ cái tủ đầu tiên", intro, pts, None, faq,
         "Tủ giày Hải Phòng – Đóng tủ giày gỗ MDF âm tường, kịch trần | VND Home",
         "Đóng tủ giày gỗ MDF tại Hải Phòng: âm tường, kịch trần, có ghế ngồi, gương, cánh nan thoáng khí. Đo tận nơi, 3D miễn phí, báo giá theo bóc tách. Gọi 0785 552 222.",
         "Đóng tủ giày gỗ MDF", related=rel("kt", "cc", "np", "ta", "bg"))
@@ -47,7 +47,7 @@ def ban_trang_diem():
            ("cube", "Đồng bộ phòng ngủ", "Cùng màu tủ áo, giường, đầu giường.")]
     return svc_page("/ban-trang-diem-hai-phong/", "Bàn trang điểm", "Bàn trang điểm Hải Phòng",
         "Bàn trang điểm, bàn phấn gỗ MDF tại Hải Phòng", "Bàn phấn liền tủ áo, treo tường hoặc đặt góc, gương đèn LED, ngăn kéo chia ô. Đo tận nơi, 3D miễn phí.",
-        "ngu-5", "Phòng ngủ sáng màu, nội thất gỗ", "Bàn phấn vừa phòng nhỏ, đủ chỗ cho đồ", intro, pts, None, faq,
+        "ban-phan", "Bàn trang điểm gỗ với gương tròn cạnh giường", "Bàn phấn vừa phòng nhỏ, đủ chỗ cho đồ", intro, pts, None, faq,
         "Bàn trang điểm Hải Phòng – Bàn phấn gỗ MDF liền tủ áo, gương đèn | VND Home",
         "Đóng bàn trang điểm, bàn phấn gỗ MDF tại Hải Phòng: liền tủ áo, treo tường, gương đèn LED, ngăn kéo chia ô. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Đóng bàn trang điểm gỗ MDF", related=rel("ta", "gn", "cc", "bg"))
@@ -64,7 +64,7 @@ def ban_lam_viec():
            ("doc", "Nhiều chỗ chứa", "Giá sách, ngăn kéo, hộc tủ theo nhu cầu.")]
     return svc_page("/ban-lam-viec-hai-phong/", "Bàn làm việc, bàn học", "Bàn làm việc Hải Phòng",
         "Bàn làm việc, bàn học gỗ MDF đóng theo góc phòng tại Hải Phòng", "Bàn liền giá sách, bàn chữ L, bàn học cho bé, đi dây gọn. Đo tận nơi, 3D miễn phí, sản xuất tại xưởng.",
-        "ban-1", "Kệ và bàn gỗ sáng màu gắn tường", "Góc làm việc gọn, đúng tầm người dùng", intro, pts, None, faq,
+        "ban-1", "Bàn làm việc gắn tường cạnh tủ áo trắng kịch trần", "Góc làm việc gọn, đúng tầm người dùng", intro, pts, None, faq,
         "Bàn làm việc, bàn học gỗ MDF Hải Phòng – Đóng theo góc phòng | VND Home",
         "Đóng bàn làm việc, bàn học gỗ MDF tại Hải Phòng: liền giá sách, bàn chữ L, bàn học cho bé, đi dây gọn. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Đóng bàn làm việc gỗ MDF", related=rel("vp", "ta", "btd", "cc"))
@@ -82,7 +82,7 @@ def phong_tho():
            ("leaf", "Vân gỗ ấm", "Melamine, Laminate vân gỗ trang nghiêm.")]
     return svc_page("/phong-tho-go-mdf-hai-phong/", "Phòng thờ, tủ thờ", "Phòng thờ Hải Phòng",
         "Kệ thờ, tủ thờ, phòng thờ gỗ MDF tại Hải Phòng", "Kệ thờ treo chung cư, tủ thờ có hộc kéo, vách ốp phòng thờ tầng tum. Làm theo kích thước thực tế, vân gỗ ấm, chắc chắn.",
-        "khach-4", "Phòng khách ấm với gỗ sáng màu", "Trang nghiêm mà vẫn gọn trong nhà hiện đại", intro, pts, None, faq,
+        "tho-1", "Tủ thờ gỗ hiện đại liền tường trong căn hộ", "Trang nghiêm mà vẫn gọn trong nhà hiện đại", intro, pts, None, faq,
         "Phòng thờ, kệ thờ, tủ thờ gỗ MDF Hải Phòng – Chung cư, nhà phố | VND Home",
         "Làm kệ thờ treo, tủ thờ, vách ốp phòng thờ gỗ MDF tại Hải Phòng cho chung cư và nhà phố. Đo tận nơi, 3D miễn phí, sản xuất tại xưởng. Gọi 0785 552 222.",
         "Làm kệ thờ, tủ thờ gỗ MDF", related=rel("bt", "np", "cc", "kt", "bg"))
@@ -99,7 +99,7 @@ def van_phong():
            ("cube", "3D theo màu thương hiệu", "Duyệt phối cảnh trước khi sản xuất.")]
     return svc_page("/noi-that-van-phong-hai-phong/", "Nội thất văn phòng", "Nội thất văn phòng Hải Phòng",
         "Nội thất văn phòng gỗ MDF tại Hải Phòng", "Bàn làm việc cụm, bàn giám đốc, tủ hồ sơ, quầy lễ tân theo mặt bằng. Báo giá bóc tách, có hóa đơn VAT, lắp ngoài giờ.",
-        "thiet-ke", "Bàn làm việc với bản vẽ kỹ thuật", "Văn phòng gọn, đồng bộ, đúng ngân sách", intro, pts, None, faq,
+        "vp-1", "Phòng làm việc vách kính, kệ gỗ đèn hắt", "Văn phòng gọn, đồng bộ, đúng ngân sách", intro, pts, None, faq,
         "Nội thất văn phòng Hải Phòng – Bàn, tủ hồ sơ, quầy lễ tân gỗ MDF | VND Home",
         "Làm nội thất văn phòng tại Hải Phòng: bàn làm việc cụm, bàn giám đốc, tủ hồ sơ, quầy lễ tân gỗ MDF. Báo giá bóc tách, hóa đơn VAT, lắp ngoài giờ. Gọi 0785 552 222.",
         "Thi công nội thất văn phòng", related=rel("blv", "kts", "np", "bg"))
@@ -118,7 +118,7 @@ def homestay():
            ("truck", "Đi Hạ Long theo tuyến", "Khoảng 1 giờ 15 phút từ xưởng.")]
     return svc_page("/noi-that-homestay-ha-long/", "Homestay, căn hộ cho thuê", "Nội thất homestay Hạ Long",
         "Nội thất homestay, căn hộ cho thuê tại Hạ Long và Hải Phòng", "Bền với khách thay liên tục, chịu hơi muối biển, chụp ảnh đẹp để đăng cho thuê. Nhiều căn cùng mẫu cắt CNC hàng loạt.",
-        "ngu-4", "Phòng ngủ tối giản nhiều cây xanh", "Vào khai thác nhanh, bền, dễ hồi vốn", intro, pts, MAT_TABLE, faq,
+        "ngu-4", "Phòng căn hộ dịch vụ: giường gỗ, sofa, kệ tivi đồng bộ", "Vào khai thác nhanh, bền, dễ hồi vốn", intro, pts, MAT_TABLE, faq,
         "Nội thất homestay Hạ Long, căn hộ cho thuê – Xưởng MDF Hải Phòng | VND Home",
         "Làm nội thất homestay, căn hộ cho thuê, condotel tại Hạ Long, Quảng Ninh và Hải Phòng: MDF chống ẩm, bề mặt chống trầy, nhiều căn cùng mẫu cắt CNC. Gọi 0785 552 222.",
         "Nội thất homestay và căn hộ cho thuê", related=rel("cc", "gn", "ta", "tb"))
@@ -166,7 +166,7 @@ def _hp_area(slug, name, h1, lead, img, alt, dist, local, faq, title, desc):
 def thuy_nguyen():
     return _hp_area("noi-that-thuy-nguyen", "Thủy Nguyên", "Nội thất Thủy Nguyên: tủ bếp, tủ áo, nội thất nhà phố và chung cư từ xưởng Hải Phòng",
       "VND Home đo tận nơi, dựng 3D miễn phí và lắp đặt nội thất gỗ MDF cho nhà phố, biệt thự, chung cư khu đô thị mới ở Thủy Nguyên.",
-      "nha-1", "Nhà phố hiện đại ốp gỗ mặt ngoài",
+      "nha-1", "Nhà phố với cầu thang ốp gỗ và bếp sau cửa lùa",
       "Từ xưởng ở Kiến Thụy đến trung tâm Thủy Nguyên khoảng 30 – 35 km, đi khoảng 50 phút qua các cầu vượt sông Cấm. Lịch đo và lắp xếp theo tuyến trong tuần.",
       """<p>Thủy Nguyên đang có nhiều khu đô thị, nhà phố liền kề và biệt thự mới bàn giao thô. Đây là lúc chủ nhà cần một xưởng đo một lần đủ, làm đồng bộ từ tầng 1 lên tầng tum.</p>
 <ul class="checks"><li>Nhà liền kề, biệt thự: tủ bếp, tủ giày, tủ áo, phòng thờ tầng tum</li><li>Chung cư: nội thất trọn gói theo căn</li><li>Nhà ở kết hợp kinh doanh: quầy, kệ trưng bày</li></ul>""",
@@ -179,7 +179,7 @@ def thuy_nguyen():
 def kien_an():
     return _hp_area("noi-that-kien-an", "Kiến An", "Nội thất Kiến An: đóng tủ bếp, tủ áo, nội thất nhà ống gần xưởng",
       "Kiến An chỉ cách xưởng VND Home ở Kiến Thụy một quãng ngắn: đo nhanh, lắp nhanh, bảo hành nhanh cho nhà ống và chung cư khu Kiến An.",
-      "khach-2", "Phòng khách sáng với sofa và tủ thấp",
+      "khach-2", "Phòng khách liền phòng ăn, tủ rượu kính có đèn",
       "Từ xưởng ở Kiến Hưng, Kiến Thụy đến trung tâm Kiến An khoảng 10 – 15 km, đi khoảng 20 – 25 phút.",
       """<p>Nhà ở Kiến An phần lớn là nhà ống nhiều tầng, ngang hẹp. Đồ cần chia module nhỏ để đưa lên cầu thang, tận dụng gầm cầu thang và hốc tường.</p>
 <ul class="checks"><li>Tủ bếp chữ I, chữ L cho nhà ống</li><li>Tủ giày, tủ gầm cầu thang</li><li>Tủ áo, giường, bàn học cho từng tầng</li></ul>""",
@@ -206,7 +206,7 @@ def kien_thuy():
 def an_duong():
     return _hp_area("noi-that-an-duong", "An Dương", "Nội thất An Dương: tủ bếp, tủ áo, nội thất chung cư và nhà phố",
       "VND Home làm nội thất gỗ MDF cho nhà phố, khu đô thị và chung cư ở An Dương: đo tận nơi, 3D miễn phí, sản xuất tại xưởng Hải Phòng.",
-      "khach-3", "Phòng khách rộng với sofa xám",
+      "khach-3", "Phòng khách sofa nỉ kem, vách tivi có kệ đèn LED",
       "Từ xưởng ở Kiến Thụy đến An Dương khoảng 20 – 25 km, đi khoảng 35 – 40 phút.",
       """<p>An Dương có nhiều khu đô thị mới và nhà ở cho công nhân, chuyên gia làm việc tại các khu công nghiệp. Nhiều chủ nhà làm căn hộ cho thuê cần nội thất bền, gọn, giá hợp lý.</p>
 <ul class="checks"><li>Nội thất chung cư, nhà phố khu đô thị mới</li><li>Căn hộ, phòng cho thuê nhiều phòng cùng mẫu</li><li>Tủ bếp, tủ áo, giường, kệ tivi</li></ul>

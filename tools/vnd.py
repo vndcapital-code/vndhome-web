@@ -82,7 +82,7 @@ FONTS = "".join([
 ])
 
 CSS = FONTS + """
-:root{--ink:#1b1915;--ink2:#26221d;--paper:#f6f1ea;--sand:#ece4d8;--line:#e3dace;--line-d:#3a342c;--mut:#675f55;--mut-d:#b5ab9d;--or:#e66a22;--or-t:#b14e17;--or-d:#a94815;--orb:#c2541a;--w:#fff;
+:root{--ink:#1b1915;--ink2:#26221d;--paper:#f6f1ea;--sand:#ece4d8;--line:#e3dace;--line-d:#3a342c;--mut:#675f55;--mut-d:#b5ab9d;--or:#e66a22;--or-t:#9a4313;--or-d:#a94815;--orb:#c2541a;--w:#fff;
 --serif:'Lora',Georgia,'Times New Roman',serif;--sans:'BVP',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--wrap:1180px;--sec:clamp(64px,8vw,112px);--r:6px}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}

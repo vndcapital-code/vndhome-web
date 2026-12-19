@@ -41,7 +41,7 @@ def mdf():
            ("MDF có bền bằng gỗ tự nhiên không?", "Ở điều kiện dùng trong nhà, MDF phủ bề mặt tốt và dán cạnh kín có độ bền cao, ít cong vênh, nứt nẻ hơn nhiều loại gỗ tự nhiên rẻ tiền.")]
     return art("go-mdf-chong-am-la-gi", "Gỗ MDF chống ẩm là gì? Phân biệt MDF thường, lõi xanh và bề mặt", "Gỗ MDF chống ẩm là gì, dùng ở đâu cho đúng?",
                "MDF chống ẩm lõi xanh khác MDF thường thế nào, các bề mặt Melamine, Laminate, Acrylic, vì sao dán cạnh quan trọng và chọn ván cho bếp, phòng ngủ.",
-               "ke-1", "Tủ treo vân gỗ sồi trong phòng tắm", "Hiểu đúng về MDF thường, MDF chống ẩm lõi xanh và các lớp bề mặt để chọn ván hợp từng vị trí trong nhà.", body, faq)
+               "ke-1", "Tủ gỗ âm tường lối vào có hốc đèn", "Hiểu đúng về MDF thường, MDF chống ẩm lõi xanh và các lớp bề mặt để chọn ván hợp từng vị trí trong nhà.", body, faq)
 
 def chi_phi():
     body = '''<h2 id="nguyen-tac">Chi phí được tính từ những gì?</h2>
@@ -65,7 +65,7 @@ def chi_phi():
            ("Thanh toán mấy đợt?", "Ba đợt: 50% khi ký hợp đồng, 40% khi giao hàng, 10% sau nghiệm thu.")]
     return art("chi-phi-noi-that-chung-cu-2-phong-ngu", "Chi phí nội thất chung cư 2 phòng ngủ: cách tính và ví dụ 2026 | VND Home", "Chi phí nội thất chung cư 2 phòng ngủ tính thế nào?",
                "Cách tự tính chi phí nội thất chung cư 2 phòng ngủ theo m² mặt đứng, mét dài, từng hạng mục, kèm ví dụ với giá tham khảo 2026 và cách tiết kiệm.",
-               "khach-2", "Phòng khách căn hộ có sofa da và cây xanh", "Cách tự ước tính theo từng hạng mục, kèm ví dụ cụ thể với giá tham khảo tại xưởng VND Home năm 2026.", body, faq)
+               "khach-2", "Phòng khách liền phòng ăn, tủ rượu kính có đèn", "Cách tự ước tính theo từng hạng mục, kèm ví dụ cụ thể với giá tham khảo tại xưởng VND Home năm 2026.", body, faq)
 
 def tu_bep_guide():
     body = '''<h2 id="kich-thuoc">Kích thước tủ bếp chuẩn</h2>
@@ -91,7 +91,7 @@ def tu_bep_guide():
            ("Có nên làm bếp đảo trong chung cư?", "Chỉ khi bếp rộng, lối đi quanh đảo còn tối thiểu khoảng 900 – 1.000 mm.")]
     return art("chon-tu-bep-chu-i-chu-l-chu-u", "Chọn tủ bếp chữ I, chữ L hay chữ U? Kích thước chuẩn cho căn hộ | VND Home", "Chọn tủ bếp chữ I, chữ L hay chữ U cho căn hộ?",
                "Kích thước tủ bếp chuẩn, tam giác làm việc, ưu nhược điểm tủ bếp chữ I, L, U, bếp đảo và những điều cần kiểm tra trước khi đóng tủ.",
-               "bep-1", "Bếp chữ L cánh xám bóng, mặt đá vân trắng", "Kích thước chuẩn, tam giác làm việc và cách chọn kiểu tủ bếp theo diện tích bếp.", body, faq)
+               "bep-1", "Bếp chữ I màu kem, tủ trên kịch trần", "Kích thước chuẩn, tam giác làm việc và cách chọn kiểu tủ bếp theo diện tích bếp.", body, faq)
 
 def kinh_nghiem():
     body = '''<h2 id="thoi-diem">Làm nội thất vào lúc nào?</h2>
@@ -110,7 +110,7 @@ def kinh_nghiem():
            ("Bao lâu thì vào ở được?", "Căn hộ 2 phòng ngủ dự kiến 7 – 15 ngày làm việc kể từ khi chốt thiết kế và đặt cọc.")]
     return art("kinh-nghiem-lam-noi-that-chung-cu", "Kinh nghiệm làm nội thất chung cư: chuẩn bị, đo đạc, nghiệm thu | VND Home", "Kinh nghiệm làm nội thất chung cư từ A đến Z",
                "Kinh nghiệm làm nội thất chung cư: khi nào nên đo, chuẩn bị gì, những gì phải đo, cách đọc 3D, báo giá và checklist nghiệm thu.",
-               "ngu-4", "Phòng ngủ căn hộ nhiều cây xanh", "Khi nào nên đo, chuẩn bị gì, đọc báo giá thế nào và nghiệm thu ra sao để không phải sửa đi sửa lại.", body, faq)
+               "ngu-4", "Phòng căn hộ với giường gỗ, sofa và kệ tivi đồng bộ", "Khi nào nên đo, chuẩn bị gì, đọc báo giá thế nào và nghiệm thu ra sao để không phải sửa đi sửa lại.", body, faq)
 
 def blog_hub():
     items = "".join(f'<a class="card" href="{p}">{pic(img, t, "(max-width: 560px) 100vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>' for p, t, d, img in ARTS)
@@ -122,7 +122,7 @@ def blog_hub():
 
 def lien_he():
     form_js = """<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,t='Yêu cầu tư vấn nội thất\\nHọ tên: '+f.ten.value+'\\nĐiện thoại: '+f.sdt.value+'\\nKhu vực: '+f.kv.value+'\\nHạng mục: '+f.hm.value+'\\nGhi chú: '+f.gc.value;var b=e.submitter&&e.submitter.value;if(b==='mail'){location.href='mailto:""" + EMAIL + """?subject='+encodeURIComponent('Yêu cầu tư vấn nội thất – '+f.ten.value)+'&body='+encodeURIComponent(t);return}(navigator.clipboard?navigator.clipboard.writeText(t):Promise.resolve()).finally(function(){document.getElementById('ok').hidden=false;window.open('""" + ZALO + """','_blank')})});</script>"""
-    body = f'''{page_hero([("Liên hệ", "/lien-he/")], "Liên hệ VND Home", "Liên hệ xưởng nội thất VND Home Hải Phòng", "Gọi hoặc nhắn Zalo để hẹn lịch đo và nhận thiết kế 3D miễn phí. Gửi kèm ảnh hiện trạng hoặc bản vẽ mặt bằng để được tư vấn nhanh hơn.", "khach-4", "Phòng khách sáng màu", btn=False)}
+    body = f'''{page_hero([("Liên hệ", "/lien-he/")], "Liên hệ VND Home", "Liên hệ xưởng nội thất VND Home Hải Phòng", "Gọi hoặc nhắn Zalo để hẹn lịch đo và nhận thiết kế 3D miễn phí. Gửi kèm ảnh hiện trạng hoặc bản vẽ mặt bằng để được tư vấn nhanh hơn.", "khach-4", "Phòng khách căn hộ với vách tivi ốp lam gỗ", btn=False)}
 <section class="sec"><div class="wrap grid2"><div><h2>Thông tin liên hệ</h2><div class="contact">
 <a href="tel:{TEL}">{ic("phone",24)}<span><b>Điện thoại, Zalo: {PHONE}</b>Tư vấn và đặt lịch đo</span></a>
 <a href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",24)}<span><b>Nhắn Zalo</b>Gửi ảnh hiện trạng, bản vẽ mặt bằng</span></a>
@@ -170,7 +170,7 @@ def tu_ao_guide():
            ("Tủ quần áo 2,4 m giá bao nhiêu?", "Tủ rộng 2,4 m cao 2,6 m (6,24 m² mặt đứng) theo giá tham khảo của VND Home từ khoảng 10,9 triệu đồng, chưa VAT.")]
     return art("tu-quan-ao-canh-lua-hay-canh-mo", "Tủ quần áo cánh lùa hay cánh mở? Kích thước chuẩn và cách tính giá | VND Home", "Tủ quần áo cánh lùa hay cánh mở, kích thước bao nhiêu?",
                "So sánh tủ quần áo cánh lùa và cánh mở, kích thước chuẩn từng khoang, có nên làm kịch trần và cách tính giá theo m² mặt đứng.",
-               "ngu-3", "Phòng ngủ tông xám với giường bọc nệm trắng", "So sánh hai kiểu cánh, kích thước chuẩn từng khoang và cách tự tính giá theo m² mặt đứng.", body, faq)
+               "ngu-3", "Phòng master có tủ áo kính khung gỗ, đèn LED", "So sánh hai kiểu cánh, kích thước chuẩn từng khoang và cách tự tính giá theo m² mặt đứng.", body, faq)
 
 def bep_gia():
     body = """<h2 id="tinh-theo-gi">Giá tủ bếp được tính theo gì?</h2>
@@ -187,7 +187,7 @@ def bep_gia():
            ("Bao lâu thì nhận được báo giá?", "Sau khi đo và chốt phương án 3D, báo giá bóc tách được gửi qua Zalo.")]
     return art("bao-gia-tu-bep-mdf", "Giá làm tủ bếp gỗ MDF 2026: báo giá tính theo gì, gồm những dòng nào? | VND Home", "Giá làm tủ bếp gỗ MDF: báo giá tính theo gì và gồm những dòng nào?",
                "Cách tính giá tủ bếp MDF theo bóc tách, các dòng cần có trong báo giá, yếu tố làm giá chênh và cách so sánh báo giá giữa các đơn vị.",
-               "bep-2", "Bếp trắng tân cổ điển với tay nắm da", "Hiểu từng dòng trong báo giá để so sánh đúng và không bị phát sinh.", body, faq)
+               "bep-2", "Bếp chữ L trắng có quầy bar và đèn hắt", "Hiểu từng dòng trong báo giá để so sánh đúng và không bị phát sinh.", body, faq)
 
 def phong_ngu_nho():
     body = """<h2 id="nguyen-tac">Nguyên tắc cho phòng ngủ nhỏ</h2>
@@ -203,7 +203,7 @@ def phong_ngu_nho():
            ("Có nên dùng giường có ngăn kéo?", "Nên, ngăn kéo dưới gầm thay được một tủ chứa chăn màn.")]
     return art("noi-that-phong-ngu-nho-chung-cu", "Nội thất phòng ngủ nhỏ chung cư: bố trí, màu sắc, đồ gỗ MDF | VND Home", "Làm nội thất phòng ngủ nhỏ chung cư cho rộng và gọn",
                "Cách bố trí nội thất phòng ngủ nhỏ chung cư 9 – 12 m²: tủ áo kịch trần, giường có ngăn kéo, màu sáng, làm đồng bộ bằng gỗ MDF.",
-               "ngu-5", "Phòng ngủ sáng màu với đầu giường bọc nệm", "Bố trí, màu sắc và đồ gỗ đóng theo kích thước để phòng ngủ 9 – 12 m² rộng và gọn hơn.", body, faq)
+               "ngu-5", "Phòng ngủ có tủ áo, kệ mở và bàn trang điểm liền đầu giường", "Bố trí, màu sắc và đồ gỗ đóng theo kích thước để phòng ngủ 9 – 12 m² rộng và gọn hơn.", body, faq)
 
 
 def mdf_mfc_plywood():
@@ -226,7 +226,7 @@ def mdf_mfc_plywood():
            ("Tủ bếp nên dùng MDF hay MFC?", "Nên dùng MDF chống ẩm lõi xanh cho tủ bếp dưới vì chịu ẩm và bắt vít tốt hơn.")]
     return art("so-sanh-mdf-mfc-plywood", "So sánh gỗ MDF, MFC và Plywood: loại nào cho tủ bếp, tủ áo? | VND Home", "So sánh gỗ MDF, MFC và Plywood: chọn loại nào?",
                "So sánh gỗ công nghiệp MDF, MFC và Plywood về cấu tạo, chịu ẩm, bắt vít, giá và nên dùng cho tủ bếp, tủ áo, tủ lavabo ở đâu.",
-               "ban-1", "Kệ và bàn gỗ sáng màu gắn tường", "Cấu tạo, độ bền, chịu ẩm, giá và vị trí nên dùng của ba loại ván phổ biến nhất.", body, faq)
+               "ban-1", "Bàn làm việc gắn tường cạnh tủ áo trắng kịch trần", "Cấu tạo, độ bền, chịu ẩm, giá và vị trí nên dùng của ba loại ván phổ biến nhất.", body, faq)
 
 def chon_xuong():
     body = """<h2 id="xuong-hay-cong-ty">Đặt xưởng hay công ty thiết kế?</h2>
@@ -259,7 +259,7 @@ def lavabo():
            ("Lô gia hay bị mưa hắt có làm tủ gỗ được không?", "Được nếu dùng MDF chống ẩm phủ Laminate, dán cạnh kín và có cánh che, nhưng nên hạn chế mưa hắt trực tiếp.")]
     return art("tu-lavabo-tu-may-giat-chong-am", "Tủ lavabo, tủ máy giặt gỗ MDF chống ẩm: làm sao cho bền? | VND Home", "Tủ lavabo, tủ máy giặt chống ẩm: làm sao cho bền?",
                "Cách làm tủ lavabo nhà tắm và tủ máy giặt lô gia bằng gỗ MDF chống ẩm cho bền: vật liệu, dán cạnh, chân tủ, khe hở máy giặt, kích thước tham khảo.",
-               "ke-1", "Tủ treo vân gỗ trong phòng tắm", "Vật liệu, chi tiết thi công và kích thước để tủ ở nơi ẩm nhất nhà dùng được lâu.", body, faq)
+               "tam-1", "Tủ lavabo gỗ treo tường trong phòng tắm", "Vật liệu, chi tiết thi công và kích thước để tủ ở nơi ẩm nhất nhà dùng được lâu.", body, faq)
 
 def noi_that_hp():
     body = """<h2 id="khi-hau">1. Khí hậu Hải Phòng: nồm ẩm và hơi muối</h2>
@@ -282,7 +282,7 @@ def noi_that_hp():
            ("Xưởng nội thất VND Home ở đâu tại Hải Phòng?", "Ở Kiến Hưng, Kiến Thụy, Hải Phòng, mở cửa 8:00 – 17:30. Gọi 0785 552 222 để hẹn.")]
     return art("lam-noi-that-o-hai-phong-can-biet", "Làm nội thất ở Hải Phòng: 7 điều cần biết (nồm ẩm, chung cư, chi phí) | VND Home", "Làm nội thất ở Hải Phòng: 7 điều cần biết trước khi đặt",
                "Kinh nghiệm làm nội thất ở Hải Phòng: khí hậu nồm ẩm ven biển, chọn ván chống ẩm, quy định thi công chung cư, nhà ống nhiều tầng, chi phí và chọn xưởng.",
-               "khach-1", "Phòng khách căn hộ có vách gỗ và tủ thấp", "Khí hậu nồm ẩm ven biển, quy định chung cư, nhà ống nhiều tầng: những điều riêng của Hải Phòng ảnh hưởng tới chất lượng và chi phí nội thất.", body, faq)
+               "khach-1", "Căn hộ có tủ gỗ kịch trần và vách lam gỗ ngăn phòng ngủ", "Khí hậu nồm ẩm ven biển, quy định chung cư, nhà ống nhiều tầng: những điều riêng của Hải Phòng ảnh hưởng tới chất lượng và chi phí nội thất.", body, faq)
 
 def xuong_vs_do_san():
     body = """<h2 id="so-sanh">So sánh nhanh</h2>
@@ -304,6 +304,6 @@ def xuong_vs_do_san():
            ("Xưởng có làm đồ rời như bàn, giường không?", "Có, VND Home làm giường, bàn làm việc, bàn trang điểm bằng MDF theo kích thước yêu cầu.")]
     return art("dat-xuong-hay-mua-do-noi-that-san", "Đặt xưởng nội thất hay mua đồ làm sẵn? So sánh chi phí, độ bền | VND Home", "Đặt xưởng nội thất hay mua đồ làm sẵn: chọn thế nào?",
                "So sánh đặt làm nội thất tại xưởng và mua đồ làm sẵn về kích thước, vật liệu, thời gian, giá; khi nào nên đặt xưởng ở Hải Phòng và cách kết hợp tiết kiệm.",
-               "khach-5", "Phòng khách với tủ kệ âm tường đóng theo kích thước", "Kích thước, vật liệu, thời gian và chi phí: khi nào nên đặt xưởng làm, khi nào mua sẵn là đủ.", body, faq)
+               "khach-5", "Vách tivi và kệ gỗ đóng theo kích thước", "Kích thước, vật liệu, thời gian và chi phí: khi nào nên đặt xưởng làm, khi nào mua sẵn là đủ.", body, faq)
 
 ARTICLES = [noi_that_hp, xuong_vs_do_san, mdf, chi_phi, tu_bep_guide, kinh_nghiem, tu_ao_guide, bep_gia, phong_ngu_nho, mdf_mfc_plywood, chon_xuong, lavabo]

@@ -28,7 +28,7 @@ def kich_thuoc_ban_tho():
     return art("kich-thuoc-ban-tho-treo-tuong", "Kích thước bàn thờ treo tường, bàn thờ đứng hay dùng và cách chọn | VND Home",
                "Kích thước bàn thờ treo tường và bàn thờ đứng: số đo hay dùng, cách chọn cho đúng vị trí",
                "Kích thước bàn thờ treo tường hay dùng 48 × 69 cm, 48 × 81 cm; bàn thờ đứng sâu 61 cm, rộng 107, 127, 153 cm. Cách chọn theo bức tường, đồ thờ và thước Lỗ Ban.",
-               "khach-4", "Phòng khách ấm với gỗ sáng màu", "Bảng số đo bàn thờ treo và bàn thờ đứng hay dùng, cách chọn theo bức tường, đồ thờ và chiều cao treo.", body, faq)
+               "tho-1", "Tủ thờ gỗ liền tường, ô thờ giữa có đèn hắt", "Bảng số đo bàn thờ treo và bàn thờ đứng hay dùng, cách chọn theo bức tường, đồ thờ và chiều cao treo.", body, faq)
 
 def mau_ban_tho_chung_cu():
     body = f"""<h2 id="van-de">Chung cư không có phòng thờ, đặt bàn thờ thế nào cho trang nghiêm?</h2>
@@ -52,7 +52,7 @@ def mau_ban_tho_chung_cu():
     return art("mau-ban-tho-chung-cu", "Mẫu bàn thờ chung cư đẹp: 5 kiểu bàn thờ treo tường, tủ thờ gỗ MDF | VND Home",
                "Mẫu bàn thờ chung cư đẹp: 5 kiểu vừa trang nghiêm vừa gọn",
                "5 mẫu bàn thờ chung cư: treo tường đơn giản, có hộc kéo, kèm vách ốp, tủ thờ đứng, bàn thờ hai tầng. Cách chọn màu, bề mặt và lưu ý khi đặt bàn thờ trong căn hộ.",
-               "khach-5", "Phòng khách với vách tivi đá trắng và hai tủ kệ âm tường", "Năm kiểu bàn thờ hay làm cho căn hộ chung cư, cách chọn màu và những lưu ý khi đặt.", body, faq)
+               "tho-1", "Tủ thờ chung cư làm liền mảng tủ gỗ", "Năm kiểu bàn thờ hay làm cho căn hộ chung cư, cách chọn màu và những lưu ý khi đặt.", body, faq)
 
 def mau_vach_tivi():
     body = f"""<h2 id="van-de">Bức tường tivi quyết định cả phòng khách</h2>
@@ -77,7 +77,7 @@ def mau_vach_tivi():
     return art("mau-vach-tivi-dep", "Mẫu vách tivi phòng khách đẹp: 6 kiểu vách tivi gỗ MDF | VND Home",
                "Mẫu vách tivi phòng khách đẹp: 6 kiểu làm bằng gỗ MDF và cách chọn",
                "6 mẫu vách tivi gỗ MDF: ốp phẳng vân gỗ, lam sóng, kết hợp tủ kịch trần, kệ trang trí, kệ treo, phối hai màu. Cách chọn theo phòng và chi tiết kỹ thuật cần chốt.",
-               "khach-1", "Phòng khách căn hộ với vách gỗ và tủ kệ thấp", "Sáu kiểu vách tivi hay làm, kiểu nào hợp phòng nào và những chi tiết cần chốt trước khi làm.", body, faq)
+               "khach-1", "Căn hộ có tủ gỗ kịch trần và vách lam gỗ ngăn phòng ngủ", "Sáu kiểu vách tivi hay làm, kiểu nào hợp phòng nào và những chi tiết cần chốt trước khi làm.", body, faq)
 
 def kich_thuoc_vach_tivi():
     body = f"""<h2 id="van-de">Vách tivi đẹp mà sai kích thước thì vẫn hỏng</h2>
@@ -106,7 +106,7 @@ def kich_thuoc_vach_tivi():
     return art("kich-thuoc-vach-tivi-ke-tivi", "Kích thước vách tivi, kệ tivi theo tivi 43, 55, 65, 75 inch | VND Home",
                "Kích thước vách tivi và kệ tivi theo cỡ tivi 43, 55, 65, 75 inch",
                "Bảng kích thước tivi 43, 55, 65, 75 inch và mảng vách tivi nên làm; chiều cao, chiều sâu kệ tivi; treo tivi cao bao nhiêu; khoảng cách từ sofa tới tivi.",
-               "khach-3", "Phòng khách rộng với sofa xám", "Bảng kích thước theo cỡ tivi, chiều cao kệ, độ cao treo tivi và khoảng cách ngồi xem.", body, faq)
+               "khach-3", "Phòng khách sofa nỉ kem, vách tivi có kệ đèn LED", "Bảng kích thước theo cỡ tivi, chiều cao kệ, độ cao treo tivi và khoảng cách ngồi xem.", body, faq)
 
 def tu_bep_acrylic_laminate():
     body = f"""<h2 id="van-de">Cùng là tủ bếp MDF, sao giá chênh nhau nhiều?</h2>
@@ -132,7 +132,7 @@ def tu_bep_acrylic_laminate():
     return art("tu-bep-acrylic-laminate-melamine", "Tủ bếp Acrylic, Laminate hay Melamine: so sánh và cách chọn | VND Home",
                "Tủ bếp Acrylic, Laminate hay Melamine: loại nào hợp bếp nhà mình?",
                "So sánh tủ bếp MDF phủ Acrylic, Laminate và Melamine: độ bền, chống trầy, chịu nhiệt, lau chùi, giá. Cách chọn theo ngân sách và thói quen nấu nướng.",
-               "bep-2", "Bếp trắng tân cổ điển với tay nắm da", "So sánh ba loại bề mặt tủ bếp phổ biến và cách chọn theo ngân sách, thói quen nấu.", body, faq)
+               "bep-2", "Bếp chữ L trắng có quầy bar và đèn hắt", "So sánh ba loại bề mặt tủ bếp phổ biến và cách chọn theo ngân sách, thói quen nấu.", body, faq)
 
 def mau_tu_bep_chung_cu():
     body = f"""<h2 id="van-de">Bếp chung cư nhỏ, làm sao vừa đẹp vừa đủ chỗ?</h2>
@@ -157,6 +157,6 @@ def mau_tu_bep_chung_cu():
     return art("mau-tu-bep-chung-cu-dep", "Mẫu tủ bếp chung cư đẹp: 6 kiểu tủ bếp gỗ MDF cho bếp nhỏ | VND Home",
                "Mẫu tủ bếp chung cư đẹp: 6 kiểu cho bếp nhỏ và kích thước cần nhớ",
                "6 mẫu tủ bếp chung cư: chữ I kịch trần, chữ L, chữ L kèm quầy bar, đảo nhỏ, hai màu, tay nắm âm. Kích thước cơ bản và vật liệu nên dùng cho bếp căn hộ.",
-               "bep-3", "Bếp chữ I trắng hiện đại có đảo bếp", "Sáu mẫu tủ bếp hay làm cho căn hộ, kiểu nào hợp bếp nào, kích thước và vật liệu nên dùng.", body, faq)
+               "bep-3", "Bếp và phòng ăn căn hộ, trần đèn hắt", "Sáu mẫu tủ bếp hay làm cho căn hộ, kiểu nào hợp bếp nào, kích thước và vật liệu nên dùng.", body, faq)
 
 ARTICLES = [kich_thuoc_ban_tho, mau_ban_tho_chung_cu, mau_vach_tivi, kich_thuoc_vach_tivi, tu_bep_acrylic_laminate, mau_tu_bep_chung_cu]

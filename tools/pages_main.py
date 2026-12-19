@@ -27,7 +27,7 @@ PRICES = [("Tủ quần áo", "1.750.000", "đ / m² mặt đứng", ["Thân MDF
           ("Kệ tivi", "1.250.000", "đ / mét dài", ["Kệ thấp có ngăn kéo", "Ray bi giảm chấn", "Phối màu theo phòng"], "/ke-tivi-vach-op-hai-phong/")]
 
 def price_html():
-    cards = "".join(f'<div><h3>{t}</h3><p class="mut small" style="margin:0">Giá từ</p><p class="v">{v}</p><p class="u">{u}</p><ul class="checks">{"".join(f"<li>{x}</li>" for x in L)}</ul><a class="more" href="{link}">Chi tiết {ic("arrow",16)}</a></div>' for t, v, u, L, link in PRICES)
+    cards = "".join(f'<div><h3>{t}</h3><p class="mut small" style="margin:0">Giá từ</p><p class="v">{v}</p><p class="u">{u}</p><ul class="checks">{"".join(f"<li>{x}</li>" for x in L)}</ul><a class="more" href="{link}">Chi tiết {t.lower()} {ic("arrow",16)}</a></div>' for t, v, u, L, link in PRICES)
     return f'<div class="price">{cards}</div><p class="small mut" style="margin-top:18px">Giá tham khảo năm 2026, chưa gồm VAT. Giá thực tế phụ thuộc kích thước, loại ván, bề mặt và phụ kiện; báo giá chi tiết gửi miễn phí sau khi đo.</p>'
 
 AREA_CARDS = [("/khu-vuc-phuc-vu/#hai-phong", "Hải Phòng", "Nội thành, Thủy Nguyên, An Dương, Kiến An, Kiến Thụy, Tiên Lãng, Vĩnh Bảo…"),
@@ -53,7 +53,7 @@ HOME_FAQ = [
 
 def home():
     hero_sizes = "100vw"
-    body = f'''<section class="hero">{pic("hero", "Bếp gỗ hiện đại với đảo bếp, phong cách nội thất VND Home thực hiện", hero_sizes, eager=True)}<div class="wrap">
+    body = f'''<section class="hero">{pic("hero", "Bếp gỗ sồi liền tường kịch trần với đảo bếp đá đen", hero_sizes, eager=True)}<div class="wrap">
 <p class="kick">Xưởng nội thất gỗ MDF · Hải Phòng</p>
 <h1>Xưởng nội thất Hải Phòng, may đo cho từng căn nhà</h1>
 <p class="lead">VND Home đo tận nơi, dựng 3D miễn phí, cắt ván bằng máy CNC tại xưởng và lắp đặt trọn gói nội thất chung cư, nhà phố: tủ bếp, tủ quần áo, giường, kệ tivi, vách ốp. Báo giá ghi rõ từng tấm ván trước khi làm.</p>
@@ -61,7 +61,7 @@ def home():
 <div class="facts"><div><b>CNC 4 đầu</b><span>Cắt, khoan tại xưởng</span></div><div><b>3D miễn phí</b><span>Đúng số đo căn nhà</span></div><div><b>Báo giá bóc tách</b><span>Từng tấm ván, phụ kiện</span></div><div><b>300 km</b><span>Quanh Hải Phòng</span></div></div>
 </div></section>
 
-<section class="sec"><div class="wrap grid2" style="align-items:center"><div class="rad" style="aspect-ratio:4/3">{pic("khach-1", "Phòng khách căn hộ với vách gỗ và tủ kệ thấp", "(max-width: 760px) 100vw, 560px")}</div>
+<section class="sec"><div class="wrap grid2" style="align-items:center"><div class="rad" style="aspect-ratio:4/3">{pic("khach-1", "Căn hộ có tủ gỗ kịch trần và vách lam gỗ ngăn phòng ngủ", "(max-width: 760px) 100vw, 560px")}</div>
 <div><p class="kick">Về VND Home</p><h2>Nội thất Hải Phòng làm thẳng từ xưởng, không qua trung gian</h2>
 <p class="lead">VND Home thiết kế, sản xuất và lắp đặt nội thất gỗ công nghiệp MDF cho căn hộ chung cư, nhà phố và văn phòng. Mọi hạng mục được bóc tách trên phần mềm, cắt bằng máy CNC ngay tại xưởng ở Hải Phòng, nên kích thước khít, ít hao hụt và giá sát với chi phí thật.</p>
 <ul class="checks"><li>Đo tận nơi, ghi đủ điện, nước, cột, dầm trước khi thiết kế</li><li>Bản 3D đúng số đo, chỉnh đến khi chủ nhà ưng ý</li><li>Báo giá ghi rõ loại ván, độ dày, bề mặt, phụ kiện từng hạng mục</li><li>MDF chống ẩm lõi xanh cho bếp và khu vực ẩm</li></ul>

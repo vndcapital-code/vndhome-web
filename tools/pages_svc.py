@@ -36,11 +36,11 @@ def chung_cu():
            ("truck", "Lắp gọn, ít ồn", "Hàng cắt sẵn tại xưởng, chở thẳng đến chân công trình.")]
     return svc_page("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư", "Nội thất chung cư Hải Phòng",
         "Nội thất chung cư trọn gói tại Hải Phòng", "Một hợp đồng cho cả căn hộ: đo tận nơi, thiết kế 3D miễn phí, sản xuất bằng máy CNC tại xưởng, lắp đặt đồng bộ và bảo hành 24 tháng.",
-        "bep-dao", "Bếp căn hộ với tủ cao vân gỗ và đảo bếp", "Một đầu mối cho cả căn hộ", intro, pts, MAT_TABLE, faq,
+        "bep-dao", "Bếp mở thông phòng khách, tủ gỗ sáng kịch trần", "Một đầu mối cho cả căn hộ", intro, pts, MAT_TABLE, faq,
         "Nội thất chung cư Hải Phòng trọn gói – Xưởng MDF VND Home | 3D miễn phí",
         "Thi công nội thất chung cư trọn gói tại Hải Phòng: tủ bếp, tủ áo, giường, kệ tivi bằng gỗ MDF. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp đặt nhanh, ít ồn. Gọi 0785 552 222.",
         "Thi công nội thất chung cư trọn gói",
-        gallery=[("khach-2", "Phòng khách ấm, vật liệu gỗ sáng"), ("ngu-4", "Phòng ngủ tối giản"), ("bep-3", "Bếp chữ I trắng hiện đại")],
+        gallery=[("khach-2", "Phòng khách liền phòng ăn, tủ kính có đèn"), ("ngu-4", "Phòng ngủ hiện đại nội thất gỗ"), ("bep-3", "Bếp và phòng ăn căn hộ, trần đèn hắt")],
         related=rel("tb", "ta", "kt", "gn", "np", "bg"))
 
 def nha_pho():
@@ -57,7 +57,7 @@ def nha_pho():
            ("doc", "Báo giá theo tầng", "Tách theo tầng, theo phòng để chủ nhà làm dần nếu cần.")]
     return svc_page("/noi-that-nha-pho-hai-phong/", "Nội thất nhà phố", "Nội thất nhà phố Hải Phòng",
         "Nội thất nhà phố, nhà ống tại Hải Phòng", "Đo từng tầng, thiết kế 3D theo đúng nhà, tận dụng gầm cầu thang và hốc tường. Sản xuất tại xưởng, chia module để lắp qua cầu thang hẹp.",
-        "nha-1", "Nhà phố hiện đại với ốp gỗ mặt ngoài", "Nội thất vừa khít nhà hẹp, nhiều tầng", intro, pts, MAT_TABLE, faq,
+        "nha-1", "Nhà phố với cầu thang ốp gỗ và bếp sau cửa lùa", "Nội thất vừa khít nhà hẹp, nhiều tầng", intro, pts, MAT_TABLE, faq,
         "Nội thất nhà phố Hải Phòng – Nhà ống, liền kề | Xưởng MDF VND Home",
         "Làm nội thất nhà phố, nhà ống, nhà liền kề tại Hải Phòng bằng gỗ MDF: tủ bếp, tủ giày, tủ gầm cầu thang, tủ áo, giường. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Thi công nội thất nhà phố", related=rel("cc", "tb", "ta", "kt", "bg"))
@@ -77,11 +77,11 @@ def tu_bep():
            ("clock", "Lắp 1 – 2 ngày", "Bếp căn hộ thông thường lắp xong trong 1 – 2 ngày.")]
     return svc_page("/tu-bep-hai-phong/", "Tủ bếp", "Tủ bếp Hải Phòng",
         "Tủ bếp MDF chống ẩm tại Hải Phòng", "Tủ bếp chữ I, L, U và bếp đảo, đo đúng từng centimet, dựng 3D trước khi sản xuất, cắt CNC tại xưởng.",
-        "bep-4", "Tủ bếp chữ U màu xám than, mặt đá trắng", "Bền với hơi ẩm, khít từng milimet", intro, pts, MAT_TABLE, faq,
+        "bep-4", "Tủ bếp gỗ óc chó tối màu, tủ cao liền trần", "Bền với hơi ẩm, khít từng milimet", intro, pts, MAT_TABLE, faq,
         "Tủ bếp Hải Phòng – Tủ bếp MDF chống ẩm đóng theo yêu cầu | VND Home",
         "Đóng tủ bếp MDF chống ẩm tại Hải Phòng: chữ I, L, U, bếp đảo. Đo tận nơi, 3D miễn phí, cắt CNC tại xưởng, lắp 1 – 2 ngày, bảo hành 24 tháng. Gọi 0785 552 222.",
         "Đóng tủ bếp MDF chống ẩm",
-        gallery=[("bep-1", "Bếp chữ L cánh xám bóng"), ("bep-2", "Bếp trắng tân cổ điển"), ("bep-3", "Bếp chữ I trắng, đảo bếp")],
+        gallery=[("bep-1", "Bếp chữ I màu kem, tủ trên kịch trần"), ("bep-2", "Bếp chữ L trắng có quầy bar"), ("bep-3", "Bếp và phòng ăn căn hộ")],
         related=rel("cc", "ta", "kt", "bg"))
 
 def tu_ao():
@@ -99,11 +99,11 @@ def tu_ao():
            ("cube", "Xem 3D trước", "Chọn màu cánh và cách chia khoang trên bản 3D.")]
     return svc_page("/tu-quan-ao-hai-phong/", "Tủ quần áo", "Tủ quần áo Hải Phòng",
         "Tủ quần áo gỗ MDF đóng theo yêu cầu tại Hải Phòng", "Tủ áo kịch trần, cánh mở hoặc cánh lùa, chia khoang theo đồ dùng. Giá tham khảo từ 1.750.000 đ/m² mặt đứng.",
-        "tu-go", "Tủ quần áo hai cánh vân gỗ ấm có ngăn kéo", "Đúng kích thước phòng, đúng thói quen dùng", intro, pts, MAT_TABLE, faq,
+        "tu-go", "Tủ quần áo gỗ kịch trần liền tường trong phòng ngủ", "Đúng kích thước phòng, đúng thói quen dùng", intro, pts, MAT_TABLE, faq,
         "Tủ quần áo Hải Phòng – Tủ áo MDF kịch trần giá xưởng | VND Home",
         "Đóng tủ quần áo gỗ MDF tại Hải Phòng: kịch trần, cánh mở, cánh lùa, chia khoang theo yêu cầu. Giá từ 1.750.000 đ/m² mặt đứng. 3D miễn phí. Gọi 0785 552 222.",
         "Đóng tủ quần áo gỗ MDF", offers=offer(1750000, "MTK", "m² mặt đứng"),
-        gallery=[("ngu-3", "Phòng ngủ tông tối, tủ và đầu giường bọc"), ("ngu-1", "Phòng ngủ vách ốp tối màu"), ("ke-1", "Tủ treo vân gỗ sồi")],
+        gallery=[("ngu-3", "Phòng master tủ áo kính khung gỗ"), ("ngu-1", "Phòng ngủ ốp gỗ, trần đèn hắt"), ("ke-1", "Tủ gỗ âm tường có hốc đèn")],
         related=rel("gn", "cc", "kt", "bg"))
 
 def giuong():
@@ -119,7 +119,7 @@ def giuong():
            ("doc", "Giá từ 4,5 triệu", "Giường 1m6 – 1m8, đầu giường ốp MDF.")]
     return svc_page("/giuong-ngu-hai-phong/", "Giường ngủ", "Giường ngủ Hải Phòng",
         "Giường ngủ gỗ MDF đóng theo yêu cầu tại Hải Phòng", "Giường 1m6 – 1m8, đầu giường ốp, ngăn kéo dưới gầm, đồng bộ với tủ áo. Giá tham khảo từ 4.500.000 đ/chiếc.",
-        "ngu-2", "Phòng ngủ với giường đầu bọc xám và tab gỗ sáng", "Chắc chắn, đồng bộ cả phòng ngủ", intro, pts, None, faq,
+        "ngu-2", "Phòng ngủ master, đầu giường bọc nỉ, tủ kính dọc tường", "Chắc chắn, đồng bộ cả phòng ngủ", intro, pts, None, faq,
         "Giường ngủ gỗ MDF Hải Phòng – Đóng giường theo yêu cầu | VND Home",
         "Đóng giường ngủ gỗ công nghiệp MDF tại Hải Phòng: giường 1m6 – 1m8, đầu giường ốp, ngăn kéo gầm. Giá từ 4.500.000 đ/chiếc. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Đóng giường ngủ gỗ MDF", offers=offer(4500000, "C62", "chiếc"), related=rel("ta", "cc", "kt", "bg"))
@@ -136,7 +136,7 @@ def ke_tivi():
            ("doc", "Giá từ 1,25 triệu/m dài", "Kệ thấp có ngăn kéo, ray giảm chấn.")]
     return svc_page("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp", "Kệ tivi, vách ốp Hải Phòng",
         "Kệ tivi và vách ốp gỗ MDF tại Hải Phòng", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ phòng khách, đi dây và đèn LED âm. Kệ tivi giá tham khảo từ 1.250.000 đ/mét dài.",
-        "khach-5", "Phòng khách với vách tivi đá trắng và hai tủ kệ âm tường", "Mảng tường làm nên phòng khách", intro, pts, None, faq,
+        "khach-5", "Vách tivi đá vân trắng, lam gỗ hai bên và vách CNC", "Mảng tường làm nên phòng khách", intro, pts, None, faq,
         "Kệ tivi, vách ốp tivi gỗ MDF Hải Phòng – Giá xưởng | VND Home",
         "Làm kệ tivi, vách ốp tivi, vách ốp tường gỗ MDF tại Hải Phòng. Kệ tivi từ 1.250.000 đ/mét dài, đi dây và đèn LED âm. Đo tận nơi, 3D miễn phí. Gọi 0785 552 222.",
         "Làm kệ tivi và vách ốp gỗ MDF", offers=offer(1250000, "LM", "mét dài"), related=rel("cc", "ta", "gn", "bg"))
@@ -152,7 +152,7 @@ def bang_gia():
                      ("ruler", "Kích thước, kiểu dáng", "Số cánh, số ngăn kéo, góc chữ L, chữ U, kịch trần."),
                      ("doc", "Hạng mục đặt ngoài", "Đá mặt bếp, kính, nhôm kính, đồ bọc da được đặt theo kích thước tủ."),
                      ("truck", "Vị trí công trình", "Tầng cao, thang máy, quãng đường vận chuyển ngoài Hải Phòng.")])
-    body = f'''{page_hero([("Bảng giá", "/bang-gia-noi-that/")], "Báo giá nội thất Hải Phòng", "Bảng giá nội thất gỗ MDF tại xưởng Hải Phòng 2026", "Giá tham khảo các hạng mục chính và cách tính. Báo giá chi tiết từng tấm ván, phụ kiện được gửi miễn phí sau khi đo thực tế.", "bep-3", "Bếp chữ I trắng có đảo bếp")}
+    body = f'''{page_hero([("Bảng giá", "/bang-gia-noi-that/")], "Báo giá nội thất Hải Phòng", "Bảng giá nội thất gỗ MDF tại xưởng Hải Phòng 2026", "Giá tham khảo các hạng mục chính và cách tính. Báo giá chi tiết từng tấm ván, phụ kiện được gửi miễn phí sau khi đo thực tế.", "bep-3", "Bếp và phòng ăn căn hộ, trần đèn hắt")}
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Giá tham khảo</p><h2>Giá theo hạng mục</h2><p class="lead">Áp dụng cho thân MDF chống ẩm hoặc MDF thường, bề mặt Melamine, phụ kiện giảm chấn tiêu chuẩn.</p></div>{price_html()}</div></section>
 <section class="sec paper"><div class="wrap"><div class="head"><p class="kick">Cách tính</p><h2>Cách tự ước tính chi phí</h2></div>
 <div class="tw"><table class="tbl"><thead><tr><th>Hạng mục</th><th>Đơn vị tính</th><th>Cách đo</th><th>Ví dụ</th></tr></thead><tbody>

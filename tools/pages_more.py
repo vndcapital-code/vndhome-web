@@ -33,7 +33,7 @@ def quy_trinh():
     faq = [("Có phải đặt cọc trước khi thiết kế không?", "Không. Đo và thiết kế 3D miễn phí; chỉ đặt cọc khi anh chị đồng ý với phương án và báo giá."),
            ("Chủ nhà theo dõi tiến độ thế nào?", "Lịch sản xuất và lắp đặt ghi trong hợp đồng; xưởng cập nhật qua Zalo theo từng mốc."),
            ("Nghiệm thu theo tiêu chí gì?", "Theo bản 3D và báo giá đã chốt: kích thước, màu, phụ kiện, độ khít cánh, ngăn kéo chạy êm, vệ sinh sạch.")]
-    body = f'''{page_hero([("Quy trình", "/quy-trinh/")], "Quy trình làm nội thất", "Quy trình làm nội thất 8 bước, biết trước chi phí", "Từ cuộc gọi đầu tiên đến ngày bàn giao: mỗi bước có số liệu và biên bản rõ ràng. Anh chị duyệt 3D và báo giá trước khi xưởng cắt tấm ván đầu tiên.", "khach-4", "Phòng khách sáng màu, nội thất tối giản")}
+    body = f'''{page_hero([("Quy trình", "/quy-trinh/")], "Quy trình làm nội thất", "Quy trình làm nội thất 8 bước, biết trước chi phí", "Từ cuộc gọi đầu tiên đến ngày bàn giao: mỗi bước có số liệu và biên bản rõ ràng. Anh chị duyệt 3D và báo giá trước khi xưởng cắt tấm ván đầu tiên.", "khach-4", "Phòng khách căn hộ với vách tivi ốp lam gỗ")}
 <section class="sec paper"><div class="wrap"><div class="head"><p class="kick">Tám bước</p><h2>Chi tiết từng bước</h2></div>{ol}</div></section>
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Cam kết</p><h2>Ba cam kết với chủ nhà</h2></div>{feats([("doc","Không phát sinh ẩn","Chi phí chỉ thay đổi khi chủ nhà đổi thiết kế, có báo giá bổ sung để duyệt."),("clock","Tiến độ theo ngày","Lịch sản xuất và lắp đặt chốt trong hợp đồng, cập nhật qua Zalo."),("shield","Bảo hành 24 tháng","Kết cấu và phụ kiện, trong điều kiện sử dụng bình thường.")])}</div></section>
 {faq_html(faq)}{cta()}'''
@@ -58,7 +58,7 @@ def khu_vuc():
            ("Ở tỉnh xa có được đo tận nơi không?", "Có. Lịch đo được ghép theo tuyến để giảm chi phí đi lại; ngày đo được hẹn trước với chủ nhà."),
            ("Chi phí vận chuyển đến tỉnh khác tính thế nào?", "Ghi thành dòng riêng trong báo giá trước khi ký hợp đồng, tùy quãng đường và khối lượng hàng."),
            ("Bảo hành ở tỉnh xa thế nào?", "Vẫn bảo hành 24 tháng như ở Hải Phòng. Lỗi phụ kiện thường được xử lý trong chuyến kỹ thuật gần nhất theo tuyến.")]
-    body = f'''{page_hero([("Khu vực phục vụ", "/khu-vuc-phuc-vu/")], "Khu vực phục vụ", "Làm nội thất trong bán kính 300 km quanh Hải Phòng", "Xưởng đặt tại Kiến Thụy, Hải Phòng. Đội đo, đội lắp và xe chở hàng đi theo tuyến tới Hải Dương, Quảng Ninh, Thái Bình, Hưng Yên, Hà Nội và các tỉnh lân cận.", "khach-3", "Phòng khách rộng với sofa xám và ô kính dài")}
+    body = f'''{page_hero([("Khu vực phục vụ", "/khu-vuc-phuc-vu/")], "Khu vực phục vụ", "Làm nội thất trong bán kính 300 km quanh Hải Phòng", "Xưởng đặt tại Kiến Thụy, Hải Phòng. Đội đo, đội lắp và xe chở hàng đi theo tuyến tới Hải Dương, Quảng Ninh, Thái Bình, Hưng Yên, Hà Nội và các tỉnh lân cận.", "khach-3", "Phòng khách sofa nỉ kem, vách tivi có kệ đèn LED")}
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Danh sách khu vực</p><h2>Tỉnh, thành VND Home nhận làm</h2><p class="lead">Tên tỉnh ghi theo địa giới hành chính mới từ năm 2025, kèm tên cũ để anh chị dễ tìm.</p></div><div class="areas">{blocks}</div></div></section>
 <section class="sec paper"><div class="wrap grid2"><div><p class="kick">Làm việc ở tỉnh xa</p><h2>Ở xa vẫn đo tận nơi, lắp đặt tận nhà</h2></div><div><ul class="checks"><li>Gửi ảnh hiện trạng hoặc bản vẽ qua Zalo để báo giá sơ bộ trước</li><li>Hẹn ngày đo theo tuyến, đo một lần đủ dữ liệu</li><li>Duyệt 3D và báo giá online qua Zalo, không cần lên xưởng</li><li>Sản xuất tại xưởng Hải Phòng, chở và lắp trong một chuyến</li><li>Chi phí vận chuyển ghi rõ trong báo giá</li></ul></div></div></section>
 {faq_html(faq)}{cta()}'''
@@ -85,7 +85,7 @@ def area_page(slug, name, h1, lead, img, alt, dist, local, why, faq, title, desc
 def hai_duong():
     return area_page("noi-that-hai-duong", "Hải Dương", "Nội thất Hải Dương: đóng tủ bếp, tủ áo, nội thất chung cư từ xưởng Hải Phòng",
       "Hải Dương cũ nay thuộc TP Hải Phòng. VND Home đo tận nơi, dựng 3D miễn phí và lắp đặt nội thất MDF tại Hải Dương, Chí Linh, Kinh Môn và các khu vực lân cận.",
-      "khach-2", "Phòng khách sáng với sofa da và tủ thấp",
+      "khach-2", "Phòng khách liền phòng ăn, tủ rượu kính có đèn",
       "Từ xưởng ở Kiến Thụy đến trung tâm Hải Dương cũ khoảng 60 – 70 km, đi khoảng 1 giờ 15 phút. Lịch đo và lắp đặt được xếp theo tuyến trong tuần.",
       """<p>Từ năm 2025, tỉnh Hải Dương được hợp nhất vào thành phố Hải Phòng. Với VND Home, Hải Dương là khu vực phục vụ thường xuyên như nội thành: cùng quy trình, cùng bảng giá, cùng chế độ bảo hành.</p>
 <p>Anh chị ở các khu đô thị, chung cư mới hay nhà phố tại Hải Dương có thể gửi ảnh hiện trạng qua Zalo để được tư vấn sơ bộ, rồi hẹn ngày thợ đến đo.</p>
@@ -100,7 +100,7 @@ def hai_duong():
 def quang_ninh():
     return area_page("noi-that-quang-ninh", "Quảng Ninh", "Nội thất Quảng Ninh: tủ bếp, tủ áo, chung cư Hạ Long từ xưởng Hải Phòng",
       "VND Home nhận làm nội thất gỗ MDF tại Hạ Long, Uông Bí, Quảng Yên, Đông Triều, Cẩm Phả. Khí hậu ven biển ẩm, nên chú trọng MDF chống ẩm và dán cạnh kín.",
-      "khach-1", "Phòng khách mở ra hiên với vách gỗ",
+      "khach-1", "Căn hộ có tủ gỗ kịch trần và vách lam gỗ",
       "Từ xưởng ở Kiến Thụy đến Hạ Long khoảng 75 – 85 km, đi khoảng 1 giờ 15 phút qua cao tốc; Uông Bí, Quảng Yên gần hơn. Vân Đồn, Móng Cái đi theo lịch tuyến.",
       """<p>Quảng Ninh có nhiều chung cư, căn hộ ven biển và nhà phố ở Hạ Long, Cẩm Phả. Không khí mặn và ẩm làm ván, phụ kiện kém chất lượng nhanh xuống cấp, nên khi làm nội thất ở đây VND Home ưu tiên:</p>
 <ul class="checks"><li>MDF chống ẩm lõi xanh cho tủ bếp, tủ lavabo và cả tủ áo sát tường ngoài</li><li>Dán cạnh kín bốn mặt, chân nhựa cách sàn</li><li>Bản lề, ray mạ chống gỉ</li></ul>
@@ -115,7 +115,7 @@ def quang_ninh():
 def thai_binh():
     return area_page("noi-that-thai-binh-hung-yen", "Thái Bình, Hưng Yên", "Nội thất Thái Bình, Hưng Yên: đặt thẳng từ xưởng MDF Hải Phòng",
       "Xưởng VND Home ở Kiến Thụy, Hải Phòng, cách Thái Bình cũ (nay thuộc tỉnh Hưng Yên) khoảng 1 giờ đi xe. Đo tận nơi, 3D miễn phí, lắp đặt tủ bếp, tủ áo, nội thất nhà phố và chung cư.",
-      "ngu-5", "Phòng ngủ với đầu giường bọc nệm và tủ đầu giường",
+      "ngu-5", "Phòng ngủ có tủ áo, kệ mở và bàn trang điểm liền đầu giường",
       "Từ xưởng ở Kiến Thụy qua cầu sang Thái Thụy, Quỳnh Phụ khoảng 40 – 50 km; đến trung tâm Thái Bình khoảng 60 – 70 km. Khu vực Hưng Yên cũ, Văn Lâm, Mỹ Hào khoảng 90 – 110 km.",
       """<p>Từ năm 2025, Thái Bình và Hưng Yên hợp nhất thành tỉnh Hưng Yên. Với VND Home, đây là khu vực gần: từ xưởng ở Kiến Thụy chỉ khoảng 1 giờ đi xe, nên đo, lắp và bảo hành đều nhanh.</p>
 <p>Nhà phố, nhà nhiều tầng ở Thái Bình, Hưng Yên thường cần tủ bếp, tủ áo, tủ giày, phòng thờ đơn giản và nội thất phòng ngủ cho từng tầng; VND Home làm theo đúng số đo từng tầng, chia module để đưa lên cầu thang hẹp.</p>
@@ -130,7 +130,7 @@ def thai_binh():
 def ha_noi():
     return area_page("noi-that-ha-noi", "Hà Nội", "Nội thất Hà Nội giá xưởng: đặt làm từ xưởng MDF Hải Phòng",
       "Chủ nhà ở Hà Nội có thể đặt nội thất trực tiếp từ xưởng VND Home ở Hải Phòng: đo tận nơi, duyệt 3D và báo giá qua Zalo, sản xuất bằng máy CNC và chở lên lắp trong một chuyến.",
-      "khach-4", "Phòng khách sáng màu với gương mây tre",
+      "khach-4", "Phòng khách căn hộ với vách tivi ốp lam gỗ",
       "Từ xưởng đến Hà Nội khoảng 110 – 120 km, đi khoảng 2 giờ theo cao tốc Hà Nội – Hải Phòng. Đo và lắp đặt đi theo lịch hẹn trước.",
       """<p>Ở Hà Nội có rất nhiều đơn vị nội thất, nhưng phần lớn nhận đơn rồi đặt xưởng gia công. Đặt thẳng tại xưởng giúp chủ nhà biết rõ ai sản xuất, dùng ván gì và trả đúng chi phí sản xuất, không qua nhiều lớp trung gian.</p>
 <p>Phù hợp nhất với Hà Nội là các đơn nội thất chung cư trọn gói hoặc nhiều hạng mục cùng lúc, để chuyến đo và chuyến lắp được dùng hiệu quả.</p>
