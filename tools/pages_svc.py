@@ -70,7 +70,7 @@ def tu_bep():
            ("Chiều cao tủ bếp dưới bao nhiêu là chuẩn?", "Mặt đá thường cao 810 – 860 mm tùy chiều cao người nấu chính; tủ dưới sâu khoảng 600 mm, tủ trên sâu 320 – 350 mm.")]
     intro = """<p>Bếp là nơi ẩm và nóng nhất trong nhà. VND Home dùng <strong>MDF chống ẩm lõi xanh</strong> cho toàn bộ tủ bếp dưới, dán cạnh kín bốn mặt và kê chân nhựa cách sàn để nước không ngấm lên ván.</p>
 <p>Mỗi bộ tủ bếp được đo theo đúng vị trí bếp từ, máy hút mùi, chậu rửa, ổ điện và đường nước, rồi bóc tách thành từng tấm ván và cắt bằng máy CNC. Lỗ bản lề được khoan sẵn nên tủ lắp khít, cánh đều.</p>
-<p>Trước khi ký hợp đồng anh chị nhận bản 3D và báo giá ghi rõ loại ván, độ dày, màu bề mặt, số bản lề, ray ngăn kéo, phụ kiện và đá mặt bếp. Xem thêm <a href="/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/">cách chọn tủ bếp chữ I, L, U</a> và <a href="/kien-thuc/bao-gia-tu-bep-mdf/">cách đọc báo giá tủ bếp MDF</a>.</p>"""
+<p>Trước khi ký hợp đồng anh chị nhận bản 3D và báo giá ghi rõ loại ván, độ dày, màu bề mặt, số bản lề, ray ngăn kéo, phụ kiện và đá mặt bếp. Xem thêm <a href="/kien-thuc/mau-tu-bep-chung-cu-dep/">mẫu tủ bếp chung cư</a>, <a href="/kien-thuc/tu-bep-acrylic-laminate-melamine/">tủ bếp Acrylic, Laminate hay Melamine</a>, <a href="/kien-thuc/chon-tu-bep-chu-i-chu-l-chu-u/">cách chọn tủ bếp chữ I, L, U</a> và <a href="/kien-thuc/bao-gia-tu-bep-mdf/">cách đọc báo giá tủ bếp MDF</a>.</p>"""
     pts = [("leaf", "Thân MDF chống ẩm", "Dùng cho toàn bộ tủ bếp dưới, khu chậu rửa có tấm lót."),
            ("shield", "Phụ kiện giảm chấn", "Bản lề và ray bi đóng êm, bền."),
            ("ruler", "Đo theo điện nước", "Chừa sẵn vị trí bếp, hút mùi, chậu, máy rửa bát."),
@@ -129,7 +129,8 @@ def ke_tivi():
            ("Vách ốp MDF có bị ẩm mốc không?", "Tường hay ẩm nên xử lý chống thấm trước và dùng MDF chống ẩm; vách được làm khung, cách tường để thoáng khí."),
            ("Có đi dây điện, đèn LED trong vách tivi không?", "Có. Khi đo, xưởng ghi vị trí ổ cắm, dây tín hiệu để khoét lỗ, chừa máng dây và đèn hắt.")]
     intro = """<p>Phòng khách đẹp hay không phụ thuộc nhiều vào mảng tường tivi. Một vách ốp đúng tỉ lệ, kệ tivi thấp cùng màu với tủ giày, tủ trang trí làm cả căn hộ gọn và sang hơn.</p>
-<p>VND Home làm kệ tivi, vách ốp tivi, vách ốp đầu giường, kệ trang trí bằng MDF phủ Melamine, Laminate hoặc lam sóng, đi dây điện và đèn LED âm ngay trong vách.</p>"""
+<p>VND Home làm kệ tivi, vách ốp tivi, vách ốp đầu giường, kệ trang trí bằng MDF phủ Melamine, Laminate hoặc lam sóng, đi dây điện và đèn LED âm ngay trong vách.</p>
+<p>Xem ý tưởng ở bài <a href="/kien-thuc/mau-vach-tivi-dep/">mẫu vách tivi đẹp</a>, <a href="/kien-thuc/kich-thuoc-vach-tivi-ke-tivi/">kích thước vách tivi theo cỡ tivi</a>. Muốn sofa cùng tông với vách? Xem <a href="/sofa-hai-phong/">sofa đồng bộ phòng khách</a>.</p>"""
     pts = [("ruler", "Đúng tỉ lệ tường", "Vách và kệ thiết kế theo kích thước tivi và sofa."),
            ("cnc", "Khoét lỗ chính xác", "Ổ cắm, dây tín hiệu, đèn LED cắt sẵn tại xưởng."),
            ("doc", "Giá từ 1,25 triệu/m dài", "Kệ thấp có ngăn kéo, ray giảm chấn.")]

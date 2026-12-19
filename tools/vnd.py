@@ -225,7 +225,7 @@ def header(path):
 
 FOOT_SVC = [("/noi-that-tron-goi-hai-phong/", "Nội thất trọn gói cả nhà"), ("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư trọn gói"), ("/noi-that-nha-pho-hai-phong/", "Nội thất nhà phố"),
             ("/tu-bep-hai-phong/", "Tủ bếp MDF"), ("/tu-quan-ao-hai-phong/", "Tủ quần áo"), ("/giuong-ngu-hai-phong/", "Giường ngủ"),
-            ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/tu-giay-hai-phong/", "Tủ giày"), ("/ban-trang-diem-hai-phong/", "Bàn trang điểm"),
+            ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/sofa-hai-phong/", "Sofa đồng bộ"), ("/tu-giay-hai-phong/", "Tủ giày"), ("/ban-trang-diem-hai-phong/", "Bàn trang điểm"),
             ("/ban-lam-viec-hai-phong/", "Bàn làm việc"), ("/ban-tho-go-mdf-hai-phong/", "Bàn thờ gỗ MDF"), ("/phong-tho-go-mdf-hai-phong/", "Phòng thờ, kệ thờ"), ("/noi-that-van-phong-hai-phong/", "Nội thất văn phòng"),
             ("/noi-that-homestay-ha-long/", "Homestay Hạ Long"), ("/bang-gia-noi-that/", "Bảng giá nội thất")]
 FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-kien-thuy/", "Nội thất Kiến Thụy"), ("/noi-that-kien-an/", "Nội thất Kiến An"),

@@ -8,6 +8,7 @@ REL_ALL.update({
  "bt": ("/ban-tho-go-mdf-hai-phong/", "Bàn thờ gỗ MDF", "Bàn thờ treo tường, bàn thờ đứng, tủ thờ"),
  "trg": ("/noi-that-tron-goi-hai-phong/", "Nội thất trọn gói cả nhà", "Một xưởng làm đủ đồ gỗ cho cả căn"),
  "nt": ("/gia-cong-noi-that-cho-nha-thau/", "Gia công cho nhà thầu", "Thầu phụ đồ gỗ theo hồ sơ công trình"),
+ "sf": ("/sofa-hai-phong/", "Sofa đồng bộ phòng khách", "Mọi mẫu sofa, thiết kế cùng nội thất cả nhà"),
 })
 
 def _table(kick, cap, head, rows, note="", cls=""):
@@ -27,7 +28,7 @@ def ban_tho():
     intro = """<p>Nhà chung cư, nhà ống ở Hải Phòng ít khi có phòng thờ riêng. Gia đình vẫn muốn bàn thờ trang nghiêm, chắc chắn, đúng kích thước mình chọn và có chỗ cất đồ lễ, mà bàn thờ bán sẵn thường không vừa vị trí, khác màu với đồ trong nhà.</p>
 <p>VND Home đóng <strong>bàn thờ gỗ MDF theo yêu cầu</strong>: bàn thờ treo tường cho chung cư, bàn thờ đứng và tủ thờ có hộc kéo, bàn thờ hai tầng, vách ốp sau bàn thờ, đèn hắt nhẹ và tấm chống nóng khu thắp hương. Cắt CNC tại xưởng Kiến Thụy nên kích thước đúng từng li.</p>
 <ul class="checks"><li>Bàn thờ treo tường chung cư</li><li>Bàn thờ đứng, tủ thờ có hộc kéo, cánh mở</li><li>Bàn thờ hai tầng (Phật và gia tiên)</li><li>Vách ốp sau bàn thờ, tấm chống nóng</li><li>Kệ thờ Thần Tài, ông Địa</li></ul>
-<p>Cần làm cả không gian thờ ở tầng tum nhà phố? Xem <a href="/phong-tho-go-mdf-hai-phong/">phòng thờ, tủ thờ gỗ MDF</a>.</p>"""
+<p>Xem thêm <a href="/kien-thuc/kich-thuoc-ban-tho-treo-tuong/">kích thước bàn thờ treo tường</a>, <a href="/kien-thuc/mau-ban-tho-chung-cu/">mẫu bàn thờ chung cư</a>. Cần làm cả không gian thờ ở tầng tum nhà phố? Xem <a href="/phong-tho-go-mdf-hai-phong/">phòng thờ, tủ thờ gỗ MDF</a>.</p>"""
     pts = [("ruler", "Đúng số đo gia chủ chọn", "Rộng, sâu, cao theo thước gia đình xem."),
            ("shield", "Treo chắc, đứng vững", "Ván dày, bát thép, vít nở vào tường gạch."),
            ("leaf", "Vân gỗ trang nghiêm", "Melamine, Laminate vân gỗ, cùng màu đồ nhà."),
@@ -55,7 +56,7 @@ def tron_goi():
            ("Thanh toán trọn gói thế nào?", "50% khi ký hợp đồng, 40% khi giao hàng, 10% sau nghiệm thu. Bảo hành 24 tháng kết cấu và phụ kiện.")]
     intro = """<p>Nhận nhà mới hay xây xong nhà, chủ nhà phải lo cùng lúc tủ bếp, tủ áo, giường, kệ tivi, bàn thờ... Đặt mỗi món một nơi thì lệch màu, lệch kích thước, nhiều đầu mối, hỏng một món không biết gọi ai.</p>
 <p>VND Home là <strong>xưởng sản xuất nhận làm full nội thất gỗ MDF cho cả căn nhà</strong>: đo một lần, dựng 3D cả nhà miễn phí, báo giá bóc tách từng hạng mục, cắt CNC tại xưởng Kiến Thụy rồi lắp đặt trọn gói. Chung cư, nhà ống, nhà liền kề, biệt thự, nhà cho thuê đều làm được.</p>
-<ul class="checks"><li>Phòng khách: kệ tivi, vách tivi, tủ giày, bàn thờ</li><li>Bếp: tủ bếp trên dưới, đảo bếp, tủ kho</li><li>Phòng ngủ: tủ áo kịch trần, giường, bàn phấn, bàn học</li><li>Nhà tắm, giặt: tủ lavabo, tủ máy giặt chống ẩm</li></ul>"""
+<ul class="checks"><li>Phòng khách: kệ tivi, vách tivi, tủ giày, bàn thờ, sofa đồng bộ</li><li>Bếp: tủ bếp trên dưới, đảo bếp, tủ kho</li><li>Phòng ngủ: tủ áo kịch trần, giường, bàn phấn, bàn học</li><li>Nhà tắm, giặt: tủ lavabo, tủ máy giặt chống ẩm</li></ul>"""
     pts = [("ruler", "Đo một lần cho cả nhà", "Một bản 3D, mọi món ăn khớp với nhau."),
            ("doc", "Báo giá bóc tách", "Từng hạng mục, từng tấm ván, biết trước chi phí."),
            ("cnc", "Làm thẳng từ xưởng", "Không qua trung gian, cắt CNC tại Kiến Thụy."),
@@ -72,7 +73,7 @@ def tron_goi():
         "khach-1", "Phòng khách căn hộ với vách gỗ và tủ kệ thấp", "Cả nhà một xưởng, một bản 3D, một hợp đồng", intro, pts, MAT_TABLE, faq,
         "Nội thất trọn gói Hải Phòng – Full nội thất gỗ MDF cả nhà từ xưởng | VND Home",
         "Làm nội thất trọn gói cả nhà tại Hải Phòng: tủ bếp, tủ áo, giường, bàn phấn, bàn thờ, vách tivi gỗ MDF. Đo một lần, 3D miễn phí, báo giá bóc tách. Gọi 0785 552 222.",
-        "Thiết kế, thi công nội thất trọn gói", extra=extra, related=rel("cc", "np", "tb", "ta", "bt", "bg"))
+        "Thiết kế, thi công nội thất trọn gói", extra=extra, related=rel("cc", "np", "tb", "ta", "bt", "sf", "bg"))
 
 def nha_thau():
     path = "/gia-cong-noi-that-cho-nha-thau/"
@@ -104,4 +105,33 @@ def nha_thau():
     return {"path": path, "title": "Xưởng gia công nội thất cho nhà thầu, công ty xây dựng Hải Phòng | VND Home",
             "desc": desc, "body": body, "faq": faq, "img": "thiet-ke", "crumbs": [("Gia công cho nhà thầu", path)], "schema": sch}
 
-ALL = [tron_goi, ban_tho, nha_thau]
+def sofa():
+    path = "/sofa-hai-phong/"
+    faq = [("VND Home có làm sofa không?", "Có. VND Home nhận sofa kèm gói nội thất: thiết kế sofa cùng lúc với vách tivi, kệ, tủ trong bản 3D cả nhà để đồng bộ màu và kích thước, sau đó sản xuất cùng xưởng sofa đối tác. Anh chị làm việc với một đầu mối từ thiết kế đến lắp đặt."),
+           ("Nhận những mẫu sofa nào?", "Nhận mọi mẫu: sofa văng, sofa góc chữ L, sofa chữ U, sofa đơn, sofa giường, sofa khung gỗ, bọc nỉ, vải, da hoặc da công nghiệp, theo kích thước phòng khách."),
+           ("Có nhận đóng riêng một bộ sofa không?", "Sofa được nhận kèm gói nội thất (phòng khách hoặc cả nhà) để thiết kế đồng bộ, liền mạch với đồ gỗ. Gọi 0785 552 222 để được tư vấn trường hợp cụ thể."),
+           ("Giá sofa tính thế nào?", "Báo giá theo mẫu, kích thước, chất liệu khung và vải hoặc da bọc, ghi thành dòng riêng trong báo giá gói nội thất sau khi chốt thiết kế."),
+           ("Sofa góc chữ L cho chung cư nên dài bao nhiêu?", "Tùy chiều dài bức tường và khoảng cách tới kệ tivi; nên chừa lối đi phía trước sofa khoảng 60 – 90 cm. Xưởng đo phòng rồi dựng 3D để chọn kích thước vừa.")]
+    intro = """<p>Phòng khách đẹp hay không phụ thuộc nhiều vào chiếc sofa. Mua sofa sẵn ở cửa hàng thường lệch màu với vách tivi, kệ, tủ giày; to quá thì chật lối đi, nhỏ quá thì trống phòng.</p>
+<p>VND Home <strong>thiết kế sofa cùng lúc với nội thất gỗ cả nhà</strong>: sofa nằm trong bản 3D phòng khách, cùng tông màu với vách tivi, kệ tivi, tủ, đúng kích thước bức tường. Chốt thiết kế xong, sofa được sản xuất cùng xưởng sofa đối tác, giao và lắp cùng đợt với đồ gỗ.</p>
+<ul class="checks"><li>Sofa văng, sofa góc chữ L, sofa chữ U</li><li>Sofa giường cho căn hộ nhỏ, phòng cho thuê</li><li>Sofa khung gỗ, bọc nỉ, vải, da</li><li>Mọi mẫu, theo kích thước phòng khách</li></ul>
+<p>Sofa nhận kèm gói nội thất. Xem <a href="/noi-that-tron-goi-hai-phong/">nội thất trọn gói cả nhà</a> và <a href="/ke-tivi-vach-op-hai-phong/">kệ tivi, vách ốp</a>.</p>"""
+    pts = [("cube", "Đồng bộ trong bản 3D", "Sofa, vách tivi, kệ cùng một phương án."),
+           ("ruler", "Đúng kích thước phòng", "Đo tường, lối đi rồi mới chọn cỡ sofa."),
+           ("doc", "Một báo giá, một đầu mối", "Sofa là một dòng trong báo giá gói nội thất."),
+           ("truck", "Giao cùng đợt", "Lắp đồ gỗ và đặt sofa trong cùng lịch.")]
+    rows = [["Sofa văng (thẳng)", "Phòng khách hẹp, căn studio", "Dài theo bức tường, thường 1,8 – 2,4 m"],
+            ["Sofa góc chữ L", "Chung cư 2 – 3 phòng ngủ, phòng khách có góc", "Theo hai cạnh tường, chừa lối đi phía trước"],
+            ["Sofa chữ U", "Phòng khách rộng, nhà phố, biệt thự", "Cần phòng rộng, nhiều chỗ ngồi"],
+            ["Sofa giường", "Căn hộ nhỏ, phòng cho thuê, phòng làm việc", "Mở ra thành giường khi có khách"]]
+    extra = _table("Các kiểu sofa", "Kiểu sofa và phòng hợp với từng kiểu", ["Kiểu", "Hợp với", "Kích thước"], rows,
+                   '<p class="small mut" style="margin-top:14px">Kích thước để tham khảo; cỡ chính xác chốt theo bản 3D phòng khách nhà anh chị.</p>')
+    return svc_page(path, "Sofa", "Sofa Hải Phòng",
+        "Sofa đồng bộ phòng khách tại Hải Phòng, thiết kế cùng nội thất gỗ",
+        "Nhận mọi mẫu sofa: văng, góc chữ L, chữ U, sofa giường, bọc nỉ hoặc da. Thiết kế cùng vách tivi, kệ, tủ trong một bản 3D, giao cùng đợt với đồ gỗ.",
+        "khach-3", "Phòng khách rộng với sofa xám", "Sofa ăn khớp với cả phòng khách", intro, pts, None, faq,
+        "Sofa Hải Phòng – Sofa góc chữ L, sofa văng đồng bộ nội thất | VND Home",
+        "Sofa đồng bộ phòng khách tại Hải Phòng: nhận mọi mẫu sofa văng, góc chữ L, chữ U, sofa giường, bọc nỉ hoặc da, thiết kế cùng nội thất gỗ trong bản 3D. Gọi 0785 552 222.",
+        "Thiết kế sofa đồng bộ nội thất", extra=extra, related=rel("trg", "kt", "cc", "np"))
+
+ALL = [tron_goi, ban_tho, nha_thau, sofa]
