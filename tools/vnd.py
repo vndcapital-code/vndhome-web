@@ -257,7 +257,7 @@ def biz():
         "@type": "HomeAndConstructionBusiness", "@id": ORG_ID, "name": BIZ_NAME,
         "alternateName": ["VND Home", "Nội thất VND Home", "Xưởng nội thất VND Home", "VND Home – Xưởng nội thất Hải Phòng"],
         "legalName": LEGAL, "taxID": MST, "url": DOMAIN + "/", "telephone": TEL_INTL, "email": EMAIL,
-        "logo": DOMAIN + "/img/icon-512.png", "image": [DOMAIN + "/img/og.jpg", DOMAIN + "/img/hero-1200.webp"],
+        "logo": DOMAIN + "/img/icon-512.png", "image": [DOMAIN + "/img/og.jpg", DOMAIN + "/img/xuong-mat-tien-1200.webp", DOMAIN + "/img/xuong-cnc-1200.webp", DOMAIN + "/img/hero-1200.webp"],
         "description": "Xưởng sản xuất và thi công nội thất gỗ công nghiệp MDF tại Hải Phòng: tủ bếp, tủ quần áo, giường, kệ tivi, vách ốp, nội thất chung cư và nhà phố trọn gói. Đo tận nơi, thiết kế 3D miễn phí, cắt CNC tại xưởng, phục vụ bán kính 300 km.",
         "address": {"@type": "PostalAddress", "streetAddress": "Kiến Hưng, Kiến Thụy", "addressLocality": "Hải Phòng", "addressRegion": "Hải Phòng", "postalCode": POSTAL, "addressCountry": "VN"},
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:00", "closes": "17:30"}],
