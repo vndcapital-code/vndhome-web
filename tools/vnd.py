@@ -16,7 +16,7 @@ LEGAL_ADDR = "Thôn Đồng Cống, xã Tiên Lãng, TP Hải Phòng"  # trụ s
 BIZ_NAME = "VND Home - Xưởng Nội Thất Gỗ MDF"
 LEGAL = "Công ty TNHH VND Capital"
 MST = "0202358493"
-TODAY = "2026-12-16"
+TODAY = "2026-12-19"
 FB = "https://www.facebook.com/vndnoithat"
 TIKTOK = "https://www.tiktok.com/@vndnoithat"
 # Dán link Google Maps của xưởng vào đây khi có (ví dụ https://maps.app.goo.gl/...), web sẽ tự hiện nút "Chỉ đường"
@@ -223,15 +223,15 @@ def header(path):
 <details class="mnav"><summary aria-label="Mở menu"><span></span></summary><nav class="panel" aria-label="Menu điện thoại">{mlinks}</nav></details>
 </div></header>'''
 
-FOOT_SVC = [("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư trọn gói"), ("/noi-that-nha-pho-hai-phong/", "Nội thất nhà phố"),
+FOOT_SVC = [("/noi-that-tron-goi-hai-phong/", "Nội thất trọn gói cả nhà"), ("/noi-that-chung-cu-hai-phong/", "Nội thất chung cư trọn gói"), ("/noi-that-nha-pho-hai-phong/", "Nội thất nhà phố"),
             ("/tu-bep-hai-phong/", "Tủ bếp MDF"), ("/tu-quan-ao-hai-phong/", "Tủ quần áo"), ("/giuong-ngu-hai-phong/", "Giường ngủ"),
             ("/ke-tivi-vach-op-hai-phong/", "Kệ tivi, vách ốp"), ("/tu-giay-hai-phong/", "Tủ giày"), ("/ban-trang-diem-hai-phong/", "Bàn trang điểm"),
-            ("/ban-lam-viec-hai-phong/", "Bàn làm việc"), ("/phong-tho-go-mdf-hai-phong/", "Kệ thờ, tủ thờ"), ("/noi-that-van-phong-hai-phong/", "Nội thất văn phòng"),
+            ("/ban-lam-viec-hai-phong/", "Bàn làm việc"), ("/ban-tho-go-mdf-hai-phong/", "Bàn thờ gỗ MDF"), ("/phong-tho-go-mdf-hai-phong/", "Phòng thờ, kệ thờ"), ("/noi-that-van-phong-hai-phong/", "Nội thất văn phòng"),
             ("/noi-that-homestay-ha-long/", "Homestay Hạ Long"), ("/bang-gia-noi-that/", "Bảng giá nội thất")]
 FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-kien-thuy/", "Nội thất Kiến Thụy"), ("/noi-that-kien-an/", "Nội thất Kiến An"),
              ("/noi-that-an-duong/", "Nội thất An Dương"), ("/noi-that-thuy-nguyen/", "Nội thất Thủy Nguyên"), ("/noi-that-hai-duong/", "Nội thất Hải Dương"), ("/noi-that-quang-ninh/", "Nội thất Quảng Ninh"),
              ("/noi-that-ha-noi/", "Nội thất Hà Nội"), ("/noi-that-thai-binh-hung-yen/", "Nội thất Thái Bình, Hưng Yên")]
-FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/hop-tac-kien-truc-su/", "Hợp tác kiến trúc sư"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
+FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/hop-tac-kien-truc-su/", "Hợp tác kiến trúc sư"), ("/gia-cong-noi-that-cho-nha-thau/", "Gia công cho nhà thầu"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
 
 def footer():
     col = lambda t, L: f'<div><h2>{t}</h2>' + "".join(f'<a href="{u}">{x}</a>' for u, x in L) + "</div>"
@@ -269,7 +269,7 @@ def biz():
         **({"hasMap": MAPS} if MAPS else {}),
         "parentOrganization": {"@type": "Organization", "name": LEGAL, "legalName": LEGAL, "taxID": MST, "address": LEGAL_ADDR + ", Việt Nam"},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Dịch vụ nội thất", "itemListElement": [
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": DOMAIN + u}} for u, n in FOOT_SVC[:6]]},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": DOMAIN + u}} for u, n in FOOT_SVC[:12]]},
     }
 
 def ld(page):

@@ -75,7 +75,8 @@ def phong_tho():
            ("Giá tủ thờ, kệ thờ gỗ MDF?", "Báo giá theo bóc tách sau khi đo: kích thước, số tầng, hộc tủ, đèn, vách ốp sau lưng. Gửi ảnh vị trí và kích thước qua Zalo để được báo giá sơ bộ.")]
     intro = """<p>Nhà chung cư, nhà ống ở Hải Phòng thường không đủ chỗ cho một phòng thờ riêng như nhà đất, nhưng gia đình vẫn muốn ban thờ trang nghiêm, sạch sẽ, có chỗ cất đồ lễ.</p>
 <p>VND Home làm <strong>kệ thờ treo, tủ thờ, vách ốp phòng thờ bằng gỗ MDF vân gỗ</strong> theo đúng kích thước vị trí đặt: có hộc kéo cất đồ lễ, đèn hắt nhẹ, tấm chống nóng khu thắp hương.</p>
-<ul class="checks"><li>Kệ thờ treo tường cho chung cư</li><li>Tủ thờ có hộc kéo, cánh mở</li><li>Vách ốp phòng thờ tầng tum nhà phố</li><li>Kệ thờ Thần Tài, ông Địa cho cửa hàng</li></ul>"""
+<ul class="checks"><li>Kệ thờ treo tường cho chung cư</li><li>Tủ thờ có hộc kéo, cánh mở</li><li>Vách ốp phòng thờ tầng tum nhà phố</li><li>Kệ thờ Thần Tài, ông Địa cho cửa hàng</li></ul>
+<p>Chỉ cần một chiếc bàn thờ treo tường hoặc bàn thờ đứng? Xem <a href="/ban-tho-go-mdf-hai-phong/">bàn thờ gỗ MDF</a> và kích thước hay dùng.</p>"""
     pts = [("ruler", "Đúng vị trí đặt", "Đo theo tường, cửa sổ, trần."),
            ("shield", "Chắc chắn", "Đợt dày, khung và bát treo chịu lực."),
            ("leaf", "Vân gỗ ấm", "Melamine, Laminate vân gỗ trang nghiêm.")]
@@ -84,7 +85,7 @@ def phong_tho():
         "khach-4", "Phòng khách ấm với gỗ sáng màu", "Trang nghiêm mà vẫn gọn trong nhà hiện đại", intro, pts, None, faq,
         "Phòng thờ, kệ thờ, tủ thờ gỗ MDF Hải Phòng – Chung cư, nhà phố | VND Home",
         "Làm kệ thờ treo, tủ thờ, vách ốp phòng thờ gỗ MDF tại Hải Phòng cho chung cư và nhà phố. Đo tận nơi, 3D miễn phí, sản xuất tại xưởng. Gọi 0785 552 222.",
-        "Làm kệ thờ, tủ thờ gỗ MDF", related=rel("np", "cc", "kt", "bg"))
+        "Làm kệ thờ, tủ thờ gỗ MDF", related=rel("bt", "np", "cc", "kt", "bg"))
 
 def van_phong():
     faq = [("Làm nội thất văn phòng bao lâu?", "Tùy khối lượng; văn phòng nhỏ vài chục chỗ ngồi thường xong trong khoảng 1 – 3 tuần từ khi chốt thiết kế. Có thể lắp ngoài giờ hoặc cuối tuần để không ảnh hưởng công việc."),
@@ -128,6 +129,7 @@ def hop_tac():
            ("Gửi file định dạng gì?", "PDF, DWG/DXF (AutoCAD), file SketchUp hoặc ảnh phối cảnh kèm kích thước. Xưởng tự bóc tách ra danh sách tấm và chương trình CNC."),
            ("Xưởng có làm việc trực tiếp với chủ nhà thay nhà thiết kế không?", "Không, nếu nhà thiết kế không muốn. Xưởng làm việc qua đầu mối do nhà thiết kế chỉ định và không tự liên hệ chủ đầu tư ngoài thỏa thuận."),
            ("Có nhận cắt CNC theo file riêng lẻ không?", "Có nhận gia công cắt, khoan theo file khi khối lượng phù hợp. Gửi file và khối lượng qua Zalo để được báo giá."),
+           ("Đơn giá gia công nội thất cho nhà thiết kế tính thế nào?", "Tính theo bóc tách từ hồ sơ: số tấm ván theo loại và bề mặt, mét dán cạnh, phụ kiện, công lắp và vận chuyển. Có thể quy đổi ra đơn giá theo mét dài hoặc m² mặt đứng để anh chị báo lại cho chủ nhà."),
            ("Hợp tác thanh toán thế nào?", "Thỏa thuận theo từng dự án và ghi trong hợp đồng hợp tác: báo giá xưởng cho nhà thiết kế, tiến độ, nghiệm thu và bảo hành.")]
     body = f'''{page_hero([("Hợp tác kiến trúc sư", path)], "Dành cho kiến trúc sư, nhà thiết kế", "Xưởng gia công nội thất cho kiến trúc sư, nhà thiết kế tại Hải Phòng", "Anh chị lo thiết kế và khách hàng, VND Home lo sản xuất đúng bản vẽ: bóc tách, cắt CNC, dán cạnh, lắp đặt và bảo hành. Làm việc qua đầu mối của anh chị.", "thiet-ke", "Bản vẽ kỹ thuật trên bàn làm việc")}
 <section class="sec"><div class="wrap grid2"><div><p class="kick">Nỗi lo quen thuộc</p><h2>Thiết kế đẹp, ra thi công lại khác bản vẽ</h2>
@@ -144,7 +146,7 @@ def hop_tac():
 <li><h3>Lắp đặt, nghiệm thu</h3><p>Theo lịch của nhà thiết kế, biên bản nghiệm thu rõ ràng.</p></li>
 </ol></div></section>
 <section class="sec"><div class="wrap"><div class="head"><p class="kick">Phạm vi nhận</p><h2>Xưởng nhận gia công những gì?</h2></div>
-<div class="areas"><a href="/noi-that-chung-cu-hai-phong/"><b>Nội thất chung cư, nhà phố</b><span>Trọn căn theo hồ sơ thiết kế</span></a><a href="/tu-bep-hai-phong/"><b>Tủ bếp, tủ áo, vách ốp</b><span>MDF thường, chống ẩm; Melamine, Laminate, Acrylic</span></a><a href="/noi-that-van-phong-hai-phong/"><b>Văn phòng, showroom</b><span>Bàn cụm, quầy lễ tân, kệ trưng bày</span></a><a href="/noi-that-homestay-ha-long/"><b>Homestay, khách sạn nhỏ</b><span>Nhiều phòng cùng mẫu, cắt hàng loạt</span></a><a href="/xuong-noi-that-hai-phong/"><b>Cắt CNC theo file</b><span>Theo khối lượng, báo giá riêng</span></a><a href="/khu-vuc-phuc-vu/"><b>Trong bán kính 300 km</b><span>Hải Phòng, Quảng Ninh, Hà Nội và lân cận</span></a></div></div></section>
+<div class="areas"><a href="/noi-that-chung-cu-hai-phong/"><b>Nội thất chung cư, nhà phố</b><span>Trọn căn theo hồ sơ thiết kế</span></a><a href="/tu-bep-hai-phong/"><b>Tủ bếp, tủ áo, vách ốp</b><span>MDF thường, chống ẩm; Melamine, Laminate, Acrylic</span></a><a href="/noi-that-van-phong-hai-phong/"><b>Văn phòng, showroom</b><span>Bàn cụm, quầy lễ tân, kệ trưng bày</span></a><a href="/noi-that-homestay-ha-long/"><b>Homestay, khách sạn nhỏ</b><span>Nhiều phòng cùng mẫu, cắt hàng loạt</span></a><a href="/gia-cong-noi-that-cho-nha-thau/"><b>Thầu phụ cho nhà thầu</b><span>Đồ gỗ theo hồ sơ công trình, có VAT</span></a><a href="/xuong-noi-that-hai-phong/"><b>Cắt CNC theo file</b><span>Theo khối lượng, báo giá riêng</span></a><a href="/khu-vuc-phuc-vu/"><b>Trong bán kính 300 km</b><span>Hải Phòng, Quảng Ninh, Hà Nội và lân cận</span></a></div></div></section>
 {faq_html(faq)}{cta("Gửi bản vẽ, nhận báo giá xưởng", "Gửi hồ sơ thiết kế qua Zalo 0785 552 222. Xưởng bóc tách và gửi báo giá riêng cho anh chị, không liên hệ khách hàng của anh chị.")}'''
     desc = "Xưởng gia công nội thất gỗ MDF cho kiến trúc sư, nhà thiết kế, công ty thiết kế tại Hải Phòng: làm đúng bản vẽ, cắt CNC, báo giá xưởng riêng, bảo mật khách hàng. Gọi 0785 552 222."
     sch = [service_schema("Gia công nội thất theo bản vẽ cho kiến trúc sư, nhà thiết kế", path, desc)]
