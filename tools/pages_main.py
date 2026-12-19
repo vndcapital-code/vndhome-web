@@ -27,7 +27,7 @@ PRICES = [("Tủ quần áo", "1.750.000", "đ / m² mặt đứng", ["Thân MDF
           ("Kệ tivi", "1.250.000", "đ / mét dài", ["Kệ thấp có ngăn kéo", "Ray bi giảm chấn", "Phối màu theo phòng"], "/ke-tivi-vach-op-hai-phong/")]
 
 def price_html():
-    cards = "".join(f'<div><h3>{t}</h3><p class="mut small" style="margin:0">Giá từ</p><p class="v">{v}</p><p class="u">{u}</p><ul class="checks">{"".join(f"<li>{x}</li>" for x in L)}</ul><a class="more" href="{link}">Chi tiết {ic("arrow",16)}</a></div>' for t, v, u, L, link in PRICES)
+    cards = "".join(f'<div><h3>{t}</h3><p class="mut small" style="margin:0">Giá từ</p><p class="v">{v}</p><p class="u">{u}</p><ul class="checks">{"".join(f"<li>{x}</li>" for x in L)}</ul><a class="more" href="{link}">Chi tiết {t.lower()} {ic("arrow",16)}</a></div>' for t, v, u, L, link in PRICES)
     return f'<div class="price">{cards}</div><p class="small mut" style="margin-top:18px">Giá tham khảo năm 2026, chưa gồm VAT. Giá thực tế phụ thuộc kích thước, loại ván, bề mặt và phụ kiện; báo giá chi tiết gửi miễn phí sau khi đo.</p>'
 
 AREA_CARDS = [("/khu-vuc-phuc-vu/#hai-phong", "Hải Phòng", "Nội thành, Thủy Nguyên, An Dương, Kiến An, Kiến Thụy, Tiên Lãng, Vĩnh Bảo…"),
