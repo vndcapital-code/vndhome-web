@@ -18,7 +18,7 @@ def faq_page(pages):
 def sitemap_page(pages):
     groups = [("Dịch vụ", lambda u: u in [x[0] for x in FOOT_SVC] or u in ("/", "/xuong-noi-that-hai-phong/", "/quy-trinh/", "/hoi-dap/", "/lien-he/", "/hop-tac-kien-truc-su/", "/gia-cong-noi-that-cho-nha-thau/")),
               ("Khu vực", lambda u: u.startswith("/khu-vuc") or (u.startswith("/noi-that-") and u not in [x[0] for x in FOOT_SVC])),
-              ("Kiến thức", lambda u: u.startswith("/kien-thuc/"))]
+              ("Sản phẩm", lambda u: u.startswith("/san-pham/")), ("Kiến thức", lambda u: u.startswith("/kien-thuc/"))]
     out = ""
     for name, f in groups:
         L = [p for p in pages if not p["path"].endswith(".html") and f(p["path"])]

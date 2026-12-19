@@ -82,7 +82,7 @@ FONTS = "".join([
 ])
 
 CSS = FONTS + """
-:root{--ink:#1b1915;--ink2:#26221d;--paper:#f6f1ea;--sand:#ece4d8;--line:#e3dace;--line-d:#3a342c;--mut:#675f55;--mut-d:#b5ab9d;--or:#e66a22;--or-t:#b14e17;--or-d:#a94815;--orb:#c2541a;--w:#fff;
+:root{--ink:#1b1915;--ink2:#26221d;--paper:#f6f1ea;--sand:#ece4d8;--line:#e3dace;--line-d:#3a342c;--mut:#675f55;--mut-d:#b5ab9d;--or:#e66a22;--or-t:#9a4313;--or-d:#a94815;--orb:#c2541a;--w:#fff;
 --serif:'Lora',Georgia,'Times New Roman',serif;--sans:'BVP',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--wrap:1180px;--sec:clamp(64px,8vw,112px);--r:6px}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
@@ -177,6 +177,8 @@ p{margin:0 0 1em}ul{padding-left:1.2em}li{margin:.3em 0}
 .areas b{display:block;font-family:var(--serif);font-size:19px}.areas span{font-size:14.5px;color:var(--mut)}
 .prose{max-width:760px}.prose h2{font-size:clamp(24px,2.6vw,32px);margin-top:1.6em}.prose h3{margin-top:1.4em}
 .prose p,.prose li{font-size:17px}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;aspect-ratio:4/3;background:var(--sand);border:1px dashed #cdbfab;border-radius:var(--r);color:var(--mut);padding:20px}.ph svg{color:var(--or-t)}.ph b{font-family:var(--serif);font-size:19px;color:var(--ink)}.ph span{font-size:14.5px;max-width:30ch}
+.spec{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}.spec th,.spec td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.spec th{width:34%;font-weight:600;background:var(--paper)}
 .note{border-left:3px solid var(--or);background:var(--paper);padding:16px 20px;border-radius:0 var(--r) var(--r) 0;margin:1.4em 0}
 .cta{background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(32px,5vw,56px);display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
 .cta h2{margin:0 0 10px}.cta p{color:var(--mut-d);margin:0}.cta .btns{margin:0;justify-content:flex-end}
@@ -210,7 +212,7 @@ def mini_css(s):
     return s
 
 # ---------- điều hướng ----------
-NAV = [("/", "Trang chủ"), ("/noi-that-chung-cu-hai-phong/", "Chung cư trọn gói"), ("/tu-bep-hai-phong/", "Tủ bếp"),
+NAV = [("/", "Trang chủ"), ("/san-pham/", "Sản phẩm"), ("/noi-that-chung-cu-hai-phong/", "Chung cư trọn gói"), ("/tu-bep-hai-phong/", "Tủ bếp"),
        ("/tu-quan-ao-hai-phong/", "Tủ áo"), ("/bang-gia-noi-that/", "Bảng giá"), ("/xuong-noi-that-hai-phong/", "Xưởng"),
        ("/kien-thuc/", "Kiến thức"), ("/lien-he/", "Liên hệ")]
 
@@ -231,7 +233,7 @@ FOOT_SVC = [("/noi-that-tron-goi-hai-phong/", "Nội thất trọn gói cả nh�
 FOOT_AREA = [("/khu-vuc-phuc-vu/", "Khu vực phục vụ 300 km"), ("/noi-that-kien-thuy/", "Nội thất Kiến Thụy"), ("/noi-that-kien-an/", "Nội thất Kiến An"),
              ("/noi-that-an-duong/", "Nội thất An Dương"), ("/noi-that-thuy-nguyen/", "Nội thất Thủy Nguyên"), ("/noi-that-hai-duong/", "Nội thất Hải Dương"), ("/noi-that-quang-ninh/", "Nội thất Quảng Ninh"),
              ("/noi-that-ha-noi/", "Nội thất Hà Nội"), ("/noi-that-thai-binh-hung-yen/", "Nội thất Thái Bình, Hưng Yên")]
-FOOT_CO = [("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/hop-tac-kien-truc-su/", "Hợp tác kiến trúc sư"), ("/gia-cong-noi-that-cho-nha-thau/", "Gia công cho nhà thầu"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
+FOOT_CO = [("/san-pham/", "Kho sản phẩm"), ("/xuong-noi-that-hai-phong/", "Xưởng sản xuất"), ("/hop-tac-kien-truc-su/", "Hợp tác kiến trúc sư"), ("/gia-cong-noi-that-cho-nha-thau/", "Gia công cho nhà thầu"), ("/quy-trinh/", "Quy trình làm việc"), ("/kien-thuc/", "Kiến thức nội thất"), ("/hoi-dap/", "Hỏi đáp"), ("/lien-he/", "Liên hệ"), ("/so-do-trang/", "Sơ đồ trang")]
 
 def footer():
     col = lambda t, L: f'<div><h2>{t}</h2>' + "".join(f'<a href="{u}">{x}</a>' for u, x in L) + "</div>"

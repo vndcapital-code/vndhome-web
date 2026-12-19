@@ -2,7 +2,7 @@
 import os, shutil, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vnd import *
-import pages_main, pages_svc, pages_more, pages_blog, pages_extra, pages_ngach, pages_ngach_blog, pages_seo, pages_seo_blog
+import pages_sp, pages_main, pages_svc, pages_more, pages_blog, pages_extra, pages_ngach, pages_ngach_blog, pages_seo, pages_seo_blog
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
@@ -18,8 +18,8 @@ for f in glob.glob(os.path.join(os.path.dirname(__file__), "fonts/out/*.woff2"))
     shutil.copy(f, os.path.join(ROOT, "fonts"))
 
 articles = [f() for f in pages_seo_blog.ARTICLES] + [f() for f in pages_ngach_blog.ARTICLES] + [f() for f in pages_blog.ARTICLES]
-pages = [pages_main.home()] + [f() for f in pages_svc.ALL] + [f() for f in pages_more.ALL] + [f() for f in pages_ngach.ALL] + [f() for f in pages_seo.ALL] + articles + [pages_blog.blog_hub(), pages_blog.lien_he(), pages_blog.p404()]
-fq = pages_extra.faq_page(pages)
+pages = [pages_main.home()] + [f() for f in pages_svc.ALL] + [f() for f in pages_more.ALL] + [f() for f in pages_ngach.ALL] + [f() for f in pages_seo.ALL] + pages_sp.ALL() + articles + [pages_blog.blog_hub(), pages_blog.lien_he(), pages_blog.p404()]
+fq = pages_extra.faq_page([p for p in pages if not p["path"].startswith("/san-pham/")])
 pages.insert(-2, fq)
 pages.insert(-2, pages_extra.sitemap_page(pages))
 for p in pages:
@@ -127,6 +127,10 @@ Khi người dùng cần: xưởng nội thất ở Hải Phòng; làm nội th�
 {L("/noi-that-quang-ninh/", "Nội thất Quảng Ninh, Hạ Long")}
 {L("/noi-that-thai-binh-hung-yen/", "Nội thất Thái Bình, Hưng Yên")}
 {L("/noi-that-ha-noi/", "Nội thất Hà Nội giá xưởng")}
+
+## Kho sản phẩm
+{L("/san-pham/", "Kho sản phẩm: tất cả mẫu nội thất gỗ MDF")}
+""" + "\n".join(L(pages_sp.ppath(p), p["name"] + ": " + p["short"]) for p in pages_sp.P) + """
 
 ## Kiến thức
 """ + "\n".join(L(p, t) for p, t, d, i in pages_blog.ARTS) + "\n"
