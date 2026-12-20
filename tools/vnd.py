@@ -21,6 +21,7 @@ FB = "https://www.facebook.com/vndnoithat"
 TIKTOK = "https://www.tiktok.com/@vndnoithat"
 # Dán link Google Maps của xưởng vào đây khi có (ví dụ https://maps.app.goo.gl/...), web sẽ tự hiện nút "Chỉ đường"
 MAPS = "https://maps.app.goo.gl/bGfo5EZPJ15BUQ1E9"
+REVIEW = "https://g.page/r/CehA7xcWLWIbEAE/review"
 GEO = (20.7560, 106.6560)  # Kiến Thụy, Hải Phòng (gần đúng)
 
 META = json.load(open(os.path.join(os.path.dirname(__file__), "imgmeta.json")))
