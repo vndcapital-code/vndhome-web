@@ -101,6 +101,11 @@ def home():
 <a class="card" href="/kien-thuc/dat-xuong-hay-mua-do-noi-that-san/"><div class="tx"><h3>Đặt xưởng nội thất hay mua đồ làm sẵn?</h3><p>So sánh kích thước, vật liệu, thời gian, giá và cách kết hợp tiết kiệm nhất.</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>
 </div></div></section>
 
+<section class="sec sand" id="danh-gia"><div class="wrap grid2" style="align-items:center"><div><p class="kick">Đánh giá</p><h2>Khách hàng đánh giá VND Home trên Google</h2>
+<p class="lead">Đánh giá do chính khách hàng viết trên Google Maps, xưởng không sửa hay chọn lọc. Anh chị đã làm nội thất với VND Home, mời anh chị chấm sao và kể lại trải nghiệm để người sau dễ chọn xưởng.</p></div>
+<div><div class="btns"><a class="btn b-or" href="{REVIEW}" rel="noopener" target="_blank"><span aria-hidden="true" style="font-size:20px;line-height:1">★</span>Đánh giá VND Home trên Google</a><a class="btn b-ln" href="{MAPS}" rel="noopener" target="_blank">Xem các đánh giá trên Google Maps</a></div>
+<p class="small mut" style="margin-top:14px">Bấm nút là mở thẳng ô chấm sao của xưởng trên Google, đăng nhập Gmail là đánh giá được.</p></div></div></section>
+
 {faq_html(HOME_FAQ)}
 {cta()}'''
     return {"path": "/", "title": "VND Home – Xưởng nội thất MDF Hải Phòng | Làm trọn gói cả nhà, giá tận xưởng",
