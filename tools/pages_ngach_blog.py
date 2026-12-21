@@ -261,4 +261,34 @@ def kts_tim_xuong():
                "Kinh nghiệm cho kiến trúc sư, nhà thiết kế ở Hải Phòng khi tìm xưởng gia công nội thất hợp tác thi công: 7 tiêu chí, cách giữ đúng bản vẽ, bảo mật khách hàng.",
                "thiet-ke", "Bản vẽ kỹ thuật trên bàn", "Bảy tiêu chí chọn xưởng hợp tác để công trình ra đúng bản vẽ, đúng tiến độ và khách hàng vẫn là của anh chị.", body, faq)
 
-ARTICLES = [bao_gia_tu_ao, bao_gia_giuong, gia_ban_phan, xuong_gia_re, mau_tu_ao, mau_master, mau_ngu_hien_dai, mau_giuong, mau_be_gai, phong_cach_hien_dai, kts_tim_xuong]
+def mau_tu_giay():
+    body = f"""<h2 id="van-de">Cửa nhà lúc nào cũng ngổn ngang giày dép</h2>
+<p>Nhà bốn người đã có hơn hai chục đôi giày dép, chưa kể ủng, dép đi mưa, giày thể thao của con. Tủ giày mua sẵn chỉ cao ngang hông, chứa được mười đôi là đầy, phần còn lại nằm la liệt ở cửa. Mở cửa ra là khách nhìn thấy ngay, mùa nồm lại thêm mùi ẩm. Ở chung cư Hải Phòng, sảnh vào thường chỉ rộng 1 – 1,2 m nên càng khó đặt tủ to.</p>
+<h2 id="mau">5 mẫu tủ giày đẹp cho chung cư và nhà phố</h2>
+<h3>1. Tủ giày âm tường kịch trần</h3><p>Chạy từ sàn lên trần, sâu 350 mm, chứa 30 – 50 đôi tùy chiều rộng. Cánh trơn cùng màu tường nên sảnh nhìn rộng hơn. Xem <a href="/san-pham/tu-giay/tu-giay-am-tuong/">tủ giày âm tường</a>.</p>
+<h3>2. Tủ giày có ghế ngồi</h3><p>Giữa tủ để một hốc ngồi cao 450 mm để xỏ giày, phía trên có móc treo áo khoác, túi xách. Hợp nhà có người già và trẻ nhỏ. Xem <a href="/san-pham/tu-giay/tu-giay-co-ghe-ngoi/">tủ giày có ghế ngồi</a>.</p>
+<h3>3. Tủ giày cánh lật mỏng</h3><p>Chỉ sâu 170 – 240 mm, giày đứng nghiêng trong ngăn lật. Đây là cứu tinh cho hành lang hẹp. Xem <a href="/san-pham/tu-giay/tu-giay-canh-lat/">tủ giày cánh lật</a>.</p>
+<h3>4. Tủ giày kết hợp gương toàn thân</h3><p>Một cánh tủ gắn gương soi, ra khỏi nhà chỉnh trang ngay ở cửa, sảnh hẹp cũng thoáng hơn.</p>
+<h3>5. Tủ giày treo, hở chân</h3><p>Tủ treo cách sàn 150 – 200 mm, phía dưới để dép đi hằng ngày, có thể gắn đèn hắt dưới gầm. Lau sàn dễ, nhìn nhẹ nhàng.</p>
+{fig("ke-1", "Tủ treo vân gỗ sồi gọn gàng")}
+<h2 id="kich-thuoc">Kích thước tủ giày nên nhớ</h2>
+<div class="tw"><table class="tbl"><thead><tr><th>Kiểu</th><th>Độ sâu</th><th>Khoảng cách đợt</th></tr></thead><tbody>
+<tr><td>Đợt phẳng</td><td>350 – 400 mm</td><td>150 – 180 mm (giày thường), 350 – 450 mm (bốt, ủng)</td></tr>
+<tr><td>Đợt nghiêng</td><td>300 – 350 mm</td><td>180 – 200 mm</td></tr>
+<tr><td>Cánh lật mỏng</td><td>170 – 240 mm</td><td>Theo bộ ngăn lật</td></tr></tbody></table></div>
+<h2 id="giai-phap">Để tủ giày không bị ẩm mốc, hôi mùi</h2>
+<ul class="checks"><li>Dùng MDF chống ẩm lõi xanh, dán cạnh kín, nhất là tấm đáy sát sàn</li><li>Chừa khe thoáng ở chân và nóc, hoặc khoét lỗ thoáng, cánh nan</li><li>Đợt có khe hở phía sau cho không khí lưu thông</li><li>Có một khoang riêng cho giày ướt, ủng đi mưa</li><li>Đặt sẵn ổ điện nếu muốn gắn máy sấy giày, đèn cảm biến</li></ul>
+<p>Hải Phòng nồm ẩm và gần biển nên những chi tiết này quan trọng hơn ở nhiều nơi khác. Xem thêm <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm là gì</a>.</p>
+<h2 id="quy-trinh">Đóng tủ giày theo đúng sảnh nhà mình</h2>{QUY_TRINH}
+<p>Tủ giày báo giá theo bóc tách sau khi đo, vì phụ thuộc kích thước, số cánh, ghế ngồi, gương và phụ kiện. Xem <a href="/tu-giay-hai-phong/">tủ giày Hải Phòng</a>.</p>
+{act("Gửi ảnh sảnh nhà, nhận mẫu tủ giày vừa khít", "Nhắn Zalo ảnh sảnh vào và chiều rộng, chiều cao chỗ đặt tủ. Xưởng gợi ý mẫu hợp nhất, dựng 3D và gửi giá ước tính miễn phí.")}"""
+    faq = [("Tủ giày nên sâu bao nhiêu?", "Tủ đợt phẳng sâu 350 – 400 mm, đợt nghiêng 300 – 350 mm, tủ cánh lật mỏng chỉ 170 – 240 mm cho hành lang hẹp."),
+           ("Mẫu tủ giày nào hợp sảnh chung cư nhỏ?", "Tủ giày âm tường kịch trần cánh trơn, tủ cánh lật mỏng, hoặc tủ treo hở chân; thêm gương ở cánh để sảnh trông rộng hơn."),
+           ("Làm sao để tủ giày không hôi?", "Dùng MDF chống ẩm, chừa khe thoáng ở chân và nóc, đợt có khe hở phía sau, và để một khoang riêng cho giày ướt."),
+           ("Giá đóng tủ giày gỗ MDF thế nào?", "Báo giá theo bóc tách sau khi đo. Gửi kích thước và ảnh sảnh qua Zalo 0785 552 222 để nhận giá ước tính.")]
+    return art("mau-tu-giay-dep-chung-cu", "Mẫu tủ giày đẹp cho chung cư: 5 kiểu, kích thước, chống ẩm | VND Home",
+               "5 mẫu tủ giày đẹp cho chung cư, nhà phố và cách để tủ không ẩm mốc",
+               "Mẫu tủ giày đẹp cho chung cư và nhà phố: âm tường kịch trần, có ghế ngồi, cánh lật mỏng, kèm gương, treo hở chân. Kích thước chuẩn và cách chống ẩm, chống mùi.",
+               "ke-1", "Tủ treo vân gỗ sồi", "Năm kiểu tủ giày hợp sảnh hẹp, bảng kích thước chuẩn và cách để tủ không ẩm mốc trong mùa nồm Hải Phòng.", body, faq)
+
+ARTICLES = [mau_tu_giay, bao_gia_tu_ao, bao_gia_giuong, gia_ban_phan, xuong_gia_re, mau_tu_ao, mau_master, mau_ngu_hien_dai, mau_giuong, mau_be_gai, phong_cach_hien_dai, kts_tim_xuong]
