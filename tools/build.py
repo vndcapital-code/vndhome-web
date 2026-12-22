@@ -31,6 +31,7 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitem
 for p in pages:
     if p["path"].endswith(".html") or "noindex" in p.get("robots", ""): continue
     img = f'<image:image><image:loc>{DOMAIN}/img/{p["img"]}-800.webp</image:loc></image:image>' if p.get("img") and 800 in META[p["img"]]["ws"] else ""
+    img += "".join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u, a in p.get("imgs", []))
     sm.append(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{TODAY}</lastmod>{img}</url>')
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm))

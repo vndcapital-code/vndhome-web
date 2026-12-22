@@ -1,0 +1,5679 @@
+{
+"tu-bep-chu-i": [
+{
+"f": "tu-bep-chu-i-hai-phong-01",
+"w": 735,
+"h": 588,
+"ws": [
+480,
+735
+],
+"bg": "#ab8f76"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-02",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#aa9987"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-03",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a6998e"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-04",
+"w": 564,
+"h": 1034,
+"ws": [
+480,
+564
+],
+"bg": "#b3aea8"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-05",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#a69d98"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-06",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#bda697"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9f917f"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-08",
+"w": 735,
+"h": 490,
+"ws": [
+480,
+735
+],
+"bg": "#b9a188"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-09",
+"w": 736,
+"h": 438,
+"ws": [
+480,
+736
+],
+"bg": "#9e8572"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-10",
+"w": 735,
+"h": 609,
+"ws": [
+480,
+735
+],
+"bg": "#9b938b"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-11",
+"w": 736,
+"h": 1105,
+"ws": [
+480,
+736
+],
+"bg": "#ad9279"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-12",
+"w": 735,
+"h": 712,
+"ws": [
+480,
+735
+],
+"bg": "#b9a294"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-13",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a5978b"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-14",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b4afa9"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-15",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#bfb3a7"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-16",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#bcb7b0"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-17",
+"w": 735,
+"h": 490,
+"ws": [
+480,
+735
+],
+"bg": "#907e69"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-18",
+"w": 736,
+"h": 460,
+"ws": [
+480,
+736
+],
+"bg": "#b2a499"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-19",
+"w": 735,
+"h": 490,
+"ws": [
+480,
+735
+],
+"bg": "#958475"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-20",
+"w": 735,
+"h": 525,
+"ws": [
+480,
+735
+],
+"bg": "#978d86"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-21",
+"w": 735,
+"h": 406,
+"ws": [
+480,
+735
+],
+"bg": "#a59383"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-22",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#c4b7ab"
+},
+{
+"f": "tu-bep-chu-i-hai-phong-23",
+"w": 736,
+"h": 524,
+"ws": [
+480,
+736
+],
+"bg": "#aea195"
+}
+],
+"tu-bep-chu-l": [
+{
+"f": "tu-bep-chu-l-hai-phong-01",
+"w": 508,
+"h": 508,
+"ws": [
+480,
+508
+],
+"bg": "#948d86"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-02",
+"w": 736,
+"h": 945,
+"ws": [
+480,
+736
+],
+"bg": "#aca397"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-03",
+"w": 736,
+"h": 948,
+"ws": [
+480,
+736
+],
+"bg": "#8d867d"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-04",
+"w": 736,
+"h": 952,
+"ws": [
+480,
+736
+],
+"bg": "#a49f96"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-05",
+"w": 736,
+"h": 961,
+"ws": [
+480,
+736
+],
+"bg": "#9b8e7f"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-06",
+"w": 736,
+"h": 526,
+"ws": [
+480,
+736
+],
+"bg": "#938b80"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#907e72"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-08",
+"w": 735,
+"h": 820,
+"ws": [
+480,
+735
+],
+"bg": "#8c8177"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-09",
+"w": 736,
+"h": 972,
+"ws": [
+480,
+736
+],
+"bg": "#a89b8b"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-10",
+"w": 735,
+"h": 698,
+"ws": [
+480,
+735
+],
+"bg": "#918e82"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-11",
+"w": 736,
+"h": 552,
+"ws": [
+480,
+736
+],
+"bg": "#7f807d"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-12",
+"w": 686,
+"h": 552,
+"ws": [
+480,
+686
+],
+"bg": "#8c8d86"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-13",
+"w": 735,
+"h": 549,
+"ws": [
+480,
+735
+],
+"bg": "#7e746f"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-14",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9f998e"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-15",
+"w": 735,
+"h": 696,
+"ws": [
+480,
+735
+],
+"bg": "#a19892"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-16",
+"w": 736,
+"h": 756,
+"ws": [
+480,
+736
+],
+"bg": "#a4a19d"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-17",
+"w": 735,
+"h": 515,
+"ws": [
+480,
+735
+],
+"bg": "#9d9d98"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-18",
+"w": 736,
+"h": 552,
+"ws": [
+480,
+736
+],
+"bg": "#868580"
+},
+{
+"f": "tu-bep-chu-l-hai-phong-19",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a29083"
+}
+],
+"tu-bep-chu-u": [
+{
+"f": "tu-bep-chu-u-hai-phong-01",
+"w": 736,
+"h": 759,
+"ws": [
+480,
+736
+],
+"bg": "#a48f71"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-02",
+"w": 736,
+"h": 969,
+"ws": [
+480,
+736
+],
+"bg": "#af9682"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-03",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#c3ab94"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-04",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#937d6a"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-05",
+"w": 736,
+"h": 943,
+"ws": [
+480,
+736
+],
+"bg": "#afb0b3"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-06",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9e9f9c"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-07",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#aaa298"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-08",
+"w": 720,
+"h": 960,
+"ws": [
+480,
+720
+],
+"bg": "#aaaaa5"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-09",
+"w": 576,
+"h": 1024,
+"ws": [
+480,
+576
+],
+"bg": "#887e75"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-10",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a8a19b"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-11",
+"w": 736,
+"h": 890,
+"ws": [
+480,
+736
+],
+"bg": "#c09c74"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-12",
+"w": 720,
+"h": 1080,
+"ws": [
+480,
+720
+],
+"bg": "#d0bba8"
+},
+{
+"f": "tu-bep-chu-u-hai-phong-13",
+"w": 736,
+"h": 890,
+"ws": [
+480,
+736
+],
+"bg": "#ab9d8a"
+}
+],
+"tu-bep-co-dao": [
+{
+"f": "tu-bep-co-dao-hai-phong-01",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9d9388"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-02",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9b9088"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-03",
+"w": 736,
+"h": 886,
+"ws": [
+480,
+736
+],
+"bg": "#b3a191"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-04",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#827c78"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-05",
+"w": 735,
+"h": 973,
+"ws": [
+480,
+735
+],
+"bg": "#a7978c"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-06",
+"w": 670,
+"h": 670,
+"ws": [
+480,
+670
+],
+"bg": "#938277"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-07",
+"w": 735,
+"h": 956,
+"ws": [
+480,
+735
+],
+"bg": "#90887e"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-08",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#9e856c"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-09",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a4886f"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-10",
+"w": 736,
+"h": 613,
+"ws": [
+480,
+736
+],
+"bg": "#8b837a"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-11",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#867966"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-12",
+"w": 600,
+"h": 900,
+"ws": [
+480,
+600
+],
+"bg": "#9f856a"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-13",
+"w": 735,
+"h": 1305,
+"ws": [
+480,
+735
+],
+"bg": "#a19a8d"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-14",
+"w": 600,
+"h": 750,
+"ws": [
+480,
+600
+],
+"bg": "#948a7d"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-15",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9e9a92"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-16",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8e887e"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-17",
+"w": 735,
+"h": 945,
+"ws": [
+480,
+735
+],
+"bg": "#bdbfc1"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-18",
+"w": 735,
+"h": 945,
+"ws": [
+480,
+735
+],
+"bg": "#9b9b9b"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-19",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#928f87"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-20",
+"w": 735,
+"h": 946,
+"ws": [
+480,
+735
+],
+"bg": "#95918b"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-21",
+"w": 735,
+"h": 1305,
+"ws": [
+480,
+735
+],
+"bg": "#a79e95"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-22",
+"w": 736,
+"h": 1093,
+"ws": [
+480,
+736
+],
+"bg": "#afa393"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-23",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9c958c"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-24",
+"w": 736,
+"h": 979,
+"ws": [
+480,
+736
+],
+"bg": "#b4b2af"
+},
+{
+"f": "tu-bep-co-dao-hai-phong-25",
+"w": 735,
+"h": 1305,
+"ws": [
+480,
+735
+],
+"bg": "#9f9180"
+}
+],
+"tu-bep-kich-tran": [
+{
+"f": "tu-bep-kich-tran-hai-phong-01",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9d9388"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-02",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#827c78"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-03",
+"w": 736,
+"h": 886,
+"ws": [
+480,
+736
+],
+"bg": "#b3a191"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-04",
+"w": 670,
+"h": 670,
+"ws": [
+480,
+670
+],
+"bg": "#938277"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-05",
+"w": 736,
+"h": 613,
+"ws": [
+480,
+736
+],
+"bg": "#8b837a"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-06",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#867966"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#928f87"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-08",
+"w": 735,
+"h": 946,
+"ws": [
+480,
+735
+],
+"bg": "#95918b"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-09",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9c958c"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-10",
+"w": 736,
+"h": 759,
+"ws": [
+480,
+736
+],
+"bg": "#a48f71"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-11",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9e9f9c"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-12",
+"w": 576,
+"h": 1024,
+"ws": [
+480,
+576
+],
+"bg": "#887e75"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-13",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#aaa298"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-14",
+"w": 720,
+"h": 960,
+"ws": [
+480,
+720
+],
+"bg": "#aaaaa5"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-15",
+"w": 720,
+"h": 1080,
+"ws": [
+480,
+720
+],
+"bg": "#d0bba8"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-16",
+"w": 736,
+"h": 890,
+"ws": [
+480,
+736
+],
+"bg": "#c09c74"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-17",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a8a19b"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-18",
+"w": 735,
+"h": 588,
+"ws": [
+480,
+735
+],
+"bg": "#ab8f76"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-19",
+"w": 736,
+"h": 890,
+"ws": [
+480,
+736
+],
+"bg": "#ab9d8a"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-20",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#bda697"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-21",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9f917f"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-22",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#a69d98"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-23",
+"w": 735,
+"h": 712,
+"ws": [
+480,
+735
+],
+"bg": "#b9a294"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-24",
+"w": 735,
+"h": 490,
+"ws": [
+480,
+735
+],
+"bg": "#b9a188"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-25",
+"w": 735,
+"h": 609,
+"ws": [
+480,
+735
+],
+"bg": "#9b938b"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-26",
+"w": 736,
+"h": 1105,
+"ws": [
+480,
+736
+],
+"bg": "#ad9279"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-27",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#bcb7b0"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-28",
+"w": 736,
+"h": 460,
+"ws": [
+480,
+736
+],
+"bg": "#b2a499"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-29",
+"w": 735,
+"h": 525,
+"ws": [
+480,
+735
+],
+"bg": "#978d86"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-30",
+"w": 735,
+"h": 490,
+"ws": [
+480,
+735
+],
+"bg": "#958475"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-31",
+"w": 736,
+"h": 524,
+"ws": [
+480,
+736
+],
+"bg": "#aea195"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-32",
+"w": 736,
+"h": 552,
+"ws": [
+480,
+736
+],
+"bg": "#7f807d"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-33",
+"w": 735,
+"h": 696,
+"ws": [
+480,
+735
+],
+"bg": "#a19892"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-34",
+"w": 736,
+"h": 756,
+"ws": [
+480,
+736
+],
+"bg": "#a4a19d"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-35",
+"w": 735,
+"h": 515,
+"ws": [
+480,
+735
+],
+"bg": "#9d9d98"
+},
+{
+"f": "tu-bep-kich-tran-hai-phong-36",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a29083"
+}
+],
+"tu-ao-canh-mo-kich-tran": [
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-01",
+"w": 736,
+"h": 805,
+"ws": [
+480,
+736
+],
+"bg": "#94816d"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-02",
+"w": 735,
+"h": 556,
+"ws": [
+480,
+735
+],
+"bg": "#ae9c8c"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#856a52"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-04",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#b5aaa1"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-05",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#b79878"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-06",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#9e897d"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-07",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#aca198"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-08",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#ada39d"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-09",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#cebaa0"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-10",
+"w": 680,
+"h": 1000,
+"ws": [
+480,
+680
+],
+"bg": "#beada4"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-11",
+"w": 736,
+"h": 946,
+"ws": [
+480,
+736
+],
+"bg": "#a0938a"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-12",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#ad9c8d"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-13",
+"w": 735,
+"h": 489,
+"ws": [
+480,
+735
+],
+"bg": "#a49a8a"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-14",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#8f8c84"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-15",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#958373"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-16",
+"w": 634,
+"h": 945,
+"ws": [
+480,
+634
+],
+"bg": "#8d7d74"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-17",
+"w": 687,
+"h": 1280,
+"ws": [
+480,
+687
+],
+"bg": "#c8beb5"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-18",
+"w": 736,
+"h": 787,
+"ws": [
+480,
+736
+],
+"bg": "#a19084"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-19",
+"w": 673,
+"h": 866,
+"ws": [
+480,
+673
+],
+"bg": "#b09c88"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-20",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#8b7158"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-21",
+"w": 735,
+"h": 886,
+"ws": [
+480,
+735
+],
+"bg": "#9f9082"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-22",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#9b9994"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-23",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9e9285"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-24",
+"w": 736,
+"h": 945,
+"ws": [
+480,
+736
+],
+"bg": "#aca093"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-25",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#d4c3af"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-26",
+"w": 720,
+"h": 960,
+"ws": [
+480,
+720
+],
+"bg": "#b7a79c"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-27",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#988b80"
+},
+{
+"f": "tu-ao-canh-mo-kich-tran-hai-phong-28",
+"w": 719,
+"h": 700,
+"ws": [
+480,
+719
+],
+"bg": "#b29a84"
+}
+],
+"tu-ao-canh-lua": [
+{
+"f": "tu-ao-canh-lua-hai-phong-01",
+"w": 735,
+"h": 700,
+"ws": [
+480,
+735
+],
+"bg": "#aa9989"
+},
+{
+"f": "tu-ao-canh-lua-hai-phong-02",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b39d88"
+},
+{
+"f": "tu-ao-canh-lua-hai-phong-03",
+"w": 736,
+"h": 616,
+"ws": [
+480,
+736
+],
+"bg": "#baa18d"
+},
+{
+"f": "tu-ao-canh-lua-hai-phong-04",
+"w": 736,
+"h": 723,
+"ws": [
+480,
+736
+],
+"bg": "#ada193"
+}
+],
+"tu-ao-goc-chu-l": [
+{
+"f": "tu-ao-goc-chu-l-hai-phong-01",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#928074"
+},
+{
+"f": "tu-ao-goc-chu-l-hai-phong-02",
+"w": 683,
+"h": 1024,
+"ws": [
+480,
+683
+],
+"bg": "#836e62"
+},
+{
+"f": "tu-ao-goc-chu-l-hai-phong-03",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#8c7764"
+},
+{
+"f": "tu-ao-goc-chu-l-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ccc3ad"
+},
+{
+"f": "tu-ao-goc-chu-l-hai-phong-05",
+"w": 736,
+"h": 1318,
+"ws": [
+480,
+736
+],
+"bg": "#94877b"
+}
+],
+"tu-ao-lien-ban-phan": [
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-01",
+"w": 735,
+"h": 525,
+"ws": [
+480,
+735
+],
+"bg": "#96897e"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8d8784"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9b8f83"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-04",
+"w": 736,
+"h": 484,
+"ws": [
+480,
+736
+],
+"bg": "#999386"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-05",
+"w": 736,
+"h": 490,
+"ws": [
+480,
+736
+],
+"bg": "#9d9186"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-06",
+"w": 735,
+"h": 730,
+"ws": [
+480,
+735
+],
+"bg": "#a89da1"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-07",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#8e7f76"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-08",
+"w": 735,
+"h": 922,
+"ws": [
+480,
+735
+],
+"bg": "#ab8b70"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-09",
+"w": 735,
+"h": 913,
+"ws": [
+480,
+735
+],
+"bg": "#c3a893"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-10",
+"w": 736,
+"h": 802,
+"ws": [
+480,
+736
+],
+"bg": "#806b5a"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-11",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#ab9372"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-12",
+"w": 507,
+"h": 605,
+"ws": [
+480,
+507
+],
+"bg": "#a2958b"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-13",
+"w": 735,
+"h": 969,
+"ws": [
+480,
+735
+],
+"bg": "#9e8d7d"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-14",
+"w": 735,
+"h": 730,
+"ws": [
+480,
+735
+],
+"bg": "#a2968c"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-15",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#c0ab93"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-16",
+"w": 735,
+"h": 1004,
+"ws": [
+480,
+735
+],
+"bg": "#b4aaa2"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-17",
+"w": 735,
+"h": 710,
+"ws": [
+480,
+735
+],
+"bg": "#c0b0a3"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-18",
+"w": 736,
+"h": 999,
+"ws": [
+480,
+736
+],
+"bg": "#a3988b"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-19",
+"w": 736,
+"h": 1103,
+"ws": [
+480,
+736
+],
+"bg": "#ae8a6b"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-20",
+"w": 669,
+"h": 836,
+"ws": [
+480,
+669
+],
+"bg": "#b5a191"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-21",
+"w": 719,
+"h": 700,
+"ws": [
+480,
+719
+],
+"bg": "#b29a84"
+},
+{
+"f": "tu-ao-lien-ban-phan-hai-phong-22",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#8c7460"
+}
+],
+"giuong-hop-ngan-keo": [
+{
+"f": "giuong-hop-ngan-keo-hai-phong-01",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#aaa59f"
+},
+{
+"f": "giuong-hop-ngan-keo-hai-phong-02",
+"w": 720,
+"h": 960,
+"ws": [
+480,
+720
+],
+"bg": "#8a8a84"
+},
+{
+"f": "giuong-hop-ngan-keo-hai-phong-03",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#9c958b"
+},
+{
+"f": "giuong-hop-ngan-keo-hai-phong-04",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#a39988"
+}
+],
+"giuong-dau-boc-ni": [
+{
+"f": "giuong-dau-boc-ni-hai-phong-01",
+"w": 960,
+"h": 928,
+"ws": [
+480,
+960
+],
+"bg": "#a1988e"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-02",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#a09182"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-03",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#a49589"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-04",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#a89687"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-05",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#aa9a8d"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-06",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#ad9988"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-07",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#a49181"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-08",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#9f968c"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-09",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#938d82"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-10",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#8c7a63"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-11",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#817c72"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-12",
+"w": 720,
+"h": 880,
+"ws": [
+480,
+720
+],
+"bg": "#9d9f9a"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-13",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#868580"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-14",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#817a6c"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-15",
+"w": 960,
+"h": 721,
+"ws": [
+480,
+960
+],
+"bg": "#9b9382"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-16",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#a1a6a0"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-17",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#9c958b"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-18",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#90908c"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-19",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#a49c91"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-20",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#a39988"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-21",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#9a9fa1"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-22",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#948378"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-23",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#797153"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-24",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#9f8e80"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-25",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#a2a098"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-26",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#9ea098"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-27",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#89867d"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-28",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#828483"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-29",
+"w": 695,
+"h": 960,
+"ws": [
+480,
+695
+],
+"bg": "#a9a092"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-30",
+"w": 960,
+"h": 719,
+"ws": [
+480,
+960
+],
+"bg": "#9c9c99"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-31",
+"w": 960,
+"h": 1280,
+"ws": [
+480,
+960
+],
+"bg": "#a3a3a2"
+},
+{
+"f": "giuong-dau-boc-ni-hai-phong-32",
+"w": 960,
+"h": 720,
+"ws": [
+480,
+960
+],
+"bg": "#979683"
+}
+],
+"giuong-tang-tre-em": [
+{
+"f": "giuong-tang-tre-em-hai-phong-01",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9f9383"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-02",
+"w": 736,
+"h": 958,
+"ws": [
+480,
+736
+],
+"bg": "#907a6a"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-03",
+"w": 736,
+"h": 1051,
+"ws": [
+480,
+736
+],
+"bg": "#a08976"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-04",
+"w": 736,
+"h": 880,
+"ws": [
+480,
+736
+],
+"bg": "#8e796a"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-05",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#867468"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-06",
+"w": 736,
+"h": 1051,
+"ws": [
+480,
+736
+],
+"bg": "#ae9783"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-07",
+"w": 736,
+"h": 1083,
+"ws": [
+480,
+736
+],
+"bg": "#ab8e6f"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-08",
+"w": 725,
+"h": 907,
+"ws": [
+480,
+725
+],
+"bg": "#bba28b"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-09",
+"w": 735,
+"h": 682,
+"ws": [
+480,
+735
+],
+"bg": "#948d81"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-10",
+"w": 736,
+"h": 552,
+"ws": [
+480,
+736
+],
+"bg": "#a9ab93"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-11",
+"w": 687,
+"h": 540,
+"ws": [
+480,
+687
+],
+"bg": "#a89c92"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-12",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#9f8970"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-13",
+"w": 735,
+"h": 588,
+"ws": [
+480,
+735
+],
+"bg": "#76614e"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-14",
+"w": 736,
+"h": 1074,
+"ws": [
+480,
+736
+],
+"bg": "#9a7f6f"
+},
+{
+"f": "giuong-tang-tre-em-hai-phong-15",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#ba937e"
+}
+],
+"giuong-buc-kieu-nhat": [
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-01",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#866648"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-02",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#846a59"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-03",
+"w": 735,
+"h": 817,
+"ws": [
+480,
+735
+],
+"bg": "#a99178"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-04",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#956f55"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-05",
+"w": 735,
+"h": 775,
+"ws": [
+480,
+735
+],
+"bg": "#8b7e6b"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-06",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#796c67"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-07",
+"w": 736,
+"h": 667,
+"ws": [
+480,
+736
+],
+"bg": "#b7b2ad"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-08",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a79e93"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a99d93"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-10",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#a58767"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-11",
+"w": 736,
+"h": 950,
+"ws": [
+480,
+736
+],
+"bg": "#bda790"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-12",
+"w": 736,
+"h": 729,
+"ws": [
+480,
+736
+],
+"bg": "#978572"
+},
+{
+"f": "giuong-buc-kieu-nhat-hai-phong-13",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a7907c"
+}
+],
+"ban-phan-treo-tuong": [
+{
+"f": "ban-phan-treo-tuong-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#c0a58a"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#c5b3a3"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#d0c7be"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-04",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9e7a57"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-05",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9c8a79"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-06",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#957e68"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-07",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#7f6756"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-08",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#cfc4b8"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#74604f"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-10",
+"w": 600,
+"h": 738,
+"ws": [
+480,
+600
+],
+"bg": "#b1a9a3"
+},
+{
+"f": "ban-phan-treo-tuong-hai-phong-11",
+"w": 736,
+"h": 1050,
+"ws": [
+480,
+736
+],
+"bg": "#9c8e7f"
+}
+],
+"ban-phan-guong-den": [
+{
+"f": "ban-phan-guong-den-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#74604f"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-02",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#7f6756"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#d0c7be"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-04",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#716753"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-05",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b8a290"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-06",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#856a58"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-07",
+"w": 736,
+"h": 1092,
+"ws": [
+480,
+736
+],
+"bg": "#7e7164"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-08",
+"w": 736,
+"h": 1252,
+"ws": [
+480,
+736
+],
+"bg": "#b9a291"
+},
+{
+"f": "ban-phan-guong-den-hai-phong-09",
+"w": 712,
+"h": 987,
+"ws": [
+480,
+712
+],
+"bg": "#716b5b"
+}
+],
+"ban-phan-mini": [
+{
+"f": "ban-phan-mini-hai-phong-01",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#ac9f93"
+},
+{
+"f": "ban-phan-mini-hai-phong-02",
+"w": 719,
+"h": 495,
+"ws": [
+480,
+719
+],
+"bg": "#a59e92"
+},
+{
+"f": "ban-phan-mini-hai-phong-03",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#796d62"
+},
+{
+"f": "ban-phan-mini-hai-phong-04",
+"w": 736,
+"h": 929,
+"ws": [
+480,
+736
+],
+"bg": "#c8ac7f"
+},
+{
+"f": "ban-phan-mini-hai-phong-05",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#aa9c8e"
+},
+{
+"f": "ban-phan-mini-hai-phong-06",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#716753"
+},
+{
+"f": "ban-phan-mini-hai-phong-07",
+"w": 736,
+"h": 1252,
+"ws": [
+480,
+736
+],
+"bg": "#b9a291"
+},
+{
+"f": "ban-phan-mini-hai-phong-08",
+"w": 712,
+"h": 987,
+"ws": [
+480,
+712
+],
+"bg": "#716b5b"
+},
+{
+"f": "ban-phan-mini-hai-phong-09",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9e7a57"
+},
+{
+"f": "ban-phan-mini-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9c8a79"
+},
+{
+"f": "ban-phan-mini-hai-phong-11",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#957e68"
+},
+{
+"f": "ban-phan-mini-hai-phong-12",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b7a999"
+},
+{
+"f": "ban-phan-mini-hai-phong-13",
+"w": 676,
+"h": 836,
+"ws": [
+480,
+676
+],
+"bg": "#9a8873"
+},
+{
+"f": "ban-phan-mini-hai-phong-14",
+"w": 736,
+"h": 728,
+"ws": [
+480,
+736
+],
+"bg": "#ab9988"
+},
+{
+"f": "ban-phan-mini-hai-phong-15",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a89483"
+}
+],
+"ban-tho-treo-tuong": [
+{
+"f": "ban-tho-treo-tuong-hai-phong-01",
+"w": 719,
+"h": 960,
+"ws": [
+480,
+719
+],
+"bg": "#af9c8c"
+}
+],
+"tu-tho-dung": [
+{
+"f": "tu-tho-dung-hai-phong-01",
+"w": 960,
+"h": 1195,
+"ws": [
+480,
+960
+],
+"bg": "#907c68"
+},
+{
+"f": "tu-tho-dung-hai-phong-02",
+"w": 556,
+"h": 820,
+"ws": [
+480,
+556
+],
+"bg": "#9a8375"
+},
+{
+"f": "tu-tho-dung-hai-phong-03",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9c8c7e"
+},
+{
+"f": "tu-tho-dung-hai-phong-04",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a18e79"
+},
+{
+"f": "tu-tho-dung-hai-phong-05",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#bb9b7d"
+},
+{
+"f": "tu-tho-dung-hai-phong-06",
+"w": 735,
+"h": 664,
+"ws": [
+480,
+735
+],
+"bg": "#86786d"
+},
+{
+"f": "tu-tho-dung-hai-phong-07",
+"w": 736,
+"h": 950,
+"ws": [
+480,
+736
+],
+"bg": "#a89f96"
+},
+{
+"f": "tu-tho-dung-hai-phong-08",
+"w": 573,
+"h": 960,
+"ws": [
+480,
+573
+],
+"bg": "#8f8875"
+}
+],
+"tu-tho-lien-tuong": [
+{
+"f": "tu-tho-lien-tuong-hai-phong-01",
+"w": 960,
+"h": 1195,
+"ws": [
+480,
+960
+],
+"bg": "#907c68"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-02",
+"w": 573,
+"h": 960,
+"ws": [
+480,
+573
+],
+"bg": "#8f8875"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-03",
+"w": 736,
+"h": 950,
+"ws": [
+480,
+736
+],
+"bg": "#a89f96"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-04",
+"w": 735,
+"h": 664,
+"ws": [
+480,
+735
+],
+"bg": "#86786d"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-05",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#bb9b7d"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-06",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9c8c7e"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-07",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a18e79"
+},
+{
+"f": "tu-tho-lien-tuong-hai-phong-08",
+"w": 556,
+"h": 820,
+"ws": [
+480,
+556
+],
+"bg": "#9a8375"
+}
+],
+"vach-tivi-lam-go": [
+{
+"f": "vach-tivi-lam-go-hai-phong-01",
+"w": 736,
+"h": 886,
+"ws": [
+480,
+736
+],
+"bg": "#7e6d59"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-02",
+"w": 675,
+"h": 724,
+"ws": [
+480,
+675
+],
+"bg": "#957961"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-03",
+"w": 736,
+"h": 682,
+"ws": [
+480,
+736
+],
+"bg": "#877466"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#877869"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-05",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9c8773"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-06",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b19371"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-07",
+"w": 722,
+"h": 885,
+"ws": [
+480,
+722
+],
+"bg": "#8f8070"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-08",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#7f6d5e"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#705a41"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#908171"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-11",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#857263"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-12",
+"w": 735,
+"h": 712,
+"ws": [
+480,
+735
+],
+"bg": "#7a6b5f"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-13",
+"w": 735,
+"h": 924,
+"ws": [
+480,
+735
+],
+"bg": "#977e69"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-14",
+"w": 718,
+"h": 755,
+"ws": [
+480,
+718
+],
+"bg": "#9b866f"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-15",
+"w": 736,
+"h": 935,
+"ws": [
+480,
+736
+],
+"bg": "#a09180"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-16",
+"w": 736,
+"h": 740,
+"ws": [
+480,
+736
+],
+"bg": "#9b8873"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-17",
+"w": 640,
+"h": 640,
+"ws": [
+480,
+640
+],
+"bg": "#c5b29e"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-18",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#aea499"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-19",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9a9086"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-20",
+"w": 736,
+"h": 1072,
+"ws": [
+480,
+736
+],
+"bg": "#877464"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-21",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#938878"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-22",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b19a83"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-23",
+"w": 736,
+"h": 1109,
+"ws": [
+480,
+736
+],
+"bg": "#8a6b4d"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-24",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9d7f66"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-25",
+"w": 736,
+"h": 980,
+"ws": [
+480,
+736
+],
+"bg": "#917a60"
+},
+{
+"f": "vach-tivi-lam-go-hai-phong-26",
+"w": 960,
+"h": 928,
+"ws": [
+480,
+960
+],
+"bg": "#736657"
+}
+],
+"ke-tivi-treo-tuong": [
+{
+"f": "ke-tivi-treo-tuong-hai-phong-01",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a08b7a"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a1907e"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b3a8a1"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ae9c8c"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-05",
+"w": 640,
+"h": 640,
+"ws": [
+480,
+640
+],
+"bg": "#b1a292"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-06",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a69b90"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a59a90"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-08",
+"w": 736,
+"h": 919,
+"ws": [
+480,
+736
+],
+"bg": "#dad4cd"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b39882"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#d1bda9"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-11",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#bea28b"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-12",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#aa9c8b"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-13",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#938172"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-14",
+"w": 735,
+"h": 736,
+"ws": [
+480,
+735
+],
+"bg": "#ba9f89"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-15",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#98806a"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-16",
+"w": 735,
+"h": 773,
+"ws": [
+480,
+735
+],
+"bg": "#8a7a6d"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-17",
+"w": 735,
+"h": 689,
+"ws": [
+480,
+735
+],
+"bg": "#776458"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-18",
+"w": 736,
+"h": 917,
+"ws": [
+480,
+736
+],
+"bg": "#a4988e"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-19",
+"w": 735,
+"h": 916,
+"ws": [
+480,
+735
+],
+"bg": "#9f7e5f"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-20",
+"w": 620,
+"h": 514,
+"ws": [
+480,
+620
+],
+"bg": "#755f4d"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-21",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a89789"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-22",
+"w": 960,
+"h": 928,
+"ws": [
+480,
+960
+],
+"bg": "#736657"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-23",
+"w": 736,
+"h": 980,
+"ws": [
+480,
+736
+],
+"bg": "#917a60"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-24",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9d7f66"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-25",
+"w": 675,
+"h": 724,
+"ws": [
+480,
+675
+],
+"bg": "#957961"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-26",
+"w": 736,
+"h": 1109,
+"ws": [
+480,
+736
+],
+"bg": "#8a6b4d"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-27",
+"w": 736,
+"h": 682,
+"ws": [
+480,
+736
+],
+"bg": "#877466"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-28",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#877869"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-29",
+"w": 736,
+"h": 1107,
+"ws": [
+480,
+736
+],
+"bg": "#716255"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-30",
+"w": 640,
+"h": 640,
+"ws": [
+480,
+640
+],
+"bg": "#c5b29e"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-31",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#aea499"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-32",
+"w": 735,
+"h": 712,
+"ws": [
+480,
+735
+],
+"bg": "#7a6b5f"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-33",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#9c8773"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-34",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b19371"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-35",
+"w": 722,
+"h": 885,
+"ws": [
+480,
+722
+],
+"bg": "#8f8070"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-36",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#947e75"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-37",
+"w": 721,
+"h": 712,
+"ws": [
+480,
+721
+],
+"bg": "#755237"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-38",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9e9386"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-39",
+"w": 735,
+"h": 716,
+"ws": [
+480,
+735
+],
+"bg": "#9b8168"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-40",
+"w": 736,
+"h": 850,
+"ws": [
+480,
+736
+],
+"bg": "#a99f93"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-41",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#907e6e"
+},
+{
+"f": "ke-tivi-treo-tuong-hai-phong-42",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#7e7b7b"
+}
+],
+"vach-tivi-kem-tu-ke": [
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-01",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9e8e81"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-02",
+"w": 735,
+"h": 716,
+"ws": [
+480,
+735
+],
+"bg": "#9b8168"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-03",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9e9386"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-04",
+"w": 736,
+"h": 850,
+"ws": [
+480,
+736
+],
+"bg": "#a99f93"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-05",
+"w": 735,
+"h": 836,
+"ws": [
+480,
+735
+],
+"bg": "#988a81"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-06",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#9e846a"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-07",
+"w": 736,
+"h": 1051,
+"ws": [
+480,
+736
+],
+"bg": "#957c63"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-08",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#82654a"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-09",
+"w": 721,
+"h": 712,
+"ws": [
+480,
+721
+],
+"bg": "#755237"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8c7361"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-11",
+"w": 736,
+"h": 613,
+"ws": [
+480,
+736
+],
+"bg": "#a2988b"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-12",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#907e6e"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-13",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#887360"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-14",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#827266"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-15",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#7e7b7b"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-16",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a59483"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-17",
+"w": 735,
+"h": 686,
+"ws": [
+480,
+735
+],
+"bg": "#786b60"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-18",
+"w": 735,
+"h": 630,
+"ws": [
+480,
+735
+],
+"bg": "#92765c"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-19",
+"w": 600,
+"h": 1066,
+"ws": [
+480,
+600
+],
+"bg": "#b59d88"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-20",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#8e7661"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-21",
+"w": 736,
+"h": 908,
+"ws": [
+480,
+736
+],
+"bg": "#bea38a"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-22",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#98806a"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-23",
+"w": 735,
+"h": 773,
+"ws": [
+480,
+735
+],
+"bg": "#8a7a6d"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-24",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#a08b7a"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-25",
+"w": 735,
+"h": 689,
+"ws": [
+480,
+735
+],
+"bg": "#776458"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-26",
+"w": 736,
+"h": 917,
+"ws": [
+480,
+736
+],
+"bg": "#a4988e"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-27",
+"w": 736,
+"h": 917,
+"ws": [
+480,
+736
+],
+"bg": "#88715f"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-28",
+"w": 620,
+"h": 514,
+"ws": [
+480,
+620
+],
+"bg": "#755f4d"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-29",
+"w": 735,
+"h": 916,
+"ws": [
+480,
+735
+],
+"bg": "#9f7e5f"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-30",
+"w": 736,
+"h": 682,
+"ws": [
+480,
+736
+],
+"bg": "#877466"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-31",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b19a83"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-32",
+"w": 640,
+"h": 640,
+"ws": [
+480,
+640
+],
+"bg": "#c5b29e"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-33",
+"w": 718,
+"h": 755,
+"ws": [
+480,
+718
+],
+"bg": "#9b866f"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-34",
+"w": 735,
+"h": 924,
+"ws": [
+480,
+735
+],
+"bg": "#977e69"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-35",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#857263"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-36",
+"w": 736,
+"h": 935,
+"ws": [
+480,
+736
+],
+"bg": "#a09180"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-37",
+"w": 735,
+"h": 712,
+"ws": [
+480,
+735
+],
+"bg": "#7a6b5f"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-38",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#7f6d5e"
+},
+{
+"f": "vach-tivi-kem-tu-ke-hai-phong-39",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#705a41"
+}
+],
+"tu-giay-am-tuong": [
+{
+"f": "tu-giay-am-tuong-hai-phong-01",
+"w": 736,
+"h": 982,
+"ws": [
+480,
+736
+],
+"bg": "#a7947d"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-02",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#b2987f"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-03",
+"w": 736,
+"h": 895,
+"ws": [
+480,
+736
+],
+"bg": "#bc9d87"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-04",
+"w": 736,
+"h": 865,
+"ws": [
+480,
+736
+],
+"bg": "#8b7461"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-05",
+"w": 736,
+"h": 866,
+"ws": [
+480,
+736
+],
+"bg": "#b8aa9c"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-06",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#9b9387"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-07",
+"w": 735,
+"h": 866,
+"ws": [
+480,
+735
+],
+"bg": "#98897d"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-08",
+"w": 564,
+"h": 668,
+"ws": [
+480,
+564
+],
+"bg": "#a29696"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-09",
+"w": 736,
+"h": 915,
+"ws": [
+480,
+736
+],
+"bg": "#978d83"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-10",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#a59c94"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-11",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#938073"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-12",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#826757"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-13",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#a57f5f"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-14",
+"w": 675,
+"h": 1038,
+"ws": [
+480,
+675
+],
+"bg": "#9d7450"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-15",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9d7551"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-16",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#86746a"
+},
+{
+"f": "tu-giay-am-tuong-hai-phong-17",
+"w": 736,
+"h": 976,
+"ws": [
+480,
+736
+],
+"bg": "#9d846c"
+}
+],
+"tu-giay-co-ghe-ngoi": [
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#bfad9c"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8a8887"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#80766e"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8f897e"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-05",
+"w": 736,
+"h": 693,
+"ws": [
+480,
+736
+],
+"bg": "#b3a193"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-06",
+"w": 736,
+"h": 534,
+"ws": [
+480,
+736
+],
+"bg": "#bcae9f"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-07",
+"w": 736,
+"h": 978,
+"ws": [
+480,
+736
+],
+"bg": "#bfa38c"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-08",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9d7551"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-09",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#a57f5f"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-10",
+"w": 735,
+"h": 919,
+"ws": [
+480,
+735
+],
+"bg": "#86746a"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-11",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#938073"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-12",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#a59c94"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-13",
+"w": 736,
+"h": 589,
+"ws": [
+480,
+736
+],
+"bg": "#9b9387"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-14",
+"w": 736,
+"h": 866,
+"ws": [
+480,
+736
+],
+"bg": "#b8aa9c"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-15",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#b2987f"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-16",
+"w": 736,
+"h": 865,
+"ws": [
+480,
+736
+],
+"bg": "#8b7461"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-17",
+"w": 736,
+"h": 895,
+"ws": [
+480,
+736
+],
+"bg": "#bc9d87"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-18",
+"w": 736,
+"h": 915,
+"ws": [
+480,
+736
+],
+"bg": "#978d83"
+},
+{
+"f": "tu-giay-co-ghe-ngoi-hai-phong-19",
+"w": 564,
+"h": 668,
+"ws": [
+480,
+564
+],
+"bg": "#a29696"
+}
+],
+"tu-giay-canh-lat": [
+{
+"f": "tu-giay-canh-lat-hai-phong-01",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#afa9a4"
+},
+{
+"f": "tu-giay-canh-lat-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ad9d93"
+},
+{
+"f": "tu-giay-canh-lat-hai-phong-03",
+"w": 735,
+"h": 1378,
+"ws": [
+480,
+735
+],
+"bg": "#a69a8e"
+},
+{
+"f": "tu-giay-canh-lat-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b79f90"
+},
+{
+"f": "tu-giay-canh-lat-hai-phong-05",
+"w": 564,
+"h": 840,
+"ws": [
+480,
+564
+],
+"bg": "#d5d5d5"
+},
+{
+"f": "tu-giay-canh-lat-hai-phong-06",
+"w": 675,
+"h": 1038,
+"ws": [
+480,
+675
+],
+"bg": "#9d7450"
+}
+],
+"ban-lam-viec-lien-gia-sach": [
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#998879"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ab9a8c"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-03",
+"w": 690,
+"h": 960,
+"ws": [
+480,
+690
+],
+"bg": "#9f917f"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-04",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#918274"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-05",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#b8a18f"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-06",
+"w": 735,
+"h": 755,
+"ws": [
+480,
+735
+],
+"bg": "#a89989"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-07",
+"w": 736,
+"h": 919,
+"ws": [
+480,
+736
+],
+"bg": "#978c80"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-08",
+"w": 735,
+"h": 902,
+"ws": [
+480,
+735
+],
+"bg": "#a2968c"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-09",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#977d66"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-10",
+"w": 736,
+"h": 868,
+"ws": [
+480,
+736
+],
+"bg": "#a5835e"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-11",
+"w": 736,
+"h": 805,
+"ws": [
+480,
+736
+],
+"bg": "#bc9980"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-12",
+"w": 736,
+"h": 844,
+"ws": [
+480,
+736
+],
+"bg": "#867467"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-13",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a6927b"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-14",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a19384"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-15",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#847467"
+},
+{
+"f": "ban-lam-viec-lien-gia-sach-hai-phong-16",
+"w": 512,
+"h": 768,
+"ws": [
+480,
+512
+],
+"bg": "#988575"
+}
+],
+"ban-hoc-tre-em": [
+{
+"f": "ban-hoc-tre-em-hai-phong-01",
+"w": 736,
+"h": 1126,
+"ws": [
+480,
+736
+],
+"bg": "#bc9a81"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-02",
+"w": 736,
+"h": 752,
+"ws": [
+480,
+736
+],
+"bg": "#bda599"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-03",
+"w": 612,
+"h": 918,
+"ws": [
+480,
+612
+],
+"bg": "#ac9891"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-04",
+"w": 736,
+"h": 1084,
+"ws": [
+480,
+736
+],
+"bg": "#c5a597"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-05",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9d8a7f"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-06",
+"w": 736,
+"h": 919,
+"ws": [
+480,
+736
+],
+"bg": "#b59e8f"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-07",
+"w": 736,
+"h": 914,
+"ws": [
+480,
+736
+],
+"bg": "#ba9f95"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-08",
+"w": 729,
+"h": 1294,
+"ws": [
+480,
+729
+],
+"bg": "#baa19b"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-09",
+"w": 564,
+"h": 846,
+"ws": [
+480,
+564
+],
+"bg": "#8b746f"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-10",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#85736a"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-11",
+"w": 736,
+"h": 762,
+"ws": [
+480,
+736
+],
+"bg": "#9c9892"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-12",
+"w": 735,
+"h": 799,
+"ws": [
+480,
+735
+],
+"bg": "#888577"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-13",
+"w": 736,
+"h": 712,
+"ws": [
+480,
+736
+],
+"bg": "#a29d96"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-14",
+"w": 736,
+"h": 669,
+"ws": [
+480,
+736
+],
+"bg": "#a49184"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-15",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#8e8573"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-16",
+"w": 736,
+"h": 980,
+"ws": [
+480,
+736
+],
+"bg": "#8f8b85"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-17",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#99887e"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-18",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#8d7f73"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-19",
+"w": 736,
+"h": 981,
+"ws": [
+480,
+736
+],
+"bg": "#978a80"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-20",
+"w": 625,
+"h": 775,
+"ws": [
+480,
+625
+],
+"bg": "#99836b"
+},
+{
+"f": "ban-hoc-tre-em-hai-phong-21",
+"w": 649,
+"h": 873,
+"ws": [
+480,
+649
+],
+"bg": "#9c8e8a"
+}
+],
+"ban-lam-viec-gan-tuong": [
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-01",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#bdbbb5"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a39589"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-03",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#908275"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-04",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#7f705f"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-05",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a89681"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-06",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9b866c"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-07",
+"w": 512,
+"h": 768,
+"ws": [
+480,
+512
+],
+"bg": "#988575"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-08",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a19384"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-09",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#847467"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-10",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a59884"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-11",
+"w": 720,
+"h": 1280,
+"ws": [
+480,
+720
+],
+"bg": "#908479"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-12",
+"w": 679,
+"h": 679,
+"ws": [
+480,
+679
+],
+"bg": "#c5a27e"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-13",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a6927b"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-14",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#c7ae93"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-15",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b18d69"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-16",
+"w": 736,
+"h": 853,
+"ws": [
+480,
+736
+],
+"bg": "#878a84"
+},
+{
+"f": "ban-lam-viec-gan-tuong-hai-phong-17",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#bf9974"
+}
+],
+"sofa-goc-chu-l": [
+{
+"f": "sofa-goc-chu-l-hai-phong-01",
+"w": 700,
+"h": 708,
+"ws": [
+480,
+700
+],
+"bg": "#bda78c"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-02",
+"w": 719,
+"h": 497,
+"ws": [
+480,
+719
+],
+"bg": "#a3a09b"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b5a793"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-04",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#817b72"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-05",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#97887a"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-06",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#999193"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#91867c"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-08",
+"w": 700,
+"h": 700,
+"ws": [
+480,
+700
+],
+"bg": "#786f6c"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#958b82"
+},
+{
+"f": "sofa-goc-chu-l-hai-phong-10",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#aea9a2"
+}
+],
+"sofa-vang": [
+{
+"f": "sofa-vang-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#bfad94"
+},
+{
+"f": "sofa-vang-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b6b0ac"
+},
+{
+"f": "sofa-vang-hai-phong-03",
+"w": 735,
+"h": 947,
+"ws": [
+480,
+735
+],
+"bg": "#c1b7ad"
+},
+{
+"f": "sofa-vang-hai-phong-04",
+"w": 671,
+"h": 381,
+"ws": [
+480,
+671
+],
+"bg": "#a19080"
+},
+{
+"f": "sofa-vang-hai-phong-05",
+"w": 735,
+"h": 489,
+"ws": [
+480,
+735
+],
+"bg": "#a08f83"
+},
+{
+"f": "sofa-vang-hai-phong-06",
+"w": 735,
+"h": 588,
+"ws": [
+480,
+735
+],
+"bg": "#ad896e"
+},
+{
+"f": "sofa-vang-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a99e96"
+},
+{
+"f": "sofa-vang-hai-phong-08",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a39381"
+},
+{
+"f": "sofa-vang-hai-phong-09",
+"w": 736,
+"h": 722,
+"ws": [
+480,
+736
+],
+"bg": "#a59c92"
+},
+{
+"f": "sofa-vang-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a1a19c"
+},
+{
+"f": "sofa-vang-hai-phong-11",
+"w": 735,
+"h": 520,
+"ws": [
+480,
+735
+],
+"bg": "#857f7d"
+},
+{
+"f": "sofa-vang-hai-phong-12",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#d3c6ba"
+},
+{
+"f": "sofa-vang-hai-phong-13",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#b0afa8"
+}
+],
+"tu-lavabo-chong-am": [
+{
+"f": "tu-lavabo-chong-am-hai-phong-01",
+"w": 696,
+"h": 978,
+"ws": [
+480,
+696
+],
+"bg": "#9b8168"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-02",
+"w": 704,
+"h": 1024,
+"ws": [
+480,
+704
+],
+"bg": "#937c68"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-03",
+"w": 735,
+"h": 1041,
+"ws": [
+480,
+735
+],
+"bg": "#a99c8e"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-04",
+"w": 736,
+"h": 722,
+"ws": [
+480,
+736
+],
+"bg": "#9a8470"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-05",
+"w": 736,
+"h": 1107,
+"ws": [
+480,
+736
+],
+"bg": "#725540"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-06",
+"w": 736,
+"h": 1308,
+"ws": [
+480,
+736
+],
+"bg": "#beaa96"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-07",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#767268"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-08",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ac977d"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8e8079"
+},
+{
+"f": "tu-lavabo-chong-am-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#908375"
+}
+],
+"tu-may-giat-logia": [
+{
+"f": "tu-may-giat-logia-hai-phong-01",
+"w": 480,
+"h": 880,
+"ws": [
+480
+],
+"bg": "#a59c8f"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-02",
+"w": 736,
+"h": 1271,
+"ws": [
+480,
+736
+],
+"bg": "#7f7976"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-03",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#a39589"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-04",
+"w": 503,
+"h": 711,
+"ws": [
+480,
+503
+],
+"bg": "#a29185"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-05",
+"w": 736,
+"h": 742,
+"ws": [
+480,
+736
+],
+"bg": "#6c6e73"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-06",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9e9994"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-07",
+"w": 600,
+"h": 900,
+"ws": [
+480,
+600
+],
+"bg": "#b2afab"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-08",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#b9b1a7"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-09",
+"w": 600,
+"h": 600,
+"ws": [
+480,
+600
+],
+"bg": "#9b9994"
+},
+{
+"f": "tu-may-giat-logia-hai-phong-10",
+"w": 736,
+"h": 756,
+"ws": [
+480,
+736
+],
+"bg": "#a4a19d"
+}
+],
+"tu-ruou-phong-an": [
+{
+"f": "tu-ruou-phong-an-hai-phong-01",
+"w": 736,
+"h": 492,
+"ws": [
+480,
+736
+],
+"bg": "#b89e87"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-02",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#867563"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-03",
+"w": 736,
+"h": 735,
+"ws": [
+480,
+736
+],
+"bg": "#8e6841"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-04",
+"w": 736,
+"h": 1097,
+"ws": [
+480,
+736
+],
+"bg": "#5b4f44"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-05",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#b8ab9e"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-06",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8c8883"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-07",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#bcaa99"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-08",
+"w": 736,
+"h": 611,
+"ws": [
+480,
+736
+],
+"bg": "#ab9d93"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#958682"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-10",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ab9a88"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-11",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#ac957e"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-12",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8d8984"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-13",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#978385"
+},
+{
+"f": "tu-ruou-phong-an-hai-phong-14",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#94775e"
+}
+],
+"ke-trang-tri-phong-khach": [
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-01",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#82766c"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-02",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#8c867f"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-03",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#9d8a78"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-04",
+"w": 736,
+"h": 917,
+"ws": [
+480,
+736
+],
+"bg": "#8e857f"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-05",
+"w": 721,
+"h": 712,
+"ws": [
+480,
+721
+],
+"bg": "#755237"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-06",
+"w": 736,
+"h": 920,
+"ws": [
+480,
+736
+],
+"bg": "#9e8e81"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-07",
+"w": 735,
+"h": 716,
+"ws": [
+480,
+735
+],
+"bg": "#9b8168"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-08",
+"w": 736,
+"h": 613,
+"ws": [
+480,
+736
+],
+"bg": "#a2988b"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-09",
+"w": 736,
+"h": 736,
+"ws": [
+480,
+736
+],
+"bg": "#887360"
+},
+{
+"f": "ke-trang-tri-phong-khach-hai-phong-10",
+"w": 736,
+"h": 1104,
+"ws": [
+480,
+736
+],
+"bg": "#a59483"
+}
+]
+}
