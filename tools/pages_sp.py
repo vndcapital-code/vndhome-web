@@ -18,7 +18,11 @@ def ph(name, icon="cube"):
     return (f'<div class="ph" role="img" aria-label="Ảnh thật {esc(name)} đang cập nhật">{ic(icon, 40)}'
             f'<b>Ảnh thật đang cập nhật</b><span>Nhắn Zalo để xem ảnh công trình VND Home đã làm cho mẫu này.</span></div>')
 
-def imgs(p): return KM.get(p["slug"], [])
+KH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "khohero.json")))
+def imgs(p):
+    # Ảnh đầu trang đứng đầu danh sách; mỗi mẫu một ảnh đầu trang riêng, không trùng mẫu khác
+    L = KM.get(p["slug"], []); h = KH.get(p["slug"], 0)
+    return [L[h]] + L[:h] + L[h+1:] if L else L
 def iurl(m, w=None): return f'/img/sp/{m["f"]}-{w or m["w"]}.webp'
 def alt(p, i):
     # Từ khóa thô cho tìm kiếm ảnh: tên mẫu + nơi hợp + thương hiệu + Hải Phòng
