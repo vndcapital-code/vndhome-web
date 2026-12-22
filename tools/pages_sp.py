@@ -33,14 +33,24 @@ def simg(m, a, sizes="(max-width: 760px) 100vw, 50vw", eager=False):
 def cover(p, icon, eager=False, sizes="(max-width: 760px) 100vw, 33vw"):
     L = imgs(p)
     return simg(L[0], alt(p, 1), sizes, eager) if L else ph(p["name"], icon)
+SHOW = 9  # 1 ảnh lớn + 8 ảnh nhỏ = 3 hàng đều trên máy tính
+GAL_JS = """<div class="lb" id="lb" hidden><button class="lbx" aria-label="Đóng">×</button><button class="lbp" aria-label="Ảnh trước">‹</button><img alt=""><button class="lbn" aria-label="Ảnh sau">›</button><span class="lbc"></span></div>
+<script>(function(){var g=document.querySelector('.gal');if(!g)return;var b=document.getElementById('gm');if(b)b.onclick=function(){g.classList.add('all');b.remove()};
+var L=[].slice.call(g.querySelectorAll('a')),lb=document.getElementById('lb'),im=lb.querySelector('img'),c=lb.querySelector('.lbc'),i=0;
+function show(k){i=(k+L.length)%L.length;im.src=L[i].href;im.alt=L[i].querySelector('img').alt;c.textContent=(i+1)+' / '+L.length}
+function close(){lb.hidden=true;document.body.style.overflow=''}
+L.forEach(function(a,k){a.onclick=function(e){e.preventDefault();show(k);lb.hidden=false;document.body.style.overflow='hidden'}});
+lb.querySelector('.lbx').onclick=close;lb.querySelector('.lbp').onclick=function(){show(i-1)};lb.querySelector('.lbn').onclick=function(){show(i+1)};
+lb.onclick=function(e){if(e.target===lb)close()};document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)})})();</script>"""
 def gallery(p):
     L = imgs(p)
-    if not L: return ""
-    fig = "".join(f'<figure><a href="{iurl(m)}">{simg(m, alt(p, i), "(max-width: 760px) 50vw, 25vw")}</a><figcaption>{cap(p, i)}</figcaption></figure>'
+    if len(L) < 2: return ""
+    fig = "".join(f'<figure{" class=x" if i > SHOW else ""}><a href="{iurl(m)}">{simg(m, alt(p, i), "(max-width: 760px) 100vw, 50vw" if i == 1 else "(max-width: 760px) 50vw, 25vw")}</a></figure>'
                   for i, m in enumerate(L, 1))
+    more = f'<p class="gmw"><button class="btn b-ln" id="gm" type="button">Xem thêm {len(L) - SHOW} mẫu</button></p>' if len(L) > SHOW else ""
     return (f'<section class="sec paper"><div class="wrap"><div class="head"><h2>Ảnh mẫu {lc(p["name"])}</h2>'
-            f'<p class="lead mut">{len(L)} mẫu thiết kế tham khảo. Anh chị chọn kiểu ưng ý, VND Home dựng 3D theo kích thước thật rồi mới sản xuất. Muốn xem ảnh công trình thật đã làm, nhắn Zalo.</p></div>'
-            f'<div class="gal">{fig}</div></div></section>')
+            f'<p class="lead mut">{len(L)} mẫu thiết kế tham khảo. Bấm vào ảnh để xem lớn. Anh chị chọn kiểu ưng ý, VND Home dựng 3D theo kích thước thật rồi mới sản xuất.</p></div>'
+            f'<div class="gal{" f" if len(L) >= 3 else ""}">{fig}</div>{more}</div></section>')
 def img_schema(p):
     return [{"@type": "ImageObject", "contentUrl": DOMAIN + iurl(m), "url": DOMAIN + iurl(m), "name": alt(p, i), "caption": cap(p, i),
              "width": m["w"], "height": m["h"], "encodingFormat": "image/webp", **({"representativeOfPage": True} if i == 1 else {})}
@@ -93,7 +103,7 @@ def prod_page(p):
     rel = "".join(f'<a href="{ppath(x)}"><b style="font-size:17px">{x["name"]}</b><span>{x["short"]}</span></a>' for x in sib)
     crumbs = [("Sản phẩm", HUB), (cname, cpath(p["cat"])), (p["name"], ppath(p))]
     body = f'''<section class="phero"><div class="wrap grid2"><div>{crumbs_html(crumbs)}<p class="kick">{cname}</p><h1>{p["name"]}</h1><p class="lead">{p["short"]} {"Làm theo kích thước phòng, kèm gói nội thất VND Home." if p["cat"] == "sofa" else "Đóng theo kích thước nhà anh chị tại xưởng VND Home Hải Phòng."}</p>
-<div class="btns"><a class="btn b-or" href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",18)}Nhận báo giá mẫu này</a><a class="btn b-ln" href="tel:{TEL}">{ic("phone",18)}{PHONE}</a></div></div>{cover(p, icon, True, "(max-width: 760px) 100vw, 50vw")}</div></section>
+<div class="btns"><a class="btn b-or" href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",18)}Nhận báo giá mẫu này</a><a class="btn b-ln" href="tel:{TEL}">{ic("phone",18)}{PHONE}</a></div></div><div class="himg">{cover(p, icon, True, "(max-width: 760px) 100vw, 50vw")}</div></div></section>
 <section class="sec"><div class="wrap grid2"><div><h2>Giới thiệu mẫu</h2>{intro}</div><div><h2>Thông số tham khảo</h2><table class="spec"><tbody>{spec}</tbody></table><p class="small mut" style="margin-top:10px">Số đo phổ biến để tham khảo. Kích thước thật đo tận nơi theo từng công trình.</p></div></div></section>
 {gallery(p)}
 <section class="sec paper"><div class="wrap grid2"><div><h2>Hợp với</h2><ul class="checks">{fit}</ul></div><div><h2>Anh chị có thể chọn</h2><ul class="checks">{cus}</ul></div></div></section>
@@ -103,7 +113,7 @@ def prod_page(p):
     desc = (f'{p["name"]} làm kèm gói nội thất VND Home Hải Phòng. {p["short"]} 3D miễn phí cả phòng.' if p['cat'] == 'sofa' else f'{p["name"]} đóng theo yêu cầu tại xưởng VND Home Hải Phòng. {p["short"]} Đo tận nơi, 3D miễn phí, cắt CNC, lắp đặt tận nhà.')
     if len(desc) > 165: desc = desc[:162].rsplit(" ", 1)[0] + "…"
     return {"path": ppath(p), "title": f'{p["name"]} {"làm theo kích thước" if p["cat"] == "sofa" else "đóng theo yêu cầu"} | VND Home Hải Phòng', "desc": desc,
-            "body": body, "faq": p["faq"], "crumbs": crumbs, "ptype": "ItemPage", "schema": img_schema(p),
+            "body": body, "faq": p["faq"], "crumbs": crumbs, "ptype": "ItemPage", "schema": img_schema(p), **({"js": GAL_JS} if imgs(p) else {}),
             "imgs": [(DOMAIN + iurl(m), alt(p, i)) for i, m in enumerate(imgs(p), 1)],
             **({"og": (DOMAIN + iurl(imgs(p)[0]), imgs(p)[0]["w"], imgs(p)[0]["h"], alt(p, 1))} if imgs(p) else {})}
 
