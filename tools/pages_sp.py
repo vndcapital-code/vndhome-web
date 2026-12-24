@@ -113,9 +113,9 @@ def img_schema(p):
              "width": m["w"], "height": m["h"], "encodingFormat": "image/webp", **({"representativeOfPage": True} if i == 1 else {})}
             for i, m in enumerate(imgs(p), 1)]
 
-def pcard(p):
+def pcard(p, eager=False):
     icon = CAT[p["cat"]][4]
-    return (f'<a class="card" href="{ppath(p)}">{cover(p, icon)}<div class="tx"><h3>{p["name"]}</h3>'
+    return (f'<a class="card" href="{ppath(p)}">{cover(p, icon, eager)}<div class="tx"><h3>{p["name"]}</h3>'
             f'<p>{p["short"]}</p><span class="more">Xem chi tiết {ic("arrow",16)}</span></div></a>')
 
 def itemlist(name, items):
@@ -141,7 +141,7 @@ def cat_page(c):
     body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Sản phẩm", HUB), (name, cpath(c))])}<p class="kick">Kho sản phẩm</p><h1>Các mẫu {gx(c, name)} đóng theo yêu cầu</h1>
 <p class="lead">{d} Tất cả làm theo kích thước thật của nhà anh chị, xem bản 3D trước khi sản xuất.</p>
 <div class="btns"><a class="btn b-or" href="{ZALO}" rel="nofollow noopener" target="_blank">{ic("chat",18)}Nhận 3D miễn phí</a><a class="btn b-ln" href="tel:{TEL}">{ic("phone",18)}{PHONE}</a></div></div></section>
-<section class="sec" style="padding-top:8px"><div class="wrap"><div class="grid3">{"".join(pcard(p) for p in items)}</div>
+<section class="sec" style="padding-top:8px"><div class="wrap"><div class="head"><h2>{len(items)} mẫu {lc(name)} của VND Home</h2></div><div class="grid3">{"".join(pcard(p, i == 0) for i, p in enumerate(items))}</div>
 <p style="margin-top:28px">Xem cách làm, vật liệu và câu hỏi thường gặp về {lc(name)} tại trang <a href="{svc}">{name} VND Home</a>. Giá tham khảo theo mét dài, m² có ở <a href="/bang-gia-noi-that/">bảng giá nội thất</a>.</p></div></section>
 <section class="sec paper"><div class="wrap"><div class="head"><h2>Nhóm sản phẩm khác</h2></div><div class="areas">{"".join(f'<a href="{cpath(x)}"><b>{n}</b><span>{dd}</span></a>' for x, n, s, dd, i in CATS if x != c)}</div></div></section>
 {cta()}'''
