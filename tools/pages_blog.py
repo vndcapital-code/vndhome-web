@@ -115,7 +115,7 @@ def kinh_nghiem():
 def blog_hub():
     items = "".join(f'<a class="card" href="{p}">{pic(img, t, "(max-width: 560px) 100vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>' for p, t, d, img in ARTS)
     body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/")])}<p class="kick">Kiến thức nội thất</p><h1>Kiến thức làm nội thất gỗ MDF</h1><p class="lead">Viết từ kinh nghiệm xưởng: chọn ván, tính chi phí, chọn kiểu tủ bếp, chuẩn bị và nghiệm thu nội thất chung cư.</p></div></section>
-<section class="sec"><div class="wrap"><div class="grid3">{items}</div></div></section>{cta()}'''
+<section class="sec"><div class="wrap"><div class="head"><h2>Bài viết từ xưởng VND Home</h2></div><div class="grid3">{items.replace('loading="lazy"', 'loading="eager" fetchpriority="high"', 1)}</div></div></section>{cta()}'''
     return {"path": "/kien-thuc/", "title": "Kiến thức nội thất gỗ MDF – Chọn ván, tính chi phí, tủ bếp | VND Home",
             "desc": "Kiến thức làm nội thất gỗ MDF từ xưởng VND Home Hải Phòng: MDF chống ẩm, chi phí nội thất chung cư, chọn tủ bếp chữ I, L, U, kinh nghiệm nghiệm thu.",
             "body": body, "crumbs": [("Kiến thức", "/kien-thuc/")], "ptype": "CollectionPage"}

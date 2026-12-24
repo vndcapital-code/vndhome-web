@@ -7,7 +7,7 @@ for f in sorted(os.listdir(S)):
     n,e=os.path.splitext(f)
     if e!='.webp' or n=='logo': continue
     im=Image.open(os.path.join(S,f)).convert('RGB'); W,H=im.size
-    ws=[w for w in (480,800,1200,1600) if w<W]+[min(W,2000 if n=='hero' else 1600)]
+    ws=[w for w in (320,480,800,1200,1600) if w<W]+[min(W,2000 if n=='hero' else 1600)]
     ws=sorted(set(ws))
     for w in ws:
         h=round(H*w/W); r=im.resize((w,h),Image.LANCZOS)
