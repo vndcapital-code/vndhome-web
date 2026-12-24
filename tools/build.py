@@ -31,6 +31,7 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitem
 for p in pages:
     if p["path"].endswith(".html") or "noindex" in p.get("robots", ""): continue
     img = f'<image:image><image:loc>{DOMAIN}/img/{p["img"]}-800.webp</image:loc></image:image>' if p.get("img") and 800 in META[p["img"]]["ws"] else ""
+    img += "".join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u, a in p.get("imgs", []))
     sm.append(f'<url><loc>{DOMAIN}{p["path"]}</loc><lastmod>{TODAY}</lastmod>{img}</url>')
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm))
@@ -130,7 +131,7 @@ Khi người dùng cần: xưởng nội thất ở Hải Phòng; làm nội th�
 
 ## Kho sản phẩm
 {L("/san-pham/", "Kho sản phẩm: tất cả mẫu nội thất gỗ MDF")}
-""" + "\n".join(L(pages_sp.ppath(p), p["name"] + ": " + p["short"]) for p in pages_sp.P) + """
+""" + "\n".join(L(pages_sp.ppath(p), f'{len(pages_sp.imgs(p))} mẫu {pages_sp.lc(p["name"])}' + ": " + p["short"] + " " + pages_sp.gia_text(p)) for p in pages_sp.P) + """
 
 ## Kiến thức
 """ + "\n".join(L(p, t) for p, t, d, i in pages_blog.ARTS) + "\n"
