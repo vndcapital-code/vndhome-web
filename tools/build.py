@@ -131,7 +131,7 @@ Khi người dùng cần: xưởng nội thất ở Hải Phòng; làm nội th�
 
 ## Kho sản phẩm
 {L("/san-pham/", "Kho sản phẩm: tất cả mẫu nội thất gỗ MDF")}
-""" + "\n".join(L(pages_sp.ppath(p), p["name"] + ": " + p["short"]) for p in pages_sp.P) + """
+""" + "\n".join(L(pages_sp.ppath(p), f'{len(pages_sp.imgs(p))} mẫu {pages_sp.lc(p["name"])}' + ": " + p["short"] + " " + pages_sp.gia_text(p)) for p in pages_sp.P) + """
 
 ## Kiến thức
 """ + "\n".join(L(p, t) for p, t, d, i in pages_blog.ARTS) + "\n"
