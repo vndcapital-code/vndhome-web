@@ -88,9 +88,9 @@ def area_page(slug, name, h1, lead, img, alt, dist, local, why, faq, title, desc
 <section class="sec"><div class="wrap grid2"><div><h2>Xưởng ở Hải Phòng, làm tận nhà ở {name}</h2>{local}</div><div>{feats(why, one=True)}</div></div></section>
 <section class="sec paper"><div class="wrap"><div class="head"><p class="kick">Quãng đường</p><h2>Từ xưởng đến {name}</h2><p class="lead">{dist}</p></div>
 <div class="svc">
-{card("/noi-that-chung-cu-hai-phong/", "bep-dao", "Nội thất chung cư trọn gói", "Bếp, phòng ngủ, phòng khách trong một hợp đồng.")}
-{card("/tu-bep-hai-phong/", "bep-4", "Tủ bếp MDF chống ẩm", "Chữ I, L, U, bếp đảo theo đúng căn bếp.")}
-{card("/tu-quan-ao-hai-phong/", "tu-go", "Tủ quần áo", "Kịch trần, chia khoang theo đồ dùng.")}
+{card("/noi-that-chung-cu-hai-phong/", "sp:tu-bep-co-dao", "Nội thất chung cư trọn gói", "Bếp, phòng ngủ, phòng khách trong một hợp đồng.")}
+{card("/tu-bep-hai-phong/", "sp:tu-bep-chu-l", "Tủ bếp MDF chống ẩm", "Chữ I, L, U, bếp đảo theo đúng căn bếp.")}
+{card("/tu-quan-ao-hai-phong/", "sp:tu-ao-canh-mo-kich-tran", "Tủ quần áo", "Kịch trần, chia khoang theo đồ dùng.")}
 </div></div></section>
 {steps_sec(cls="")}{faq_html(faq)}{cta()}'''
     sch = [service_schema(f"Thi công nội thất gỗ MDF tại {name}", path, desc)]
