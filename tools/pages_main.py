@@ -2,7 +2,8 @@
 from vnd import *
 
 def card(u, img, t, d, more="Xem chi tiết"):
-    return f'<a class="card" href="{u}">{pic(img, t, "(max-width: 560px) 100vw, (max-width: 900px) 50vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">{more} {ic("arrow",16)}</span></div></a>'
+    sz = "(max-width: 560px) 100vw, (max-width: 900px) 50vw, 380px"
+    return f'<a class="card" href="{u}">{kpic(img[3:], t, sz) if img.startswith("sp:") else pic(img, t, sz)}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">{more} {ic("arrow",16)}</span></div></a>'
 
 def feats(items, dark=False, one=False):
     return f'<div class="feat{" one" if one else ""}">' + "".join(f'<div>{ic(i,30)}<h3>{t}</h3><p>{d}</p></div>' for i, t, d in items) + "</div>"
@@ -69,12 +70,12 @@ def home():
 
 <section class="sec paper"><div class="wrap"><div class="head"><p class="kick">Dịch vụ</p><h2>Nội thất gỗ MDF cho từng không gian</h2><p class="lead">Từ một chiếc tủ bếp đến nội thất trọn gói cả căn hộ, một đầu mối từ đo đạc đến bàn giao.</p></div>
 <div class="svc">
-{card("/noi-that-chung-cu-hai-phong/", "bep-dao", "Nội thất chung cư trọn gói", "Một hợp đồng cho cả căn: bếp, phòng ngủ, phòng khách, lô gia.")}
-{card("/tu-bep-hai-phong/", "bep-4", "Tủ bếp MDF chống ẩm", "Chữ I, L, U, bếp đảo. Đo theo vị trí bếp từ, hút mùi, chậu rửa.")}
-{card("/tu-quan-ao-hai-phong/", "tu-go", "Tủ quần áo", "Kịch trần, cánh mở hoặc cánh lùa, chia khoang theo đồ dùng.")}
-{card("/giuong-ngu-hai-phong/", "ngu-2", "Giường ngủ", "Giường 1m6 – 1m8, đầu giường ốp, ngăn kéo dưới gầm.")}
-{card("/ke-tivi-vach-op-hai-phong/", "khach-5", "Kệ tivi và vách ốp", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ màu phòng khách.")}
-{card("/noi-that-nha-pho-hai-phong/", "nha-1", "Nội thất nhà phố", "Nhà ống, nhà liền kề nhiều tầng: tủ bếp, tủ áo, tủ giày, gầm cầu thang.")}
+{card("/noi-that-chung-cu-hai-phong/", "sp:tu-bep-co-dao", "Nội thất chung cư trọn gói", "Một hợp đồng cho cả căn: bếp, phòng ngủ, phòng khách, lô gia.")}
+{card("/tu-bep-hai-phong/", "sp:tu-bep-chu-l", "Tủ bếp MDF chống ẩm", "Chữ I, L, U, bếp đảo. Đo theo vị trí bếp từ, hút mùi, chậu rửa.")}
+{card("/tu-quan-ao-hai-phong/", "sp:tu-ao-canh-mo-kich-tran", "Tủ quần áo", "Kịch trần, cánh mở hoặc cánh lùa, chia khoang theo đồ dùng.")}
+{card("/giuong-ngu-hai-phong/", "sp:giuong-dau-boc-ni", "Giường ngủ", "Giường 1m6 – 1m8, đầu giường ốp, ngăn kéo dưới gầm.")}
+{card("/ke-tivi-vach-op-hai-phong/", "sp:vach-tivi-lam-go", "Kệ tivi và vách ốp", "Vách tivi, vách ốp tường, kệ trang trí đồng bộ màu phòng khách.")}
+{card("/noi-that-nha-pho-hai-phong/", "sp:vach-tivi-kem-tu-ke", "Nội thất nhà phố", "Nhà ống, nhà liền kề nhiều tầng: tủ bếp, tủ áo, tủ giày, gầm cầu thang.")}
 </div>
 <p class="small" style="margin-top:22px">Sản phẩm khác: <a href="/noi-that-tron-goi-hai-phong/">nội thất trọn gói cả nhà</a> · <a href="/ban-tho-go-mdf-hai-phong/">bàn thờ gỗ MDF</a> · <a href="/sofa-hai-phong/">sofa đồng bộ</a> · <a href="/tu-giay-hai-phong/">tủ giày</a> · <a href="/ban-trang-diem-hai-phong/">bàn trang điểm</a> · <a href="/ban-lam-viec-hai-phong/">bàn làm việc, bàn học</a> · <a href="/phong-tho-go-mdf-hai-phong/">kệ thờ, tủ thờ</a> · <a href="/noi-that-van-phong-hai-phong/">nội thất văn phòng</a> · <a href="/noi-that-homestay-ha-long/">homestay, căn hộ cho thuê</a> · Kiến trúc sư, nhà thiết kế: <a href="/hop-tac-kien-truc-su/">hợp tác gia công theo bản vẽ</a> · Nhà thầu: <a href="/gia-cong-noi-that-cho-nha-thau/">gia công đồ gỗ cho công trình</a></p></div></section>
 
