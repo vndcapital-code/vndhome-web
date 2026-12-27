@@ -298,8 +298,8 @@ def kfig(slug, cap):
     return f'<figure style="margin:1.4em 0"><div class="rad" style="aspect-ratio:4/3">{kpic(slug, cap, "(max-width: 800px) 100vw, 760px")}</div><figcaption class="small mut" style="margin-top:8px">{cap} (mẫu tham khảo)</figcaption></figure>'
 
 def bao_gia_ke_tivi():
-    rows = [("43 inch", "khoảng 1,4 m", "≈ 1.750.000 đ"), ("55 inch", "khoảng 1,8 m", "≈ 2.250.000 đ"),
-            ("65 inch", "khoảng 2,0 m", "≈ 2.500.000 đ"), ("75 inch", "khoảng 2,4 m", "≈ 3.000.000 đ")]
+    rows = [("43 inch", "1,4 m", "≈ 1.750.000 đ"), ("55 inch", "1,8 m", "≈ 2.250.000 đ"),
+            ("65 inch", "2,0 m", "≈ 2.500.000 đ"), ("75 inch", "2,4 m", "≈ 3.000.000 đ")]
     tr = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
     body = f"""<h2 id="van-de">Hỏi giá kệ tivi mà không biết so sánh thế nào</h2>
 <p>Kệ tivi làm sẵn thường dài hơn hoặc ngắn hơn bức tường, màu không hợp sàn và tủ. Hỏi giá đóng kệ thì nơi báo theo cái, nơi báo theo mét, không rõ có ngăn kéo hay ray gì. Cách dễ so sánh nhất là tính theo <strong>mét dài</strong>.</p>
@@ -308,7 +308,7 @@ def bao_gia_ke_tivi():
 {kfig("vach-tivi-lam-go", "Vách tivi lam gỗ kèm kệ thấp")}
 <h2 id="theo-co-tivi">Giá kệ tivi theo cỡ tivi</h2>
 <p>Kệ nên dài hơn tivi để cân đối. Bảng dưới lấy chiều dài kệ gợi ý trong bài <a href="/kien-thuc/kich-thuoc-vach-tivi-ke-tivi/">kích thước vách tivi, kệ tivi</a> nhân với giá tham khảo:</p>
-<div class="tw"><table class="tbl"><thead><tr><th>Cỡ tivi</th><th>Chiều dài kệ gợi ý</th><th>Giá tham khảo</th></tr></thead><tbody>{tr}</tbody></table></div>
+<div class="tw"><table class="tbl" style="min-width:0"><thead><tr><th>Cỡ tivi</th><th>Dài kệ</th><th>Giá tham khảo</th></tr></thead><tbody>{tr}</tbody></table></div>
 <p class="small mut">Ví dụ để ước tính nhanh, chưa VAT. Giá chính thức theo báo giá bóc tách sau khi đo.</p>
 <h2 id="vach-tivi">Vách tivi tính giá thế nào?</h2>
 <p>Vách tivi ốp cả mảng tường (lam gỗ, kèm tủ kệ trang trí) khác nhau nhiều về diện tích và kiểu ốp, nên VND Home báo theo <strong>bóc tách sau khi đo</strong>, không dùng một đơn giá chung. Xem các mẫu <a href="/san-pham/ke-tivi-vach-op/vach-tivi-lam-go/">vách tivi lam gỗ</a> và <a href="/san-pham/ke-tivi-vach-op/vach-tivi-kem-tu-ke/">vách tivi kèm tủ kệ</a>.</p>
