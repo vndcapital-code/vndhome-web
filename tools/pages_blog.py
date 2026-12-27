@@ -3,7 +3,7 @@ from vnd import *
 
 ARTS = []
 
-def art(slug, title, h1, desc, img, alt, lead, body, faq):
+def art(slug, title, h1, desc, img, alt, lead, body, faq, ngay="16/12/2026"):
     path = f"/kien-thuc/{slug}/"
     sp = img.startswith("sp:")
     hero = kpic(img[3:], alt, "(max-width: 800px) 100vw, 760px", eager=True) if sp else pic(img, alt, "(max-width: 800px) 100vw, 760px", eager=True)
@@ -11,7 +11,7 @@ def art(slug, title, h1, desc, img, alt, lead, body, faq):
         km = KMETA[img[3:]][KHERO.get(img[3:], 0)]; iu = DOMAIN + f'/img/sp/{km["f"]}-{km["w"]}.webp'
     toc = re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', body)
     toc_html = '<nav class="note" aria-label="Mục lục"><b>Trong bài</b><ul style="margin:.4em 0 0">' + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc) + "</ul></nav>" if toc else ""
-    page_body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/"), (h1 if len(h1) < 60 else h1[:57] + "…", path)])}<p class="kick">Kiến thức nội thất</p><h1 style="max-width:22ch">{h1}</h1><p class="lead">{lead}</p><p class="small mut">VND Home · Cập nhật 16/12/2026</p></div></section>
+    page_body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/"), (h1 if len(h1) < 60 else h1[:57] + "…", path)])}<p class="kick">Kiến thức nội thất</p><h1 style="max-width:22ch">{h1}</h1><p class="lead">{lead}</p><p class="small mut">VND Home · Cập nhật {ngay}</p></div></section>
 <section class="sec" style="padding-top:40px"><div class="wrap"><div class="prose"><div class="rad" style="aspect-ratio:16/9;margin-bottom:28px">{hero}</div>{toc_html}{body}</div></div></section>
 {faq_html(faq, "Hỏi nhanh")}{cta()}'''
     article = {"@type": "Article", "@id": DOMAIN + path + "#bai-viet", "headline": h1, "description": desc, "inLanguage": "vi-VN",

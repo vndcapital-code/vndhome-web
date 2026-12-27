@@ -323,7 +323,7 @@ def bao_gia_ke_tivi():
     return art("bao-gia-ke-tivi-go-mdf", "Giá kệ tivi gỗ MDF 2026: bao nhiêu 1 mét, ví dụ theo cỡ tivi | VND Home",
                "Giá kệ tivi gỗ MDF 2026: bao nhiêu 1 mét, tự tính theo cỡ tivi",
                "Giá kệ tivi gỗ MDF 2026 tại Hải Phòng: từ 1.250.000 đ/mét dài, bảng giá theo tivi 43, 55, 65, 75 inch, cách tính giá vách tivi và yếu tố làm giá thay đổi.",
-               "sp:ke-tivi-treo-tuong", "Kệ tivi treo tường gỗ MDF", "Giá theo mét dài, bảng giá kệ theo cỡ tivi và cách báo giá vách tivi tại xưởng VND Home.", body, faq)
+               "sp:ke-tivi-treo-tuong", "Kệ tivi treo tường gỗ MDF", "Giá theo mét dài, bảng giá kệ theo cỡ tivi và cách báo giá vách tivi tại xưởng VND Home.", body, faq, "27/12/2026")
 
 def gia_ban_tho():
     body = f"""<h2 id="van-de">Đóng bàn thờ cần đúng kích thước, nên khó có một giá chung</h2>
@@ -343,7 +343,7 @@ def gia_ban_tho():
     return art("gia-ban-tho-go-mdf", "Giá bàn thờ treo tường, tủ thờ gỗ MDF: tính theo gì? | VND Home",
                "Giá bàn thờ treo tường, tủ thờ gỗ MDF tính theo gì?",
                "Giá bàn thờ treo tường, tủ thờ đứng, tủ thờ liền tường gỗ MDF tại Hải Phòng: tính theo kiểu, kích thước, ngăn kéo và bề mặt; cách nhận báo giá nhanh.",
-               "sp:ban-tho-treo-tuong", "Bàn thờ treo tường gỗ MDF", "Những yếu tố quyết định giá bàn thờ gỗ MDF và cách nhận giá đúng cho vị trí nhà mình.", body, faq)
+               "sp:ban-tho-treo-tuong", "Bàn thờ treo tường gỗ MDF", "Những yếu tố quyết định giá bàn thờ gỗ MDF và cách nhận giá đúng cho vị trí nhà mình.", body, faq, "27/12/2026")
 
 def bao_hanh_bao_quan():
     body = f"""<h2 id="bao-hanh">Nội thất gỗ MDF ở VND Home bảo hành bao lâu?</h2>
@@ -363,6 +363,6 @@ def bao_hanh_bao_quan():
     return art("bao-hanh-bao-quan-noi-that-go-mdf", "Nội thất gỗ MDF bảo hành bao lâu? Cách bảo quản tủ bền mùa nồm | VND Home",
                "Nội thất gỗ MDF bảo hành bao lâu và cách bảo quản cho bền",
                "Nội thất gỗ MDF tại VND Home bảo hành 24 tháng kết cấu và phụ kiện. Vì sao tủ MDF hay hỏng, xưởng làm gì để tủ bền và cách bảo quản tại nhà mùa nồm Hải Phòng.",
-               "sp:tu-lavabo-chong-am", "Tủ lavabo gỗ MDF chống ẩm", "Thời gian bảo hành, nguyên nhân tủ gỗ MDF hay hỏng và cách lau chùi, giữ tủ bền ở Hải Phòng.", body, faq)
+               "sp:tu-lavabo-chong-am", "Tủ lavabo gỗ MDF chống ẩm", "Thời gian bảo hành, nguyên nhân tủ gỗ MDF hay hỏng và cách lau chùi, giữ tủ bền ở Hải Phòng.", body, faq, "27/12/2026")
 
 ARTICLES += [bao_gia_ke_tivi, gia_ban_tho, bao_hanh_bao_quan]
