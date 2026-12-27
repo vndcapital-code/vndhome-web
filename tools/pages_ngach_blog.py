@@ -292,3 +292,77 @@ def mau_tu_giay():
                "ke-1", "Tủ treo vân gỗ sồi", "Năm kiểu tủ giày hợp sảnh hẹp, bảng kích thước chuẩn và cách để tủ không ẩm mốc trong mùa nồm Hải Phòng.", body, faq)
 
 ARTICLES = [mau_tu_giay, bao_gia_tu_ao, bao_gia_giuong, gia_ban_phan, xuong_gia_re, mau_tu_ao, mau_master, mau_ngu_hien_dai, mau_giuong, mau_be_gai, phong_cach_hien_dai, kts_tim_xuong]
+
+# ---------------- bổ sung 27/12/2026: câu khách hay gõ về giá và bảo hành ----------------
+def kfig(slug, cap):
+    return f'<figure style="margin:1.4em 0"><div class="rad" style="aspect-ratio:4/3">{kpic(slug, cap, "(max-width: 800px) 100vw, 760px")}</div><figcaption class="small mut" style="margin-top:8px">{cap} (mẫu tham khảo)</figcaption></figure>'
+
+def bao_gia_ke_tivi():
+    rows = [("43 inch", "1,4 m", "≈ 1.750.000 đ"), ("55 inch", "1,8 m", "≈ 2.250.000 đ"),
+            ("65 inch", "2,0 m", "≈ 2.500.000 đ"), ("75 inch", "2,4 m", "≈ 3.000.000 đ")]
+    tr = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
+    body = f"""<h2 id="van-de">Hỏi giá kệ tivi mà không biết so sánh thế nào</h2>
+<p>Kệ tivi làm sẵn thường dài hơn hoặc ngắn hơn bức tường, màu không hợp sàn và tủ. Hỏi giá đóng kệ thì nơi báo theo cái, nơi báo theo mét, không rõ có ngăn kéo hay ray gì. Cách dễ so sánh nhất là tính theo <strong>mét dài</strong>.</p>
+<h2 id="gia">Giá kệ tivi gỗ MDF bao nhiêu 1 mét?</h2>
+<p>Giá tham khảo tại xưởng VND Home năm 2026: <strong>từ 1.250.000 đ/mét dài</strong> cho kệ thấp có ngăn kéo, ray bi giảm chấn, phối màu theo phòng (chưa VAT). Ví dụ kệ dài 2,4 m × 1.250.000 đ = 3.000.000 đ.</p>
+{kfig("vach-tivi-lam-go", "Vách tivi lam gỗ kèm kệ thấp")}
+<h2 id="theo-co-tivi">Giá kệ tivi theo cỡ tivi</h2>
+<p>Kệ nên dài hơn tivi để cân đối. Bảng dưới lấy chiều dài kệ gợi ý trong bài <a href="/kien-thuc/kich-thuoc-vach-tivi-ke-tivi/">kích thước vách tivi, kệ tivi</a> nhân với giá tham khảo:</p>
+<div class="tw"><table class="tbl" style="min-width:0"><thead><tr><th>Cỡ tivi</th><th>Dài kệ</th><th>Giá tham khảo</th></tr></thead><tbody>{tr}</tbody></table></div>
+<p class="small mut">Ví dụ để ước tính nhanh, chưa VAT. Giá chính thức theo báo giá bóc tách sau khi đo.</p>
+<h2 id="vach-tivi">Vách tivi tính giá thế nào?</h2>
+<p>Vách tivi ốp cả mảng tường (lam gỗ, kèm tủ kệ trang trí) khác nhau nhiều về diện tích và kiểu ốp, nên VND Home báo theo <strong>bóc tách sau khi đo</strong>, không dùng một đơn giá chung. Xem các mẫu <a href="/san-pham/ke-tivi-vach-op/vach-tivi-lam-go/">vách tivi lam gỗ</a> và <a href="/san-pham/ke-tivi-vach-op/vach-tivi-kem-tu-ke/">vách tivi kèm tủ kệ</a>.</p>
+<h2 id="lam-gia-thay-doi">Những thứ làm giá kệ tivi thay đổi</h2>
+<ul><li><b>Chiều dài và số ngăn kéo</b>: kệ dài, nhiều ngăn thì nhiều ván và ray hơn.</li><li><b>Kiểu</b>: kệ đặt sàn hay treo tường, có kèm tủ cao hai bên hay không.</li><li><b>Bề mặt</b>: Melamine giá tốt; Laminate, Acrylic cao hơn.</li><li><b>Phụ kiện</b>: đèn LED hắt, tay nắm, khe đi dây.</li></ul>
+<h2 id="quy-trinh">Quy trình đóng kệ tivi tại VND Home</h2>{QUY_TRINH}
+{act("Muốn biết kệ tivi nhà mình hết bao nhiêu?", "Nhắn Zalo chiều dài bức tường, cỡ tivi và ảnh phòng khách. Xưởng gửi giá ước tính, đo và dựng 3D miễn phí.")}"""
+    faq = [("Giá kệ tivi gỗ MDF bao nhiêu 1 mét?", "Tại VND Home giá tham khảo năm 2026 từ 1.250.000 đ/mét dài cho kệ thấp có ngăn kéo, ray bi giảm chấn (chưa VAT)."),
+           ("Kệ tivi dài 2,4 m hết bao nhiêu tiền?", "Khoảng 3.000.000 đ theo giá tham khảo 1.250.000 đ/mét dài; giá chính thức theo báo giá sau khi đo."),
+           ("Tivi 55 inch nên làm kệ dài bao nhiêu?", "Khoảng 1,8 m, giá tham khảo khoảng 2.250.000 đ."),
+           ("Vách tivi có tính theo mét dài không?", "Không. Vách tivi ốp cả mảng tường được báo theo bóc tách sau khi đo.")]
+    return art("bao-gia-ke-tivi-go-mdf", "Giá kệ tivi gỗ MDF 2026: bao nhiêu 1 mét, ví dụ theo cỡ tivi | VND Home",
+               "Giá kệ tivi gỗ MDF 2026: bao nhiêu 1 mét, tự tính theo cỡ tivi",
+               "Giá kệ tivi gỗ MDF 2026 tại Hải Phòng: từ 1.250.000 đ/mét dài, bảng giá theo tivi 43, 55, 65, 75 inch, cách tính giá vách tivi và yếu tố làm giá thay đổi.",
+               "sp:ke-tivi-treo-tuong", "Kệ tivi treo tường gỗ MDF", "Giá theo mét dài, bảng giá kệ theo cỡ tivi và cách báo giá vách tivi tại xưởng VND Home.", body, faq, "27/12/2026")
+
+def gia_ban_tho():
+    body = f"""<h2 id="van-de">Đóng bàn thờ cần đúng kích thước, nên khó có một giá chung</h2>
+<p>Bàn thờ treo tường, bàn thờ đứng hay tủ thờ liền tường khác nhau về kích thước, số tầng, số ngăn và cách gắn tường. Vì vậy hỏi "bàn thờ bao nhiêu tiền" thì cần biết kiểu bàn, kích thước và vị trí đặt trước.</p>
+<h2 id="gia-tinh-the-nao">Giá bàn thờ gỗ MDF tính theo gì?</h2>
+<ul><li><b>Kiểu</b>: treo tường (gọn, hợp chung cư), tủ thờ đứng, tủ thờ liền mảng tủ.</li><li><b>Kích thước</b>: các cỡ hay dùng có trong bài <a href="/kien-thuc/kich-thuoc-ban-tho-treo-tuong/">kích thước bàn thờ treo tường, bàn thờ đứng</a>.</li><li><b>Tầng, ngăn, cánh</b>: có ngăn kéo đựng đồ thờ, cánh tủ phía dưới hay không.</li><li><b>Bề mặt và phụ kiện</b>: màu vân gỗ, đèn hắt, giá treo chắc vào tường.</li></ul>
+<p>VND Home báo giá bàn thờ theo <strong>bóc tách sau khi đo</strong>: ghi từng tấm ván, phụ kiện và công lắp, gửi miễn phí. Muốn có giá nhanh, nhắn Zalo ảnh vị trí đặt, chiều rộng bức tường và mẫu anh chị thích.</p>
+{kfig("tu-tho-dung", "Tủ thờ đứng gỗ MDF")}
+<h2 id="chon">Chọn kiểu bàn thờ cho chung cư</h2>
+<ul><li><b>Bàn thờ treo tường</b>: tiết kiệm diện tích, hợp phòng khách hoặc phòng riêng nhỏ. Xem <a href="/san-pham/ban-tho/ban-tho-treo-tuong/">mẫu bàn thờ treo tường</a>.</li><li><b>Tủ thờ đứng</b>: có chỗ cất đồ thờ phía dưới. Xem <a href="/san-pham/ban-tho/tu-tho-dung/">mẫu tủ thờ đứng</a>.</li><li><b>Tủ thờ liền tường</b>: làm liền với mảng tủ, gọn và đồng bộ. Xem <a href="/san-pham/ban-tho/tu-tho-lien-tuong/">mẫu tủ thờ liền tường</a>.</li></ul>
+<p>Thêm ý tưởng ở bài <a href="/kien-thuc/mau-ban-tho-chung-cu/">mẫu bàn thờ chung cư đẹp</a>.</p>
+<h2 id="quy-trinh">Quy trình đóng bàn thờ tại VND Home</h2>{QUY_TRINH}
+{act("Nhận giá bàn thờ cho nhà mình", "Nhắn Zalo ảnh vị trí đặt bàn thờ và chiều rộng bức tường. Xưởng tư vấn kiểu bàn, kích thước và gửi giá ước tính miễn phí.")}"""
+    faq = [("Bàn thờ treo tường gỗ MDF giá bao nhiêu?", "Giá theo kích thước, số tầng, ngăn kéo và bề mặt nên VND Home báo theo bóc tách sau khi đo, gửi miễn phí. Nhắn Zalo ảnh vị trí và chiều rộng tường để nhận giá ước tính."),
+           ("Tủ thờ đứng tính giá theo gì?", "Theo kích thước tủ, số ngăn, cánh và phụ kiện; báo giá ghi rõ từng tấm ván và công lắp."),
+           ("Đóng bàn thờ gỗ MDF có cần đo tận nơi không?", "Nên đo tận nơi để chọn kích thước hợp bức tường và gắn chắc; VND Home đo và dựng 3D miễn phí.")]
+    return art("gia-ban-tho-go-mdf", "Giá bàn thờ treo tường, tủ thờ gỗ MDF: tính theo gì? | VND Home",
+               "Giá bàn thờ treo tường, tủ thờ gỗ MDF tính theo gì?",
+               "Giá bàn thờ treo tường, tủ thờ đứng, tủ thờ liền tường gỗ MDF tại Hải Phòng: tính theo kiểu, kích thước, ngăn kéo và bề mặt; cách nhận báo giá nhanh.",
+               "sp:ban-tho-treo-tuong", "Bàn thờ treo tường gỗ MDF", "Những yếu tố quyết định giá bàn thờ gỗ MDF và cách nhận giá đúng cho vị trí nhà mình.", body, faq, "27/12/2026")
+
+def bao_hanh_bao_quan():
+    body = f"""<h2 id="bao-hanh">Nội thất gỗ MDF ở VND Home bảo hành bao lâu?</h2>
+<p>VND Home bảo hành <strong>24 tháng kết cấu và phụ kiện</strong> (bản lề, ray, tay nắm) cho đồ đóng tại xưởng. Điều kiện bảo hành và cách liên hệ ghi trong hợp đồng.</p>
+<h2 id="vi-sao-hong">Vì sao tủ gỗ MDF hay hỏng?</h2>
+<p>Phần lớn hỏng hóc đến từ nước và độ ẩm: <a href="/kien-thuc/go-mdf-chong-am-la-gi/">MDF chống ẩm</a> chịu hơi ẩm tốt hơn MDF thường nhưng không phải ván chịu nước. Cạnh ván hở, tủ đặt sát sàn ướt, tủ áp tường ngoài thấm là nguyên nhân thường gặp, nhất là mùa nồm ở Hải Phòng.</p>
+<h2 id="xuong-lam-gi">Xưởng làm gì để tủ bền</h2>
+<ul><li>Dùng MDF chống ẩm lõi xanh cho tủ bếp dưới, tủ lavabo, tủ sát tường ngoài.</li><li>Dán cạnh kín cả cạnh khuất, chân tủ nhựa cách sàn.</li><li>Bản lề, ray, tay nắm loại chống gỉ.</li><li>Tủ áo áp tường ngoài chừa khe thoáng phía sau.</li></ul>
+<h2 id="bao-quan">Cách bảo quản tủ gỗ MDF tại nhà</h2>
+<ul><li>Lau bằng khăn ẩm vắt thật kỹ rồi lau lại bằng khăn khô; không dội nước, không để nước đọng trên mặt tủ.</li><li>Không dùng chất tẩy mạnh hay miếng cọ nhám trên bề mặt Melamine, Acrylic.</li><li>Khu chậu rửa, máy giặt: lau khô ngay khi nước bắn ra.</li><li>Mùa nồm: đóng cửa khi trời nồm, dùng máy hút ẩm nếu có, không mở toang cửa sổ.</li><li>Bản lề lệch, cánh xệ: chỉnh vít bản lề; nếu còn trong 24 tháng, nhắn VND Home để thợ đến chỉnh.</li></ul>
+<p>Xem thêm <a href="/kien-thuc/lam-noi-that-o-hai-phong-can-biet/">7 điều cần biết khi làm nội thất ở Hải Phòng</a> và <a href="/kien-thuc/tu-lavabo-tu-may-giat-chong-am/">tủ lavabo, tủ máy giặt chống ẩm</a>.</p>
+{act("Tủ nhà anh chị cần xem lại?", "Nhắn Zalo ảnh chỗ bị hỏng và thời gian đã dùng. VND Home tư vấn cách xử lý và hẹn thợ nếu cần.")}"""
+    faq = [("Nội thất gỗ MDF bảo hành bao lâu?", "VND Home bảo hành 24 tháng kết cấu và phụ kiện cho đồ đóng tại xưởng; điều kiện ghi trong hợp đồng."),
+           ("Tủ gỗ MDF có chịu nước không?", "Không. MDF chống ẩm chịu hơi ẩm tốt hơn MDF thường nhưng không phải ván chịu nước; cần dán cạnh kín và tránh để nước đọng."),
+           ("Vệ sinh tủ gỗ MDF thế nào?", "Lau bằng khăn ẩm vắt kỹ rồi lau khô, không dội nước, không dùng chất tẩy mạnh."),
+           ("Mùa nồm có làm hỏng tủ gỗ MDF không?", "Hơi ẩm kéo dài có thể làm cạnh hở bị nở. Tủ dán cạnh kín, dùng MDF chống ẩm ở chỗ ẩm và đóng cửa khi trời nồm sẽ hạn chế điều này.")]
+    return art("bao-hanh-bao-quan-noi-that-go-mdf", "Nội thất gỗ MDF bảo hành bao lâu? Cách bảo quản tủ bền mùa nồm | VND Home",
+               "Nội thất gỗ MDF bảo hành bao lâu và cách bảo quản cho bền",
+               "Nội thất gỗ MDF tại VND Home bảo hành 24 tháng kết cấu và phụ kiện. Vì sao tủ MDF hay hỏng, xưởng làm gì để tủ bền và cách bảo quản tại nhà mùa nồm Hải Phòng.",
+               "sp:tu-lavabo-chong-am", "Tủ lavabo gỗ MDF chống ẩm", "Thời gian bảo hành, nguyên nhân tủ gỗ MDF hay hỏng và cách lau chùi, giữ tủ bền ở Hải Phòng.", body, faq, "27/12/2026")
+
+ARTICLES += [bao_gia_ke_tivi, gia_ban_tho, bao_hanh_bao_quan]
