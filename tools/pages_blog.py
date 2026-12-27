@@ -5,15 +5,20 @@ ARTS = []
 
 def art(slug, title, h1, desc, img, alt, lead, body, faq):
     path = f"/kien-thuc/{slug}/"
+    sp = img.startswith("sp:")
+    hero = kpic(img[3:], alt, "(max-width: 800px) 100vw, 760px", eager=True) if sp else pic(img, alt, "(max-width: 800px) 100vw, 760px", eager=True)
+    if sp:
+        km = KMETA[img[3:]][KHERO.get(img[3:], 0)]; iu = DOMAIN + f'/img/sp/{km["f"]}-{km["w"]}.webp'
     toc = re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', body)
     toc_html = '<nav class="note" aria-label="Mục lục"><b>Trong bài</b><ul style="margin:.4em 0 0">' + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc) + "</ul></nav>" if toc else ""
     page_body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/"), (h1 if len(h1) < 60 else h1[:57] + "…", path)])}<p class="kick">Kiến thức nội thất</p><h1 style="max-width:22ch">{h1}</h1><p class="lead">{lead}</p><p class="small mut">VND Home · Cập nhật 16/12/2026</p></div></section>
-<section class="sec" style="padding-top:40px"><div class="wrap"><div class="prose"><div class="rad" style="aspect-ratio:16/9;margin-bottom:28px">{pic(img, alt, "(max-width: 800px) 100vw, 760px", eager=True)}</div>{toc_html}{body}</div></div></section>
+<section class="sec" style="padding-top:40px"><div class="wrap"><div class="prose"><div class="rad" style="aspect-ratio:16/9;margin-bottom:28px">{hero}</div>{toc_html}{body}</div></div></section>
 {faq_html(faq, "Hỏi nhanh")}{cta()}'''
     article = {"@type": "Article", "@id": DOMAIN + path + "#bai-viet", "headline": h1, "description": desc, "inLanguage": "vi-VN",
                "datePublished": TODAY, "dateModified": TODAY, "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
-               "image": DOMAIN + f"/img/{img}-800.webp", "mainEntityOfPage": DOMAIN + path}
-    p = {"path": path, "title": title, "desc": desc, "body": page_body, "faq": faq, "img": img, "ogtype": "article",
+               "image": iu if sp else DOMAIN + f"/img/{img}-800.webp", "mainEntityOfPage": DOMAIN + path}
+    p = {"path": path, "title": title, "desc": desc, "body": page_body, "faq": faq, "img": None if sp else img, "ogtype": "article",
+         **({"og": (iu, km["w"], km["h"], alt), "imgs": [(iu, alt)]} if sp else {}),
          "crumbs": [("Kiến thức", "/kien-thuc/"), (h1, path)], "schema": [article]}
     ARTS.append((path, h1, desc, img))
     return p
@@ -113,7 +118,7 @@ def kinh_nghiem():
                "ngu-4", "Phòng ngủ căn hộ nhiều cây xanh", "Khi nào nên đo, chuẩn bị gì, đọc báo giá thế nào và nghiệm thu ra sao để không phải sửa đi sửa lại.", body, faq)
 
 def blog_hub():
-    items = "".join(f'<a class="card" href="{p}">{pic(img, t, "(max-width: 560px) 100vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>' for p, t, d, img in ARTS)
+    items = "".join(f'<a class="card" href="{p}">{kpic(img[3:], t, "(max-width: 560px) 100vw, 380px") if img.startswith("sp:") else pic(img, t, "(max-width: 560px) 100vw, 380px")}<div class="tx"><h3>{t}</h3><p>{d}</p><span class="more">Đọc bài {ic("arrow",16)}</span></div></a>' for p, t, d, img in ARTS)
     body = f'''<section class="phero"><div class="wrap">{crumbs_html([("Kiến thức", "/kien-thuc/")])}<p class="kick">Kiến thức nội thất</p><h1>Kiến thức làm nội thất gỗ MDF</h1><p class="lead">Viết từ kinh nghiệm xưởng: chọn ván, tính chi phí, chọn kiểu tủ bếp, chuẩn bị và nghiệm thu nội thất chung cư.</p></div></section>
 <section class="sec"><div class="wrap"><div class="head"><h2>Bài viết từ xưởng VND Home</h2></div><div class="grid3">{items.replace('loading="lazy"', 'loading="eager" fetchpriority="high"', 1)}</div></div></section>{cta()}'''
     return {"path": "/kien-thuc/", "title": "Kiến thức nội thất gỗ MDF – Chọn ván, tính chi phí, tủ bếp | VND Home",
