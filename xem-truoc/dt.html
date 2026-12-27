@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#ccc}iframe{display:block;margin:0 auto;width:390px;border:0;background:#fff}</style></head><body><iframe id="f"></iframe><script>
+var u=new URLSearchParams(location.search).get('u'),f=document.getElementById('f');f.src=u;
+f.onload=function(){var d=f.contentDocument,s=d.createElement('style');s.textContent='.hd{position:relative!important}*{scroll-behavior:auto!important}';d.head.appendChild(s);
+[].forEach.call(d.querySelectorAll('body *'),function(e){var p=getComputedStyle(e).position;if(p==='fixed'||p==='sticky')e.style.position='static'});
+d.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'});
+setTimeout(function(){f.style.height=d.documentElement.scrollHeight+'px';document.title='ready '+d.documentElement.scrollHeight},1500)}
+</script></body></html>
