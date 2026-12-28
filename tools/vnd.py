@@ -90,11 +90,15 @@ FONTS = "".join([
     ff("BVP", 400, "bvp-400-la.woff2", LATIN), ff("BVP", 400, "bvp-400-vi.woff2", VIET),
     ff("BVP", 600, "bvp-600-la.woff2", LATIN), ff("BVP", 600, "bvp-600-vi.woff2", VIET),
     ff("Lora", 600, "lora-la.woff2", LATIN), ff("Lora", 600, "lora-vi.woff2", VIET),
+    # Phông dự phòng đo cùng cỡ chữ thật: khi phông web tải xong chữ không nhảy dòng (CLS ~ 0)
+    "@font-face{font-family:'BVP fb';font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('LiberationSans');size-adjust:107.7%;ascent-override:92.9%;descent-override:24.6%;line-gap-override:0%}",
+    "@font-face{font-family:'BVP fb';font-weight:600;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:104.4%;ascent-override:95.8%;descent-override:25.4%;line-gap-override:0%}",
+    "@font-face{font-family:'Lora fb';font-weight:600;src:local('Times New Roman Bold'),local('TimesNewRomanPS-BoldMT'),local('Liberation Serif Bold'),local('LiberationSerif-Bold');size-adjust:106.5%;ascent-override:94.4%;descent-override:25.7%;line-gap-override:0%}",
 ])
 
 CSS = FONTS + """
 :root{--ink:#1b1915;--ink2:#26221d;--paper:#f6f1ea;--sand:#ece4d8;--line:#e3dace;--line-d:#3a342c;--mut:#675f55;--mut-d:#b5ab9d;--or:#e66a22;--or-t:#9a4313;--or-d:#a94815;--orb:#c2541a;--w:#fff;
---serif:'Lora',Georgia,'Times New Roman',serif;--sans:'BVP',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--wrap:1180px;--sec:clamp(64px,8vw,112px);--r:6px}
+--serif:'Lora','Lora fb',Georgia,'Times New Roman',serif;--sans:'BVP','BVP fb',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--wrap:1180px;--sec:clamp(64px,8vw,112px);--r:6px}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
 body{margin:0;font:400 16.5px/1.7 var(--sans);color:var(--ink);background:var(--w);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
