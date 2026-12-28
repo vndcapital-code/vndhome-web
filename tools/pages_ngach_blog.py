@@ -411,3 +411,35 @@ def gia_ban_lam_viec():
                "sp:ban-lam-viec-lien-gia-sach", "Bàn làm việc liền giá sách gỗ MDF", "Những yếu tố quyết định giá bàn làm việc, bàn học gỗ MDF và cách chọn kiểu bàn hợp góc nhà mình.", body, faq, "28/12/2026")
 
 ARTICLES += [gia_tu_giay, gia_ban_lam_viec]
+
+def mau_be_trai():
+    body = f"""<h2 id="van-de">Phòng con trai: đồ chơi khắp sàn, vài năm là phải làm lại</h2>
+<p>Bé trai hiếu động, đồ chơi, xe, bóng, đồ lego bày khắp phòng. Bố mẹ hay chọn giường hình ô tô, giấy dán siêu nhân cho vui mắt, nhưng chỉ ba bốn năm sau con đã chê "trẻ con" và đòi đổi. Phòng trẻ em ở chung cư lại thường nhỏ, chỉ 8 – 10 m², vừa phải ngủ, học, chơi và cất đồ.</p>
+<h2 id="giai-phap">Nguyên tắc phòng bé trai "lớn cùng con"</h2>
+<ul class="checks"><li><b>Nội thất màu trung tính</b>: trắng, xám nhạt, gỗ sáng. Màu xanh dương, xanh rêu, cam đưa vào rèm, chăn, một mảng tường để dễ đổi</li><li><b>Chỗ cất đồ chơi ở tầm tay bé</b>: hộc kéo thấp, kệ mở, hộp có bánh xe dưới gầm giường</li><li><b>Bàn học dài liền giá sách</b>, đủ chỗ cho máy tính khi con lên cấp hai</li><li><b>Sàn trống ở giữa phòng</b> để chơi: đẩy giường, tủ sát tường</li><li><b>An toàn</b>: bo góc, ray giảm chấn chống kẹp tay, tủ và giá sách bắt vít vào tường, ván đạt chuẩn phát thải thấp</li></ul>
+<h2 id="mau">4 mẫu phòng ngủ bé trai dễ làm bằng gỗ MDF</h2>
+<h3>1. Trắng – xanh dương</h3><p>Tủ, giường trắng, một mảng tường xanh dương sau giường. Sáng, mát, hợp phòng nhỏ.</p>
+{fig("ngu-4", "Phòng ngủ tối giản nhiều ánh sáng")}
+<h3>2. Gỗ sáng – xanh rêu</h3><p>Ấm và "người lớn" hơn, dùng được đến tuổi thiếu niên. Đầu giường ốp gỗ, rèm xanh rêu.</p>
+<h3>3. Giường tầng cho hai anh em</h3><p>Tầng dưới có ngăn kéo, cầu thang bậc kiêm hộc tủ, lan can cao. Dành được nửa phòng cho bàn học đôi.</p>
+<h3>4. Giường cao, gầm là góc học hoặc góc chơi</h3><p>Hợp phòng trần cao từ 2,7 m: giường ở trên, phía dưới là bàn học hoặc "căn cứ bí mật" cho bé.</p>
+{fig("ban-1", "Kệ và bàn gỗ sáng màu gắn tường")}
+<h2 id="kich-thuoc">Kích thước nên nhớ cho phòng trẻ em</h2>
+<div class="tw"><table class="tbl"><thead><tr><th>Món</th><th>Gợi ý</th></tr></thead><tbody>
+<tr><td>Giường đơn</td><td>1m – 1m2 × 2m; giường tầng cần trần từ khoảng 2,6 m</td></tr>
+<tr><td>Bàn học</td><td>Sâu 500 – 600 mm, dài từ 1 m; ghế chỉnh cao theo tuổi</td></tr>
+<tr><td>Thanh treo đồ</td><td>Hạ thấp khoảng 1 m cho bé tự lấy, sau nâng lên</td></tr>
+<tr><td>Lối đi</td><td>Ít nhất 60 cm quanh giường và trước tủ</td></tr></tbody></table></div>
+<p>Có cả con gái? Xem <a href="/kien-thuc/mau-phong-ngu-be-gai/">mẫu phòng ngủ bé gái</a> và <a href="/ban-lam-viec-hai-phong/">bàn học theo góc phòng</a>.</p>
+<h2 id="quy-trinh">Làm phòng cho bé với VND Home</h2>{QUY_TRINH}
+<p>Nội thất phòng trẻ em báo giá theo bóc tách sau khi đo; giường MDF 1m6 – 1m8 tham khảo từ 4.500.000 đ/chiếc, tủ áo từ 1.750.000 đ/m² mặt đứng. Xem <a href="/bang-gia-noi-that/">bảng giá</a>.</p>
+{act("Dựng 3D phòng con trai trước khi làm", "Nhắn Zalo ảnh phòng, kích thước, tuổi của bé và màu bé thích. Xưởng dựng 3D phương án dùng được nhiều năm, miễn phí.")}"""
+    faq = [("Phòng ngủ bé trai nên chọn màu gì?", "Nội thất màu trung tính (trắng, xám nhạt, gỗ sáng); màu bé thích như xanh dương, xanh rêu, cam đưa vào rèm, chăn, một mảng tường để dễ đổi khi bé lớn."),
+           ("Phòng trẻ em nhỏ 8 – 10 m² bố trí thế nào?", "Giường và tủ sát tường, giường có ngăn kéo hoặc giường cao có bàn học phía dưới, chừa khoảng trống giữa phòng để bé chơi."),
+           ("Giường tầng cho hai bé cần lưu ý gì?", "Lan can cao, cầu thang bậc rộng chắc chắn, bắt vít tường, trần cao từ khoảng 2,6 m để bé tầng trên ngồi dậy không chạm trần.")]
+    return art("mau-phong-ngu-be-trai", "Mẫu phòng ngủ bé trai đẹp, an toàn, dùng được nhiều năm | VND Home",
+               "Mẫu phòng ngủ bé trai: đẹp, an toàn, đủ chỗ chơi và không phải làm lại khi con lớn",
+               "Mẫu phòng ngủ bé trai cho chung cư, nhà phố: nguyên tắc chọn màu lớn cùng con, chỗ cất đồ chơi, giường tầng, giường cao có bàn học, kích thước chuẩn và lưu ý an toàn.",
+               "ngu-4", "Phòng ngủ tối giản cho bé", "Nguyên tắc làm phòng con trai vừa đủ chỗ chơi, học, cất đồ, an toàn và dùng được từ mẫu giáo đến cấp hai.", body, faq)
+
+ARTICLES = [mau_be_trai] + ARTICLES
