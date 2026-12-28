@@ -366,3 +366,48 @@ def bao_hanh_bao_quan():
                "sp:tu-lavabo-chong-am", "Tủ lavabo gỗ MDF chống ẩm", "Thời gian bảo hành, nguyên nhân tủ gỗ MDF hay hỏng và cách lau chùi, giữ tủ bền ở Hải Phòng.", body, faq, "27/12/2026")
 
 ARTICLES += [bao_gia_ke_tivi, gia_ban_tho, bao_hanh_bao_quan]
+
+# ---------------- bổ sung 28/12/2026: giá tủ giày, giá bàn làm việc và bàn học ----------------
+def gia_tu_giay():
+    body = f"""<h2 id="van-de">Tủ giày đóng theo sảnh nên mỗi nhà một giá</h2>
+<p>Sảnh chung cư, tiền sảnh nhà phố hay hành lang hẹp có kích thước rất khác nhau. Tủ giày đóng tại xưởng làm vừa khít chỗ đặt, chia ngăn theo giày dép của nhà, nên giá phụ thuộc kích thước và kiểu tủ chứ không có một giá chung cho mọi nhà.</p>
+<h2 id="gia-tinh-the-nao">Giá tủ giày gỗ MDF tính theo gì?</h2>
+<ul><li><b>Kiểu tủ</b>: tủ âm tường kịch trần, tủ có ghế ngồi hay tủ cánh lật mỏng.</li><li><b>Kích thước</b>: chiều dài, chiều cao (cao sát trần hay ngang hông) và độ sâu.</li><li><b>Ngăn và phụ kiện</b>: ngăn phẳng hay nghiêng, ngăn kéo, móc treo áo, gương, đèn cảm biến.</li><li><b>Vật liệu</b>: tủ ở sảnh hay gần cửa ra vào nên dùng MDF chống ẩm, phủ Melamine hoặc Laminate.</li></ul>
+<p>VND Home báo giá tủ giày theo <strong>bóc tách sau khi đo</strong>: ghi từng tấm ván, phụ kiện và công lắp, gửi miễn phí. Muốn có giá nhanh, nhắn Zalo ảnh sảnh, chiều rộng và chiều cao chỗ đặt tủ.</p>
+{kfig("tu-giay-am-tuong", "Tủ giày âm tường kịch trần")}
+<h2 id="chon">Chọn kiểu tủ giày theo chỗ đặt</h2>
+<ul><li><b>Sảnh căn hộ, nhà đông người</b>: tủ âm tường kịch trần, sâu khoảng 30 – 40 cm, chứa được giày dép cả nhà cùng ô, mũ bảo hiểm. Xem <a href="/san-pham/tu-giay/tu-giay-am-tuong/">mẫu tủ giày âm tường</a>.</li><li><b>Nhà có người lớn tuổi, trẻ nhỏ</b>: tủ có ghế ngồi cao khoảng 42 – 48 cm để ngồi mang giày. Xem <a href="/san-pham/tu-giay/tu-giay-co-ghe-ngoi/">mẫu tủ giày có ghế ngồi</a>.</li><li><b>Hành lang rất hẹp</b>: tủ cánh lật chỉ sâu khoảng 17 – 25 cm, bắt cố định vào tường. Xem <a href="/san-pham/tu-giay/tu-giay-canh-lat/">mẫu tủ giày cánh lật</a>.</li></ul>
+<p>Thêm ý tưởng ở bài <a href="/kien-thuc/mau-tu-giay-dep-chung-cu/">mẫu tủ giày đẹp cho chung cư</a>.</p>
+<h2 id="khong-mui">Để tủ giày không bị mùi</h2>
+<p>Tủ giày cần khe hoặc lỗ thoáng. Không cất giày còn ướt vào tủ ngay; có thể đặt túi than hoạt tính trong tủ.</p>
+<h2 id="quy-trinh">Quy trình đóng tủ giày tại VND Home</h2>{QUY_TRINH}
+{act("Nhận giá tủ giày cho nhà mình", "Nhắn Zalo ảnh sảnh và kích thước chỗ đặt tủ. Xưởng tư vấn kiểu tủ và gửi giá ước tính miễn phí.")}"""
+    faq = [("Tủ giày gỗ MDF giá bao nhiêu?", "Giá theo kiểu tủ, kích thước, số ngăn và phụ kiện nên VND Home báo theo bóc tách sau khi đo, gửi miễn phí. Nhắn Zalo ảnh sảnh và kích thước để nhận giá ước tính."),
+           ("Sảnh hẹp nên làm tủ giày loại nào?", "Tủ âm tường chỉ sâu khoảng 30 – 40 cm; nếu hẹp hơn nữa có thể chọn tủ cánh lật sâu khoảng 17 – 25 cm."),
+           ("Tủ giày có bị mùi không?", "Cần khe thoáng và không để giày ướt vào tủ ngay. Có thể đặt túi than hoạt tính trong tủ.")]
+    return art("gia-tu-giay-go-mdf", "Giá tủ giày gỗ MDF: tính theo gì, chọn kiểu nào cho sảnh nhà mình | VND Home",
+               "Giá tủ giày gỗ MDF tính theo gì, chọn kiểu nào cho sảnh nhà mình?",
+               "Giá tủ giày gỗ MDF tại Hải Phòng tính theo kiểu tủ, kích thước, ngăn và phụ kiện. Cách chọn tủ âm tường, tủ có ghế ngồi, tủ cánh lật và cách nhận báo giá nhanh.",
+               "sp:tu-giay-co-ghe-ngoi", "Tủ giày có ghế ngồi gỗ MDF", "Những yếu tố quyết định giá tủ giày gỗ MDF và cách chọn kiểu tủ hợp sảnh nhà mình.", body, faq, "28/12/2026")
+
+def gia_ban_lam_viec():
+    body = f"""<h2 id="van-de">Bàn đóng theo góc nhà nên giá theo kích thước</h2>
+<p>Bàn làm việc, bàn học đóng tại xưởng làm vừa mảng tường, có giá sách, ngăn kéo và chỗ đi dây máy tính theo nhu cầu. Vì vậy giá phụ thuộc chiều dài bàn và phần giá sách, tủ hồ sơ đi kèm.</p>
+<h2 id="gia-tinh-the-nao">Giá bàn làm việc gỗ MDF tính theo gì?</h2>
+<ul><li><b>Kích thước bàn</b>: chiều dài, độ sâu (thường khoảng 50 – 60 cm), cao mặt bàn khoảng 72 – 75 cm.</li><li><b>Phần đi kèm</b>: giá sách phía trên hoặc bên cạnh, ngăn kéo, tủ hồ sơ có khóa.</li><li><b>Kiểu bàn</b>: bàn liền giá sách, bàn học cho bé, bàn gắn tường cố định hoặc gập.</li><li><b>Phụ kiện</b>: lỗ đi dây, khay dây dưới mặt bàn, đèn dưới giá sách, bản lề gập.</li></ul>
+<p>VND Home báo giá bàn theo <strong>bóc tách sau khi đo</strong>: ghi từng tấm ván, phụ kiện và công lắp, gửi miễn phí. Muốn có giá nhanh, nhắn Zalo ảnh góc đặt bàn, chiều dài bức tường và số người dùng.</p>
+{kfig("ban-hoc-tre-em", "Bàn học cho bé kèm giá sách")}
+<h2 id="chon">Chọn kiểu bàn theo người dùng</h2>
+<ul><li><b>Làm việc tại nhà, nhiều sách, hồ sơ</b>: bàn liền giá sách, mỗi người nên có khoảng 80 – 100 cm mặt bàn. Xem <a href="/san-pham/ban-lam-viec/ban-lam-viec-lien-gia-sach/">mẫu bàn làm việc liền giá sách</a>.</li><li><b>Phòng bé</b>: bàn học cạnh bo tròn, dùng kèm ghế chỉnh độ cao để bé dùng được nhiều năm. Xem <a href="/san-pham/ban-lam-viec/ban-hoc-tre-em/">mẫu bàn học cho bé</a>.</li><li><b>Phòng nhỏ, căn hộ studio</b>: bàn gắn tường rộng khoảng 60 – 120 cm, sâu khoảng 40 – 50 cm, có thể làm gập. Xem <a href="/san-pham/ban-lam-viec/ban-lam-viec-gan-tuong/">mẫu bàn gắn tường</a>.</li></ul>
+<h2 id="quy-trinh">Quy trình đóng bàn làm việc tại VND Home</h2>{QUY_TRINH}
+{act("Nhận giá bàn làm việc, bàn học", "Nhắn Zalo ảnh góc đặt bàn và chiều dài bức tường. Xưởng tư vấn kiểu bàn và gửi giá ước tính miễn phí.")}"""
+    faq = [("Bàn làm việc gỗ MDF giá bao nhiêu?", "Giá theo kích thước bàn, giá sách, ngăn kéo và phụ kiện nên VND Home báo theo bóc tách sau khi đo, gửi miễn phí."),
+           ("Bàn học cho bé giá bao nhiêu?", "Tùy kích thước bàn, giá sách và ngăn kéo; nhắn Zalo ảnh phòng bé và chiều dài tường để nhận giá ước tính."),
+           ("Bàn làm việc nên sâu bao nhiêu?", "Khoảng 50 – 60 cm đủ cho máy tính và bàn phím; dùng hai màn hình nên sâu hơn."),
+           ("Bàn gắn tường gập có chắc không?", "Chắc nếu dùng bản lề và chân chống gập phù hợp, bắt vào tường gạch.")]
+    return art("gia-ban-lam-viec-ban-hoc-go-mdf", "Giá bàn làm việc, bàn học gỗ MDF: tính theo gì, chọn kiểu nào | VND Home",
+               "Giá bàn làm việc, bàn học gỗ MDF tính theo gì, chọn kiểu nào?",
+               "Giá bàn làm việc, bàn học cho bé gỗ MDF tại Hải Phòng tính theo kích thước, giá sách, ngăn kéo và phụ kiện. Cách chọn bàn liền giá sách, bàn học, bàn gắn tường.",
+               "sp:ban-lam-viec-lien-gia-sach", "Bàn làm việc liền giá sách gỗ MDF", "Những yếu tố quyết định giá bàn làm việc, bàn học gỗ MDF và cách chọn kiểu bàn hợp góc nhà mình.", body, faq, "28/12/2026")
+
+ARTICLES += [gia_tu_giay, gia_ban_lam_viec]
